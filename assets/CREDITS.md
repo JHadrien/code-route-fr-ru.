@@ -1,3 +1,8 @@
 Photographie du passage piéton du boulevard Saint-Marcel à Paris, Wikimedia Commons, CC0. Copie redimensionnée pour le questionnaire.
 
 https://commons.wikimedia.org/wiki/File:Paris_13e_-_Boulevard_Saint-Marcel_-_Passage_pi%C3%A9ton_menant_%C3%A0_la_rue_Geoffroy_Saint-Hilaire.jpg
+- [Zone de Rencontre.jpg](https://commons.wikimedia.org/wiki/File:Zone_de_Rencontre.jpg) — EcologieParis5, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Copie redimensionnée.
+- [Véhicule utilitaire à l'arrêt sur une bande cyclable, à Strasbourg.png](https://commons.wikimedia.org/wiki/File:V%C3%A9hicule_utilitaire_%C3%A0_l%27arr%C3%AAt_sur_une_bande_cyclable,_%C3%A0_Strasbourg.png) — Jtrace a stras, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Copie redimensionnée.
+- [Borne de recharge, Mussidan (2).jpg](https://commons.wikimedia.org/wiki/File:Borne_de_recharge,_Mussidan_(2).jpg) — Cjp24, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Copie redimensionnée.
+- [Panneau Voie verte Grièges 1.jpg](https://commons.wikimedia.org/wiki/File:Panneau_Voie_verte_Gri%C3%A8ges_1.jpg) — Chabe01, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Copie redimensionnée.
+- [France - 17 - Bords - Halte ferroviaire (passage à niveau).JPG](https://commons.wikimedia.org/wiki/File:France_-_17_-_Bords_-_Halte_ferroviaire_(passage_%C3%A0_niveau).JPG) — KiwiNeko14, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Copie redimensionnée.
