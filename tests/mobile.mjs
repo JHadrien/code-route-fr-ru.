@@ -36,6 +36,13 @@ try{
  const homeIcons=await page.locator('.homegrid button .home-category-icon').allTextContents();
  assert.deepEqual(homeIcons,['📚','📝','🎬','🧠','🎯','📈']);
  assert.equal(await page.locator('.homegrid .home-category-icon[aria-hidden="true"]').count(),6);
+ assert.equal(await page.locator('.homegrid .home-category-label small[lang="ru"]').count(),6);
+ const size=await page.locator('.homegrid button').evaluateAll(nodes=>nodes.map(el=>({
+  width:el.getBoundingClientRect().width,height:el.getBoundingClientRect().height,
+  blank:el.getBoundingClientRect().width-Array.from(el.children).reduce((s,c)=>s+c.getBoundingClientRect().width,0)
+ })));
+ assert(size.every(b=>b.height>=44&&b.height<=67&&b.blank<=36),JSON.stringify(size));
+
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
  await page.locator('.homegrid button').first().click();
  assert.equal(await page.locator('.themeTile').count(),10);
