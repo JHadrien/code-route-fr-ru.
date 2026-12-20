@@ -1,0 +1,62 @@
+{
+  "pano-signaux-empiles": {
+    "author": "Panoramax / PanierAvide",
+    "source": "https://panoramax.openstreetmap.fr/?pic=83dfe730-27f6-4816-9924-2b15c6fcc12e",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/panoramax-observations/signaux-empiles.jpg",
+    "width": 980,
+    "height": 551,
+    "fr": "Vue depuis une route à l’approche d’un aménagement",
+    "ru": "Вид с дороги перед участком со знаками"
+  },
+  "pano-portion-residentielle": {
+    "author": "Panoramax / motocultrice",
+    "source": "https://panoramax.openstreetmap.fr/?pic=06230e04-e452-4d98-be8e-dc2636042778",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/panoramax-observations/portion-residentielle.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Rue entre des maisons",
+    "ru": "Улица между домами"
+  },
+  "pano-objets-planche": {
+    "author": "Panoramax / motocultrice",
+    "source": "https://panoramax.openstreetmap.fr/?pic=ec6404b5-ce24-4760-ae20-0088b5439bf8",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/panoramax-observations/objets-planche.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue depuis l’habitacle sur la chaussée",
+    "ru": "Вид на дорогу из салона"
+  },
+  "pano-prises-borne": {
+    "author": "Panoramax / motocultrice",
+    "source": "https://panoramax.openstreetmap.fr/?pic=c9120cbe-a6eb-4fe1-928f-f363c8d3a1e7",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/panoramax-observations/prises-borne.jpg",
+    "width": 980,
+    "height": 551,
+    "fr": "Vue rapprochée d’un équipement de stationnement",
+    "ru": "Оборудование на парковке крупным планом"
+  },
+  "pano-usager-accotement": {
+    "author": "Panoramax / motocultrice",
+    "source": "https://panoramax.openstreetmap.fr/?pic=864341f2-5f4a-4c14-bc15-9e4690fd2c0e",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/panoramax-observations/usager-accotement.jpg",
+    "width": 980,
+    "height": 517,
+    "fr": "Vue de la route et de ses abords",
+    "ru": "Дорога и прилегающий участок"
+  }
+}
