@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
 const {chromium,devices}=createRequire(import.meta.url)('playwright');
 const root=fileURLToPath(new URL('../',import.meta.url));
-const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mp4':'video/mp4'};
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mp4':'video/mp4','.jpg':'image/jpeg'};
 const server=http.createServer(async(req,res)=>{
  const name=new URL(req.url,'http://127.0.0.1').pathname;
  const p=resolve(root,'.'+(name==='/'?'/index.html':name));
@@ -40,6 +40,11 @@ try{
   assert.equal(await page.locator('button[onclick^="start(false,false,20"]').count(),5);
   await page.evaluate(()=>openPage('training'));
  }
+ await page.locator('.themeTile').nth(7).click();
+ await page.locator('button[onclick^="start(false,false,20"]').first().click();
+ await page.waitForFunction(()=>document.querySelector('.real-photo img')?.naturalWidth>0);
+ assert.equal(await page.locator('.real-photo figcaption').count(),1);
+ await page.evaluate(()=>openPage('training'));
  await page.locator('button[onclick="startRealVideos()"]').click();
  const video=page.locator('video').first();
  await video.waitFor();
@@ -63,6 +68,7 @@ try{
  }
  assert.equal(await page.locator('#view h1').first().innerText(),'40 / 40');
  assert.equal(await page.locator('.correction').count(),40);
+ assert.equal(await page.locator('.correction figure img, .correction figure video').count(),40);
  assert(await page.evaluate(()=>window.__writes.some(x=>x.state.sessions?.at(-1)?.score===40)));
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
  assert.deepEqual(errors,[]);
