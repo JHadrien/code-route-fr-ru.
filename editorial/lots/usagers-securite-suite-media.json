@@ -1,0 +1,110 @@
+{
+  "ups-sas": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Clt-Fd_Av_Limousin_Sas_et_bande_cyclable.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/sas.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Marquages près d’un carrefour à Clermont-Ferrand",
+    "ru": "Разметка у перекрёстка в Клермон-Ферране"
+  },
+  "ups-contra": {
+    "author": "Segnargsed",
+    "source": "https://commons.wikimedia.org/wiki/File:DoubleSensCyclable_SensVoiture_PlaceVaucanson_Grenoble.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/contra.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Rue de Grenoble, vue dans son axe",
+    "ru": "Улица Гренобля, вид вдоль проезжей части"
+  },
+  "ups-chaussee": {
+    "author": "VVVCFFrance",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaudicou_%C3%A0_Palaiseau.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/chaussee.jpg",
+    "width": 811,
+    "height": 750,
+    "fr": "Chaussée montante en milieu urbain",
+    "ru": "Подъём на городской улице"
+  },
+  "ups-fin": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Clermont-Ferrand_D_769_fin_de_bande_cyclable.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/fin.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Aménagement et signalisation au bord de la chaussée",
+    "ru": "Разметка и знак у края дороги"
+  },
+  "ups-guide": {
+    "author": "Beademung → https://de.wikipedia.org/wiki/Benutzer:Beademung",
+    "source": "https://commons.wikimedia.org/wiki/File:Dreipunktgurt_Umlenker.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/guide.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Détail d’un élément dans l’habitacle",
+    "ru": "Деталь оборудования в салоне"
+  },
+  "ups-reel": {
+    "author": "Beademung → https://de.wikipedia.org/wiki/Benutzer:Beademung",
+    "source": "https://commons.wikimedia.org/wiki/File:Dreipunktsicherheitsgurt_Aufrollmechanismus.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/reel.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Détail d’un mécanisme dans le véhicule",
+    "ru": "Деталь механизма в автомобиле"
+  },
+  "ups-limits": {
+    "author": "VVVCFFrance",
+    "source": "https://commons.wikimedia.org/wiki/File:Piste_cyclable_et_espace_pi%C3%A9tons_quai_Charles_Pasqua.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/limits.jpg",
+    "width": 939,
+    "height": 750,
+    "fr": "Allée et marquages sous les arbres",
+    "ru": "Аллея и разметка под деревьями"
+  },
+  "ups-conflit": {
+    "author": "Ulamm ( talk )",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_St-Antoine%2C_pictos_v%C3%A9lo%2C_v%C3%A9lib%2753.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/conflit.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Activité dans une rue parisienne",
+    "ru": "Движение на парижской улице"
+  },
+  "ups-boulevard": {
+    "author": "Vivepat",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_121Bd_Brune_piste_cyclable.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-suite/boulevard.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Traversée d’un boulevard parisien",
+    "ru": "Переход через парижский бульвар"
+  }
+}

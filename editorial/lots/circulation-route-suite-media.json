@@ -1,0 +1,122 @@
+{
+  "crs-deux-chaussees": {
+    "author": "Panoramax / PanierAvide",
+    "source": "https://panoramax.openstreetmap.fr/?pic=c38dc143-c290-455e-acc2-1ba4ffe9c9c5",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/sd-3-0.jpg",
+    "width": 980,
+    "height": 551,
+    "fr": "Voies routières avec des véhicules",
+    "ru": "Дорога с автомобилями"
+  },
+  "crs-rampe-mairie": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Mairie_de_la_Chapelle-Huon_le_8_septembre_2019_-_1.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/82555678.jpg",
+    "width": 850,
+    "height": 567,
+    "fr": "Abords d’un bâtiment et d’une traversée",
+    "ru": "Улочка перед зданием с переходом"
+  },
+  "crs-interdit-retour": {
+    "author": "Alexander Baranov from Montpellier, France",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_75015_Boulevard_Pasteur_no_090_towards_Eiffel_Tower.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/junction.jpg",
+    "width": 810,
+    "height": 540,
+    "fr": "Panneaux et feu à un carrefour parisien",
+    "ru": "Знаки и светофор на парижском перекрёстке"
+  },
+  "crs-balisage-personnel": {
+    "author": "National Institute for Occupational Safety and Health (NIOSH) from USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Safe_Road_Construction.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/workFR.jpg",
+    "width": 747,
+    "height": 560,
+    "fr": "Intervention d’agents sur une chaussée nord-américaine",
+    "ru": "Работа дорожной службы на дороге в Северной Америке"
+  },
+  "crs-voute-roche": {
+    "author": "Anabase4",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunnel_dans_la_roche_plateau_vercors.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/3393649.jpg",
+    "width": 359,
+    "height": 650,
+    "fr": "Route en bordure de falaise",
+    "ru": "Дорога у скалы"
+  },
+  "crs-depassement-marchandises": {
+    "author": "Michiel1972",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_-_Tunnel_de_Fourvi%C3%A8re.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des plaques lisibles.",
+    "src": "media/editorial/circulation-route-suite/6514381-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation avant un ouvrage urbain",
+    "ru": "Дорожные знаки перед городским сооружением"
+  },
+  "crs-priorite-opposes": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Remy_les_Chevreuse_Tunnel_Under_Railroad_Tracks.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/10955361.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Entrée d’un passage sous un pont",
+    "ru": "Въезд в проезд под мостом"
+  },
+  "crs-distance-panneau": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Sens_interdit_%C3%A0_25_m%C3%A8tres_pr%C3%A8s_mairie_Bellerive-sur-Allier.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/15656896.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Signalisation et accès dans une rue en travaux",
+    "ru": "Знаки и въезд на улице с дорожными работами"
+  },
+  "crs-rampe-virage": {
+    "author": "Akiry",
+    "source": "https://commons.wikimedia.org/wiki/File:Signalisation_annoncant_le_peage_du_Duplex_A86.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/19112581.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation d’un accès routier",
+    "ru": "Дорожные знаки на подъезде"
+  },
+  "crs-insertion": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Chantiers_sur_l%27autoroute_A10_01.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-suite/20137452.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Raccordement de chaussées près d’une section à péage",
+    "ru": "Примыкание к дороге рядом с платным участком"
+  }
+}

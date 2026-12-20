@@ -1,0 +1,98 @@
+{
+  "ch-visor": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Childs_hand_pulls_down_the_sun_visor_inside_a_car_during_daytime.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/visor.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Détail en hauteur dans l’habitacle",
+    "ru": "Деталь в верхней части салона"
+  },
+  "ch-frost": {
+    "author": "Kotivalo",
+    "source": "https://commons.wikimedia.org/wiki/File:Frost_on_car_windshield.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/frost.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue depuis une voiture",
+    "ru": "Вид из автомобиля"
+  },
+  "ch-fog": {
+    "author": "AhmadElq",
+    "source": "https://commons.wikimedia.org/wiki/File:Foggy_car_window.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/fog.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Rue de nuit vue depuis l’habitacle",
+    "ru": "Ночная улица из салона"
+  },
+  "ch-vent": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_adjusting_car_ventilator.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/vent.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Détail de la planche de bord",
+    "ru": "Деталь передней панели"
+  },
+  "ch-shift": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:A_close-up_of_a_manual_gear_shift.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/shift.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Vue de la console centrale",
+    "ru": "Вид центральной консоли"
+  },
+  "ch-rain": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Driving_on_a_rainy_day_through_a_blurred_windshield_on_a_country_road_in_early_morning_hours.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/rain.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue de la chaussée depuis l’intérieur",
+    "ru": "Вид дороги из салона"
+  },
+  "ch-mirror": {
+    "author": "grendelkhan",
+    "source": "https://commons.wikimedia.org/wiki/File:Traffic_in_the_rearview_mirror.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/mirror.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue prise près d’une vitre latérale",
+    "ru": "Вид вблизи бокового стекла"
+  },
+  "ch-crank": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Close_view_of_a_classic_car_door_handle_and_window_crank_in_a_green_setting.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conduite-habitacle/crank.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Panneau intérieur de portière",
+    "ru": "Внутренняя панель двери"
+  }
+}

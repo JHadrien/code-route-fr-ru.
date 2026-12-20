@@ -9,3 +9,5 @@ Chaque question de ce lot part d’une photo réelle et d’un indice qu’il fa
 - Vérification structurelle : `node editorial/audit.mjs`. La pertinence de l’indice se relit sur les pixels et ne s’établira jamais par le test du fichier seul.
 
 Pour recréer l’aperçu à partir de tous les lots validés : `node editorial/catalogue.mjs --preview`. Le drapeau `--release` refuse la publication tant que les 1 159 places photo ne sont pas remplies. Les 10 questions vidéo authentiques restent séparées.
+
+Après `--preview`, `python editorial/verifier-ressemblances.py` (Pillow) signale aussi les paires visuellement très proches, même si les fichiers et les liens diffèrent. Comparer les images signalées avant de les retenir. Ce test n’est pas une preuve d’exclusivité : les recadrages prononcés et les images successives d’une même scène exigent une vérification manuelle.

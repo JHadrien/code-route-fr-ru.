@@ -1,0 +1,86 @@
+{
+  "des-shortstay": {
+    "author": "Technolia",
+    "source": "https://commons.wikimedia.org/wiki/File:Borne_Technolia_StatioMinute.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-shortstay.jpg",
+    "width": 200,
+    "height": 366,
+    "fr": "Appareil vert sur un trottoir",
+    "ru": "Зелёное устройство на тротуаре"
+  },
+  "des-citiz": {
+    "author": "Romainbehar",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaque.P%C3%A9lussin_-_Rue_Bena%C3%BF_-_Station_Citiz.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-citiz.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Voiture et petit panneau",
+    "ru": "Машина и небольшая табличка"
+  },
+  "des-cargo": {
+    "author": "Aeroceanaute",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_Cargo.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-cargo.jpg",
+    "width": 960,
+    "height": 702,
+    "fr": "Cycle vu de profil",
+    "ru": "Велосипед сбоку"
+  },
+  "des-vichyparking": {
+    "author": "TCY",
+    "source": "https://commons.wikimedia.org/wiki/File:Borne_de_paiement_parking_Effia%2C_gare_de_Vichy.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-vichyparking.jpg",
+    "width": 320,
+    "height": 447,
+    "fr": "Vue de face d’un appareil en libre-service",
+    "ru": "Автомат самообслуживания спереди"
+  },
+  "des-ramp": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Dietrich_City_29_n%C2%B04_%28vue_arri%C3%A8re_droit%29_-_J%E2%80%99yBus_%28rampe_PMR_sortie%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-ramp.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Porte d’un véhicule collectif à l’arrêt",
+    "ru": "Открытая дверь стоящего общественного транспорта"
+  },
+  "des-camper": {
+    "author": "JLPC",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C5%93uil%26Giget_Borne_camping-car_2013.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-camper.jpg",
+    "width": 500,
+    "height": 698,
+    "fr": "Borne bleue près d’un chemin",
+    "ru": "Синяя колонка возле дорожки"
+  },
+  "des-waste": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9ch%C3%A8terie_-_Polliat_%28FR01%29_-_2026-08-26_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-suite/des-waste.jpg",
+    "width": 759,
+    "height": 353,
+    "fr": "Deux panneaux sur un espace enherbé",
+    "ru": "Два щита на газоне"
+  }
+}

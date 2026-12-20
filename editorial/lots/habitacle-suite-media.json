@@ -1,0 +1,86 @@
+{
+  "hs-warning": {
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Hazard_warning_flasher_button.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/warning.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Détail d’une planche de bord",
+    "ru": "Фрагмент панели в салоне"
+  },
+  "hs-reserve": {
+    "author": "Petar Milošević",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuel_gauge_%28Toyota_Corolla%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/reserve.jpg",
+    "width": 550,
+    "height": 650,
+    "fr": "Cadran éclairé d’un véhicule",
+    "ru": "Подсвеченный прибор автомобиля"
+  },
+  "hs-cruise": {
+    "author": "Ehsnils",
+    "source": "https://commons.wikimedia.org/wiki/File:CruiseControl.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/cruise.jpg",
+    "width": 927,
+    "height": 650,
+    "fr": "Bloc de touches photographié en gros plan",
+    "ru": "Блок кнопок крупным планом"
+  },
+  "hs-wash": {
+    "author": "Jacek Rużyczka",
+    "source": "https://commons.wikimedia.org/wiki/File:GM_multi-function_turn-signal_lever.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/wash.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Commande au volant et tableau de bord",
+    "ru": "Подрулевой переключатель и панель приборов"
+  },
+  "hs-level": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Close-up_on_the_headlight_switch_control_buttons.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/level.jpg",
+    "width": 434,
+    "height": 650,
+    "fr": "Commandes éclairées dans un habitacle",
+    "ru": "Подсвеченные органы управления в салоне"
+  },
+  "hs-airbag": {
+    "author": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_Traveller_Business_BlueHDi_2.0_12V_Outlet_%26_Passenger_Airbag_Switch.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/airbag.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Panneau d’un logement dans l’habitacle",
+    "ru": "Панель в нише салона"
+  },
+  "hs-mirrors": {
+    "author": "Ruben",
+    "source": "https://commons.wikimedia.org/wiki/File:SEAT_Cordoba_driver%27s_side_controls.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-suite/mirrors.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Garniture et commandes intérieures d’une porte",
+    "ru": "Обшивка и органы управления на двери"
+  }
+}

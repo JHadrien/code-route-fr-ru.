@@ -1,0 +1,110 @@
+{
+  "sms-4001": {
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_windscreen_washer.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4001.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Détail d’une carrosserie rouge",
+    "ru": "Деталь красного кузова"
+  },
+  "sms-4002": {
+    "author": "Raimond Spekking",
+    "source": "https://commons.wikimedia.org/wiki/File:Philips_H7_F925_Headlamp_bulb-6742.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4002.jpg",
+    "width": 440,
+    "height": 600,
+    "fr": "Intérieur d’une ampoule",
+    "ru": "Внутренняя часть лампы"
+  },
+  "sms-4003": {
+    "author": "Steve Morgan",
+    "source": "https://commons.wikimedia.org/wiki/File:Cable_chains_on_car_tire.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4003.jpg",
+    "width": 800,
+    "height": 536,
+    "fr": "Roue de voiture au bord de la neige",
+    "ru": "Колесо автомобиля у снега"
+  },
+  "sms-4006": {
+    "author": "Stealth3327",
+    "source": "https://commons.wikimedia.org/wiki/File:AED-trainingsample.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4006.jpg",
+    "width": 800,
+    "height": 450,
+    "fr": "Mannequin et appareil pendant une formation",
+    "ru": "Манекен и прибор во время обучения"
+  },
+  "sms-4009": {
+    "author": "Senior Airman Jared Lovett, U.S. Air Force",
+    "source": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_gives_life-saving_training_to_base_personnel_%289505910%29.jpg",
+    "licence": "Domaine public (gouvernement fédéral américain)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_gives_life-saving_training_to_base_personnel_%289505910%29.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4009.jpg",
+    "width": 800,
+    "height": 522,
+    "fr": "Exercice avec un mannequin",
+    "ru": "Учебное упражнение на манекене"
+  },
+  "sms-3008": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A51_tunnel_de_Sinard%2C_issue_de_secours.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/3008.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Paroi d’un tunnel avec signalisation",
+    "ru": "Стена тоннеля со знаками"
+  },
+  "sms-4004": {
+    "author": "Comfr",
+    "source": "https://commons.wikimedia.org/wiki/File:Tire_pressure_monitoring_system_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4004.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Roue de véhicule lourd de près",
+    "ru": "Колесо грузового транспорта крупным планом"
+  },
+  "sms-44337692": {
+    "author": "Benjamín Núñez González",
+    "source": "https://commons.wikimedia.org/wiki/File:Botiqu%C3%ADn_de_primeros_auxilios,_Madrid,_Espa%C3%B1a,_2015.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/44337692.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Contenu déballé d’une trousse",
+    "ru": "Разложенное содержимое аптечки"
+  },
+  "sms-4007": {
+    "author": "Senior Airman Elizabeth Baker, U.S. Air Force",
+    "source": "https://commons.wikimedia.org/wiki/File:Life-saving_skills-_86_MDG_offers_CPR%2C_AED_certs_%286076571%29.jpg",
+    "licence": "Domaine public (gouvernement fédéral américain)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Life-saving_skills-_86_MDG_offers_CPR%2C_AED_certs_%286076571%29.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-suite/4007.jpg",
+    "width": 800,
+    "height": 592,
+    "fr": "Deux personnes auprès d’un mannequin d’exercice",
+    "ru": "Два человека рядом с учебным манекеном"
+  }
+}
