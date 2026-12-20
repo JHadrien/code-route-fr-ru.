@@ -33,6 +33,10 @@ try{
  await page.locator('#loginName').fill('test');
  await page.locator('#loginPass').fill('test');
  await page.locator('#loginForm button').click();
+ const homeIcons=await page.locator('.homegrid button .home-category-icon').allTextContents();
+ assert.deepEqual(homeIcons,['📚','📝','🎬','🧠','🎯','📈']);
+ assert.equal(await page.locator('.homegrid .home-category-icon[aria-hidden="true"]').count(),6);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
  await page.locator('.homegrid button').first().click();
  assert.equal(await page.locator('.themeTile').count(),10);
  for(let g=0;g<10;g++){
