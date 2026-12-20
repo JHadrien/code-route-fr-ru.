@@ -1,0 +1,122 @@
+{
+  "os-trafficlight": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_de_l%27H%C3%B4pital_%28Vichy%29_-_Feu_vers_le_nord_2022-05-21.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/trafficlight.jpg",
+    "width": 810,
+    "height": 542,
+    "fr": "Vue sur la chaussée depuis le bord de la rue",
+    "ru": "Вид на проезжую часть с края улицы"
+  },
+  "os-fog": {
+    "author": "Gaétan Veillette",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte-Madeleine_%28Qu%C3%A9bec%29-Vue_du_mont-St-Hilaire_dans_le_brouillard%2C_%C3%A0_partir_de_la_route_116.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/fog.jpg",
+    "width": 810,
+    "height": 246,
+    "fr": "Paysage aperçu depuis les abords de la route",
+    "ru": "Пейзаж вблизи дороги"
+  },
+  "os-work": {
+    "author": "SashiRolls",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramide_%28road_works%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/work.jpg",
+    "width": 710,
+    "height": 560,
+    "fr": "Vue d’une rue au pied d’un monument",
+    "ru": "Вид улицы у подножия памятника"
+  },
+  "os-curve": {
+    "author": "Rémih",
+    "source": "https://commons.wikimedia.org/wiki/File:Route_d%C3%A9partementale_91b_%40_Champagny_le_Haut_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/curve.jpg",
+    "width": 747,
+    "height": 560,
+    "fr": "Vue entre des arbres",
+    "ru": "Вид между деревьями"
+  },
+  "os-bus": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Voiture_gar%C3%A9e_dans_un_couloir_de_bus_rue_du_D%C3%A9part_%C3%A0_Paris_le_22_mai_2015.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/bus.jpg",
+    "width": 810,
+    "height": 540,
+    "fr": "Chaussée et trottoir devant un immeuble",
+    "ru": "Проезжая часть и тротуар перед зданием"
+  },
+  "os-height": {
+    "author": "Mcivory",
+    "source": "https://commons.wikimedia.org/wiki/File:Automatic_level_crossing_with_height_restrictions.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/height.jpg",
+    "width": 810,
+    "height": 540,
+    "fr": "Équipements et panneaux au bord d’une traversée",
+    "ru": "Оборудование и знаки у переезда"
+  },
+  "os-phone2": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Smartphone_mounted_on_car_dashboard_during_a_drive_in_a_modern_vehicle_with_a_focus_on_navigation_use.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/phone2.jpg",
+    "width": 810,
+    "height": 540,
+    "fr": "Détail de l’habitacle d’une voiture",
+    "ru": "Деталь салона автомобиля"
+  },
+  "os-helmet2": {
+    "author": "MediaPhoto.Org",
+    "source": "https://commons.wikimedia.org/wiki/File:Motorcycle_helmet.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/helmet2.jpg",
+    "width": 747,
+    "height": 560,
+    "fr": "Équipement posé près d’un deux-roues",
+    "ru": "Снаряжение рядом с двухколёсным транспортом"
+  },
+  "os-fuel": {
+    "author": "Benoît Prieur (1975–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Station_essence_-_aire_autoroute.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/fuel.jpg",
+    "width": 747,
+    "height": 560,
+    "fr": "Station-service vue depuis le bord du parking",
+    "ru": "Вид на автозаправку с края парковки"
+  },
+  "os-recycle": {
+    "author": "Benoît Prieur (1975–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Recyclage_des_huiles_usag%C3%A9es_%28Caudan_Waterfront%2C_h%C3%B4tel%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/observation-soir/recycle.jpg",
+    "width": 420,
+    "height": 560,
+    "fr": "Deux contenants posés contre un mur",
+    "ru": "Два контейнера у стены"
+  }
+}
