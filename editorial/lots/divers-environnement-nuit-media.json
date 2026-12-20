@@ -1,0 +1,74 @@
+{
+  "den-disk": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_B6b3_zone_de_stationnement_%C3%A0_disque%2C_panonceau_M6c_2_h_maxi.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-nuit/den-disk.jpg",
+    "width": 629,
+    "height": 365,
+    "fr": "Scène de stationnement et signalisation",
+    "ru": "Сцена со стоящими машинами и знаком"
+  },
+  "den-encounter": {
+    "author": "Hydrel",
+    "source": "https://commons.wikimedia.org/wiki/File:Zone_de_rencontre_Poissy.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-nuit/den-encounter.jpg",
+    "width": 960,
+    "height": 619,
+    "fr": "Panneau d’information près du trottoir",
+    "ru": "Информационный щит у тротуара"
+  },
+  "den-tirepile": {
+    "author": "Thomas Nugent",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_tyres_-_geograph.org.uk_-_839826.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-nuit/den-tirepile.jpg",
+    "width": 582,
+    "height": 273,
+    "fr": "Terrain et objets au sol",
+    "ru": "Площадка и предметы на земле"
+  },
+  "den-buscharge": {
+    "author": "RHaworth",
+    "source": "https://commons.wikimedia.org/wiki/File:Bexleyheath_bus_pantograph_23A107.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-environnement-nuit/den-buscharge.jpg",
+    "width": 960,
+    "height": 750,
+    "fr": "Bus arrêté près d’une structure",
+    "ru": "Автобус рядом со стационарной конструкцией"
+  },
+  "den-areservice": {
+    "author": "Parisdreux",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoroute_fran%C3%A7aise_A71_-_Aires_du_Centre_de_la_France.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-nuit/den-areservice.jpg",
+    "width": 739,
+    "height": 576,
+    "fr": "Panneaux en bord d’autoroute",
+    "ru": "Указатели у автомагистрали"
+  },
+  "den-coupler": {
+    "author": "Holger Jakobs",
+    "source": "https://commons.wikimedia.org/wiki/File:Coupling_caravan_car.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-nuit/den-coupler.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Ensemble d’éléments entre deux véhicules",
+    "ru": "Узлы между двумя транспортными средствами"
+  }
+}

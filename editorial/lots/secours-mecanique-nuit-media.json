@@ -1,0 +1,86 @@
+{
+  "smn-5001": {
+    "author": "actfastmed",
+    "source": "https://commons.wikimedia.org/wiki/File:Act%2BFast_anti_choking_trainer_training.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/5001.jpg",
+    "width": 800,
+    "height": 527,
+    "fr": "Exercice avec deux adultes et un enfant",
+    "ru": "Упражнение с двумя взрослыми и ребёнком"
+  },
+  "smn-5002": {
+    "author": "Minja Klarić",
+    "source": "https://commons.wikimedia.org/wiki/File:Pediatric_CPR_training_mannequin_%28infant%29-bs.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/5002.jpg",
+    "width": 352,
+    "height": 600,
+    "fr": "Mannequin d’exercice posé à plat",
+    "ru": "Учебный манекен в положении лёжа"
+  },
+  "smn-4011": {
+    "author": "Ehsnils",
+    "source": "https://commons.wikimedia.org/wiki/File:Lighted_Rear_Fog.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/4011.jpg",
+    "width": 800,
+    "height": 261,
+    "fr": "Partie arrière d’une voiture dans l’obscurité",
+    "ru": "Задняя часть автомобиля в темноте"
+  },
+  "smn-4012": {
+    "author": "Harrikkamies",
+    "source": "https://commons.wikimedia.org/wiki/File:Brake_lights.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Brake_lights.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/4012.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Voiture vue de derrière, de nuit",
+    "ru": "Вид автомобиля сзади ночью"
+  },
+  "smn-4013": {
+    "author": "Schumi4ever",
+    "source": "https://commons.wikimedia.org/wiki/File:Tire_code.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/4013.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Inscriptions sur le flanc d’un pneu",
+    "ru": "Надписи на боковине шины"
+  },
+  "smn-5004": {
+    "author": "JEG14 ; lisibilité du cadran retouchée par Ich",
+    "source": "https://commons.wikimedia.org/wiki/File:ReifendruckPruefen.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:ReifendruckPruefen.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/5004.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Cadran à aiguille près d’une roue",
+    "ru": "Стрелочный прибор у колеса"
+  },
+  "smn-5005": {
+    "author": "Mariordo (Mario Roberto Duran Ortiz)",
+    "source": "https://commons.wikimedia.org/wiki/File:Typical_FlexFuel_filler_door_label_and_yellow_cap_12_MIA_12_2008.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-nuit/5005.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Trappe ouverte et bouchon",
+    "ru": "Открытый лючок и крышка"
+  }
+}

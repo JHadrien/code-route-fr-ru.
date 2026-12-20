@@ -1,0 +1,98 @@
+{
+  "crn-peage-carte": {
+    "author": "Raimond Spekking",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoroute_A2_-_Barri%C3%A8re_de_p%C3%A9age_de_Hordain-5699.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/49493266.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Panneaux et voies d’approche d’une gare de péage",
+    "ru": "Знаки и полосы у пункта оплаты"
+  },
+  "crn-non-deneigee": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_route_non_d%C3%A9neig%C3%A9e_-_RD_15_-_Pointre_(Jura,_France)_-_jan_2018.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/65832145.jpg",
+    "width": 860,
+    "height": 650,
+    "fr": "Panneau d’information le long d’une route forestière",
+    "ru": "Информационный знак у лесной дороги"
+  },
+  "crn-vuache-ensemble": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A40_signalisation_entr%C3%A9e_est_tunnel_du_Vuache.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/69543095.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation à l’entrée d’un tunnel routier",
+    "ru": "Дорожные знаки у въезда в тоннель"
+  },
+  "crn-descente": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucenay_-_Panneau_descente_%C3%A0_20_%25_(sept_2018).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/74159487.jpg",
+    "width": 486,
+    "height": 650,
+    "fr": "Deux panneaux routiers à la campagne",
+    "ru": "Два дорожных знака за городом"
+  },
+  "crn-cercle-blanc": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_B0_Pneus_Cha%C3%AEnes_Neige_Obligatoire_Chemin_Bas_Garenne_Beauregard_Ain_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/92684930.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Ensemble de panneaux dans une rue",
+    "ru": "Группа знаков на улице"
+  },
+  "crn-gravillonnage": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_de_travaux_%C3%A0_Saint-Gervais-de-Vic_le_10_juin_2022.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/119353682.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Panneau temporaire au bord d’une chaussée",
+    "ru": "Временный щит у дороги"
+  },
+  "crn-jalonnement-camions": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_de_Vichy_%C3%A0_l%27intersection_avec_l%27avenue_de_Cusset,_vers_Vichy_(Abrest)_(1)_2022-07-14.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/120499192.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Jalonnement et chaussées à un carrefour",
+    "ru": "Указатели и проезжие части на перекрёстке"
+  },
+  "crn-marge-sous-arche": {
+    "author": "Андрей Романенко",
+    "source": "https://commons.wikimedia.org/wiki/File:The_road_tunnel_on_Rue_du_Volga_in_Paris.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-nuit/22292040.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Chaussée sous une arche en pierre",
+    "ru": "Проезжая часть под каменной аркой"
+  }
+}

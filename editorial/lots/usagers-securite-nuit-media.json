@@ -1,0 +1,110 @@
+{
+  "upn-lap": {
+    "author": "Beademung → https://de.wikipedia.org/wiki/Benutzer:Beademung",
+    "source": "https://commons.wikimedia.org/wiki/File:Zweipunkt-Beckengurt.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/lap.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Détail sur l’assise",
+    "ru": "Деталь на подушке сиденья"
+  },
+  "upn-gurt": {
+    "author": "Alexauto321",
+    "source": "https://commons.wikimedia.org/wiki/File:Gurtairbag.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/gurt.jpg",
+    "width": 500,
+    "height": 669,
+    "fr": "Démonstration sur un siège automobile",
+    "ru": "Демонстрация на автомобильном сиденье"
+  },
+  "upn-curtain": {
+    "author": "Brandweer Dodewaard, NL",
+    "source": "https://commons.wikimedia.org/wiki/File:Curtainairbags.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/curtain.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Habitacle, vue depuis le côté",
+    "ru": "Салон автомобиля, вид сбоку"
+  },
+  "upn-coque": {
+    "author": "Mac",
+    "source": "https://commons.wikimedia.org/wiki/File:Babycarseat.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/coque.jpg",
+    "width": 497,
+    "height": 750,
+    "fr": "Dispositif pour enfant posé au sol",
+    "ru": "Детское устройство на полу"
+  },
+  "upn-harnais": {
+    "author": "Cschirp",
+    "source": "https://commons.wikimedia.org/wiki/File:Child_car_seat.JPG",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/harnais.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Siège multicolore vu de face",
+    "ru": "Разноцветное кресло, вид спереди"
+  },
+  "upn-teddy": {
+    "author": "Nenad Stojkovic from Srbija",
+    "source": "https://commons.wikimedia.org/wiki/File:Teddy_bear_toy_in_a_medical_mask_is_sitting_in_a_child_seat_in_the_car._%2849894805893%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/teddy.jpg",
+    "width": 500,
+    "height": 749,
+    "fr": "Mise en situation avec une peluche",
+    "ru": "Учебная ситуация с мягкой игрушкой"
+  },
+  "upn-adulte": {
+    "author": "State Farm",
+    "source": "https://commons.wikimedia.org/wiki/File:Female_driver_buckling_seatbelt.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/adulte.jpg",
+    "width": 500,
+    "height": 750,
+    "fr": "Geste d’une personne à bord",
+    "ru": "Действие человека в автомобиле"
+  },
+  "upn-annemasse": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Bande_cyclable_avenue_Charles-De-Gaulle_Annemasse.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/annemasse.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Rue et accès sur le côté droit",
+    "ru": "Улица и въезд справа"
+  },
+  "upn-balisage": {
+    "author": "Pehaha",
+    "source": "https://commons.wikimedia.org/wiki/File:Intersection_rues_Hochfelden_Oberhausbergen_191013.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-nuit/balisage.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Abords d’un carrefour en travaux",
+    "ru": "Подход к перекрёстку во время работ"
+  }
+}

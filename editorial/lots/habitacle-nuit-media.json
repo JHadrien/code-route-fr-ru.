@@ -1,0 +1,86 @@
+{
+  "hn-degivrage": {
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_window_heating_20180405.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-nuit/degivrage.jpg",
+    "width": 960,
+    "height": 676,
+    "fr": "Gros plan sur une vitre de voiture",
+    "ru": "Автомобильное стекло крупным планом"
+  },
+  "hn-frein-levier": {
+    "author": "Ballista",
+    "source": "https://commons.wikimedia.org/wiki/File:Handbrake_lever.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-nuit/frein-levier.jpg",
+    "width": 960,
+    "height": 708,
+    "fr": "Détail d’une console d’habitacle",
+    "ru": "Фрагмент консоли в салоне"
+  },
+  "hn-glove": {
+    "author": "cadmanof50s",
+    "source": "https://commons.wikimedia.org/wiki/File:Glove_compartment.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-nuit/glove.jpg",
+    "width": 960,
+    "height": 718,
+    "fr": "Vue d’une planche de bord",
+    "ru": "Вид на переднюю панель автомобиля"
+  },
+  "hn-miroir-sale": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dirty_side_mirror_on_a_black_car_parked_in_a_sunny_urban_area.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-nuit/miroir-sale.jpg",
+    "width": 567,
+    "height": 850,
+    "fr": "Détail extérieur d’une voiture",
+    "ru": "Внешняя деталь автомобиля"
+  },
+  "hn-tableau-graphique": {
+    "author": "Ahanix1989",
+    "source": "https://commons.wikimedia.org/wiki/File:Graphical_idiot_lights.JPG",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Graphical_idiot_lights.JPG#Licensing",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-nuit/tableau-graphique.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Détail du tableau de bord",
+    "ru": "Фрагмент панели приборов"
+  },
+  "hn-balayette": {
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_brush_for_car.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-nuit/balayette.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Outil posé au sol",
+    "ru": "Инструмент на земле"
+  },
+  "hn-permis-date": {
+    "author": "Celestin92",
+    "source": "https://commons.wikimedia.org/wiki/File:Permis_de_conduire_fran%C3%A7ais_2019_recto_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original (document déjà anonymisé dans la source).",
+    "src": "media/editorial/habitacle-nuit/permis-date.jpg",
+    "width": 810,
+    "height": 538,
+    "fr": "Recto d’un document anonymisé",
+    "ru": "Лицевая сторона обезличенного документа"
+  }
+}

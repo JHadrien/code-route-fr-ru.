@@ -1,0 +1,122 @@
+{
+  "im-honda": {
+    "author": "Qurren",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_Vezel_Hybrid_floor_console.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/honda.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Console dans un habitacle",
+    "ru": "Консоль в салоне"
+  },
+  "im-clim": {
+    "author": "Thomas doerfer",
+    "source": "https://commons.wikimedia.org/wiki/File:Klimaanlage_manuell.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/clim.jpg",
+    "width": 960,
+    "height": 486,
+    "fr": "Commande rectangulaire en gros plan",
+    "ru": "Прямоугольная кнопка крупным планом"
+  },
+  "im-cargo": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Cargo_Net_Keeps_Luggage_In_%285653379279%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/cargo.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Coffre ouvert d’un véhicule",
+    "ru": "Открытый багажник автомобиля"
+  },
+  "im-rack": {
+    "author": "DanTD",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_Miata_with_trunk_rack.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/rack.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "File de voitures vue de l’intérieur",
+    "ru": "Ряд машин, вид из салона"
+  },
+  "im-adjust": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Passenger_Seat_Adjustment_Controls_-_2015.5_Volvo_V60_T6_R-Design_%2816332096601%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/adjust.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Détail à la base d’un siège",
+    "ru": "Детали у основания сиденья"
+  },
+  "im-lever": {
+    "author": "Elmschrat",
+    "source": "https://commons.wikimedia.org/wiki/File:Handbremshebel.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/lever.jpg",
+    "width": 863,
+    "height": 650,
+    "fr": "Voiture en coupe, exposée dans un musée",
+    "ru": "Автомобиль в разрезе, музейный экспонат"
+  },
+  "im-ceiling": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceiling_light_and_ventilation_controls_in_a_vehicle_cabin.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/ceiling.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Détail en hauteur dans l’habitacle",
+    "ru": "Деталь в верхней части салона"
+  },
+  "im-ford": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_Climate_Controls_of_2011_Ford_Explorer_%286615646655%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/ford.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Commandes destinées aux places arrière",
+    "ru": "Органы управления для задних мест"
+  },
+  "im-driverseat": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Driver%27s_Seat_Controls_-_2013_Volvo_S60_T5_AWD_%288388958787%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/driverseat.jpg",
+    "width": 504,
+    "height": 650,
+    "fr": "Commandes au bord d’un siège",
+    "ru": "Кнопки сбоку сиденья"
+  },
+  "im-audi": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_dashboard_controls_show_settings_for_air_conditioning_lighting_and_other_features.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/installation-minuit/audi.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Détail du tableau de bord près d’un aérateur",
+    "ru": "Деталь передней панели рядом с дефлектором"
+  }
+}
