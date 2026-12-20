@@ -1,0 +1,11 @@
+:root{color-scheme:light;font:1rem/1.5 system-ui,sans-serif;background:#eff4ed;color:#173b29}
+*{box-sizing:border-box}main{max-width:740px;margin:auto;padding:14px}header{margin-bottom:20px}header h1{font-size:clamp(1.35rem,5vw,2rem);line-height:1.2}
+header p:first-child{letter-spacing:.13em;font-weight:650;font-size:.73rem}
+#quiz{padding:15px;background:white;border:1px solid #afc7b5;border-radius:14px}#quiz h2{font-size:1.25rem}
+img{width:100%;height:auto;max-height:430px;object-fit:contain;display:block;background:#e2ebe4;border-radius:9px}
+figure{margin:0 auto 12px}figcaption{text-align:center;margin:8px 0;color:#315b43}button{background:white;color:inherit;font:inherit;border:1px solid #7d9f86;border-radius:8px;padding:8px 12px}
+.answers{display:grid;gap:8px;margin:12px 0}.answers button{text-align:left;min-height:44px}
+button:disabled{opacity:.55}button:focus-visible{outline:3px solid #25658f;outline-offset:3px}
+button.primary{background:#215c43;color:white}.line-ru{display:block;color:#385748;font-size:.91em}
+#feedback{margin:8px 0;padding:8px 12px;background:#eff7ef;border-inline-start:4px solid #408562}
+dialog{max-width:min(98vw,960px);max-height:100dvh;border:0;border-radius:8px}dialog img{max-height:78dvh;object-fit:contain}

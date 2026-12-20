@@ -1,0 +1,9 @@
+# Nouveau parcours à photos indispensables (brouillon, non publié)
+
+Chaque question de ce lot part d’une photo réelle et d’un indice qu’il faut aller chercher dans le cadre. Le bon choix ne doit pas être donné par l’énoncé. Les conditions supplémentaires (par exemple « s’il commande ma voie ») sont mentionnées uniquement pour poser correctement la règle.
+
+- Un même fichier, une même source originale ou un dérivé de cette source ne peut être repris pour une autre question. Les dix vidéos réelles déjà préparées restent un mode distinct.
+- Dans une future page de quiz, placer le visuel avant les choix, permettre le zoom, et signaler un échec de chargement (réessayer/revenir) au lieu de demander de deviner. Les légendes de réponse et l’indice ne sont affichés qu’au corrigé.
+- Ne pas réaffecter les identifiants historiques ni modifier la progression du site public tant que le nouveau catalogue n’a pas les 50 séries et les trois examens complets.
+- Conserver la provenance et la licence de la photo telle qu’indiquée dans les crédits de l’original ; ne pas substituer une illustration générée ou une image générique.
+- Vérification structurelle : `node editorial/audit.mjs`. La pertinence de l’indice se relit sur les pixels et ne s’établira jamais par le test du fichier seul.
