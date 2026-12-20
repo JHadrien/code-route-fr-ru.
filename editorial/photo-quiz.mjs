@@ -1,8 +1,7 @@
-import first from './observations-photos.mjs';
-import second from './observations-photos-lot2.mjs';
-const items=[...first,...second];
+const response=await fetch('./aperçu.json');
+if(!response.ok)throw Error('Impossible de charger le brouillon.');
+const data=await response.json(), items=data.questions, catalog=data.media;
 const root=document.querySelector('#quiz'), status=document.querySelector('#status');
-const catalog=window.PERMIT_PHOTOS;
 let pos=0,good=0;
 function element(tag,text='',attrs={}){
  const x=document.createElement(tag);if(text)x.textContent=text;

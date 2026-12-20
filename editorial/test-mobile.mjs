@@ -10,7 +10,7 @@ const server=http.createServer(async(req,res)=>{
  if(!dest.href.startsWith(root.href))return res.writeHead(403).end();
  try{
   const path=fileURLToPath(dest);
-  res.writeHead(200,{'Content-Type':path.endsWith('.html')?'text/html; charset=utf-8':path.endsWith('.css')?'text/css':path.endsWith('.jpg')?'image/jpeg':'text/javascript; charset=utf-8'});
+  res.writeHead(200,{'Content-Type':path.endsWith('.html')?'text/html; charset=utf-8':path.endsWith('.css')?'text/css':path.endsWith('.jpg')?'image/jpeg':path.endsWith('.json')?'application/json; charset=utf-8':'text/javascript; charset=utf-8'});
   res.end(await fs.readFile(dest));
  }catch{res.end('export default [];')}
 });

@@ -1,0 +1,86 @@
+{
+  "up-shared": {
+    "author": "EURIST e.V.",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_Shared_Bike%2C_Bus_and_Taxi_Lane.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/shared.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Voie parisienne, véhicules et déplacements",
+    "ru": "Улица Парижа, транспорт и движение"
+  },
+  "up-marseille": {
+    "author": "Ianaré",
+    "source": "https://commons.wikimedia.org/wiki/File:Tramway_Marseille_Sadi_Carnot_2.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/marseille.jpg",
+    "width": 960,
+    "height": 660,
+    "fr": "Carrefour de nuit au centre de Marseille",
+    "ru": "Ночной перекрёсток в центре Марселя"
+  },
+  "up-pets": {
+    "author": "Jernej Furman from Slovenia",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_goes_for_a_ride_in_the_car._He_is_strapped_in_with_a_harness_that_attaches_to_the_seatbelt_for_safety._%2850012105472%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/pets.jpg",
+    "width": 810,
+    "height": 537,
+    "fr": "Siège d’un véhicule, vue depuis l’extérieur",
+    "ru": "Сиденье автомобиля, вид снаружи"
+  },
+  "up-childseat2": {
+    "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+    "source": "https://commons.wikimedia.org/wiki/File:Child_safety_seat._%282931714734%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/childseat2.jpg",
+    "width": 373,
+    "height": 560,
+    "fr": "Habitacle visible par une portière",
+    "ru": "Салон автомобиля, вид через открытую дверь"
+  },
+  "up-tracks": {
+    "author": "anonymous",
+    "source": "https://commons.wikimedia.org/wiki/File:Tramway_track_02.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/tracks.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Détail d’un équipement roulant au sol",
+    "ru": "Деталь колеса у дорожного покрытия"
+  },
+  "up-isofix": {
+    "author": "Tetris L",
+    "source": "https://commons.wikimedia.org/wiki/File:Isofix_seat.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/isofix.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Détail agrandi d’une installation dans l’habitacle",
+    "ru": "Увеличенная деталь установки в салоне"
+  },
+  "up-airbag": {
+    "author": "StomboyCarGeek",
+    "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_2011_-_Multilanguage_Airbag_Label.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-passagers/airbag.jpg",
+    "width": 787,
+    "height": 750,
+    "fr": "Vignette d’avertissement du constructeur",
+    "ru": "Предупреждающая наклейка производителя"
+  }
+}

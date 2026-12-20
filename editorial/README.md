@@ -7,3 +7,5 @@ Chaque question de ce lot part d’une photo réelle et d’un indice qu’il fa
 - Ne pas réaffecter les identifiants historiques ni modifier la progression du site public tant que le nouveau catalogue n’a pas les 50 séries et les trois examens complets.
 - Conserver la provenance et la licence de la photo telle qu’indiquée dans les crédits de l’original ; ne pas substituer une illustration générée ou une image générique.
 - Vérification structurelle : `node editorial/audit.mjs`. La pertinence de l’indice se relit sur les pixels et ne s’établira jamais par le test du fichier seul.
+
+Pour recréer l’aperçu à partir de tous les lots validés : `node editorial/catalogue.mjs --preview`. Le drapeau `--release` refuse la publication tant que les 1 159 places photo ne sont pas remplies. Les 10 questions vidéo authentiques restent séparées.

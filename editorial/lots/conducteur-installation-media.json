@@ -1,0 +1,26 @@
+{
+  "ci-dashboard": {
+    "src": "media/editorial/conducteur-installation/dashboard.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lightmatter_Dashboard.jpg",
+    "licence": "CC BY 1.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/1.0/",
+    "author": "By Aaron Logan",
+    "fr": "Combiné d’instruments",
+    "ru": "Приборная панель",
+    "width": 636,
+    "height": 236,
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "ci-driver": {
+    "source": "https://commons.wikimedia.org/wiki/File:Inside_the_Car.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "Mati10justin",
+    "src": "media/editorial/conducteur-installation/driver.jpg",
+    "fr": "Habitacle automobile",
+    "ru": "Салон автомобиля",
+    "width": 420,
+    "height": 560,
+    "adaptation": "Redimensionnement JPEG."
+  }
+}
