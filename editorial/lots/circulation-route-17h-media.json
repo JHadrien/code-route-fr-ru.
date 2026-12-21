@@ -1,0 +1,98 @@
+{
+  "cr17-charge-vehicule-proche": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:A89E_Fr_-_O_Franchissement_du_col_de_Cervi%C3%A8res.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-17h/7734596-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Circulation avant un col",
+    "ru": "Движение перед перевалом"
+  },
+  "cr17-feu-et-repeteur": {
+    "author": "Filo gèn'",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_de_Pointe-%C3%A0-Pitre.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-17h/85226058-anon.jpg",
+    "width": 492,
+    "height": 650,
+    "fr": "Panneau et signal lumineux près d’une place",
+    "ru": "Дорожный знак и световой сигнал у площади"
+  },
+  "cr17-schema-fleches": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Clermont-Ferrand_D_769_affectation_de_voies.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-17h/18904904.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Panneau et marquage à l’approche d’un pont",
+    "ru": "Знак и разметка перед мостом"
+  },
+  "cr17-stationnement-perpendiculaire": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_G%C3%A9n%C3%A9ral_Leclerc_-_Charenton-le-Pont_(FR94)_-_2020-10-17_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-17h/95157007-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Rue bordée de places de stationnement",
+    "ru": "Улица с парковочными местами"
+  },
+  "cr17-indication-automatique": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Chessy_(Rh%C3%B4ne)_-_Panneau_A7_passage_%C3%A0_niveau_avec_balise_J10_150_m_(ao%C3%BBt_2018).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-17h/72131947.jpg",
+    "width": 486,
+    "height": 650,
+    "fr": "Ensemble de panneaux le long d’une rue",
+    "ru": "Комплект знаков вдоль улицы"
+  },
+  "cr17-lateral-versus-voies": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:A89_depuis_le_pont_pr%C3%A8s_du_col_de_Cervi%C3%A8res,_vers_Lyon_2022-04-17.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-17h/116985008.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Vue sur des chaussées séparées",
+    "ru": "Вид на разделённые проезжие части"
+  },
+  "cr17-indices-face-arriere": {
+    "author": "Poudou99  / aka Kootshisme",
+    "source": "https://commons.wikimedia.org/wiki/File:Villab%C3%A9-IMG_3030.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-17h/37645308-anon.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Trafic observé à côté d’une chaussée",
+    "ru": "Вид на транспорт рядом с дорогой"
+  },
+  "cr17-porte-accessible-tram": {
+    "author": "Smiley.toerist",
+    "source": "https://commons.wikimedia.org/wiki/File:Nantes_tram_2026_05.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-17h/200396067-anon.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Véhicules collectifs le long d’un quai",
+    "ru": "Общественный транспорт у платформы"
+  }
+}

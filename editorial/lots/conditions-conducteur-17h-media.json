@@ -1,0 +1,38 @@
+{
+  "cond17h-regen": {
+    "src": "media/editorial/conditions-conducteur-17h/regen.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue par l’une des vitres de l’habitacle.",
+    "ru": "Вид через одно из стёкол салона.",
+    "author": "Famartin",
+    "source": "https://commons.wikimedia.org/wiki/File:2013-01-24_Glaze_from_freezing_rain_on_a_car_in_Elko%2C_Nevada.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "cond17h-ice": {
+    "src": "media/editorial/conditions-conducteur-17h/ice.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Une surface vitrée vue depuis l’habitacle.",
+    "ru": "Стеклянная поверхность, снятая из салона.",
+    "author": "Sb2s3",
+    "source": "https://commons.wikimedia.org/wiki/File:Ice_formation_on_vehicle_windshield.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "cond17h-dust": {
+    "src": "media/editorial/conditions-conducteur-17h/dust.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Vue rapprochée du bas d’un pare-brise.",
+    "ru": "Крупный план нижней части лобового стекла.",
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_car_parked_in_garage_with_dusty_windshield_and_wiper_blade_during_the_daytime.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

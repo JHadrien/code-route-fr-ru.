@@ -1,0 +1,38 @@
+{
+  "obs17h-taxi": {
+    "src": "media/editorial/observations-conducteur-17h/taxi.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Vue à travers une portière avant.",
+    "ru": "Вид через переднюю дверь.",
+    "author": "TAKA@P.P.R.S",
+    "source": "https://commons.wikimedia.org/wiki/File:Taxi_driver_and_dog_on_car_in_Taipei.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG. Visage anonymisé."
+  },
+  "obs17h-retro": {
+    "src": "media/editorial/observations-conducteur-17h/retro.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Une chaussée et un rétroviseur extérieur.",
+    "ru": "Проезжая часть и наружное зеркало.",
+    "author": "Carmen Aurrecoechea / National Park Service, Joshua Tree National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Storm_clouds_in_mirror_view_%2852353810689%29.jpg",
+    "licence": "Domaine public (US National Park Service)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Storm_clouds_in_mirror_view_%2852353810689%29.jpg#Licensing",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "obs17h-brume": {
+    "src": "media/editorial/observations-conducteur-17h/brume.jpg",
+    "width": 433,
+    "height": 650,
+    "fr": "Route bordée d’arbres, au pied d’une montagne.",
+    "ru": "Дорога с деревьями у подножия горы.",
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Scenic_morning_drive_along_a_winding_road_with_fog_and_sunlight_in_the_mountains.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

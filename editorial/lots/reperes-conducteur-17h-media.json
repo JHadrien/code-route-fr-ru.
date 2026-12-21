@@ -1,0 +1,38 @@
+{
+  "repc17-bord": {
+    "src": "media/editorial/reperes-conducteur-17h/bord.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Une route à côté d’un champ.",
+    "ru": "Дорога рядом с полем.",
+    "author": "DS Pugh / Flooding beside the road (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Flooding_beside_the_road_-_geograph.org.uk_-_7059482.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "repc17-panne": {
+    "src": "media/editorial/reperes-conducteur-17h/panne.jpg",
+    "width": 960,
+    "height": 585,
+    "fr": "Un véhicule dans une zone inondée.",
+    "ru": "Автомобиль на затопленном участке.",
+    "author": "Nigel Mykura / Abandoned Car in Floodwater (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Car_in_Floodwater_-_geograph.org.uk_-_1158977.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG. Personne floutée."
+  },
+  "repc17-nuit": {
+    "src": "media/editorial/reperes-conducteur-17h/nuit.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Une courbe sous des éclairages nocturnes.",
+    "ru": "Поворот дороги при ночном освещении.",
+    "author": "Hermes from mars",
+    "source": "https://commons.wikimedia.org/wiki/File:Route_de_nuit.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

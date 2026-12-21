@@ -1,0 +1,50 @@
+{
+  "sm17-7502": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9hicule_de_service_accident%C3%A9_sur_l%27aire_d%27autoroute_de_Mont%C3%A9limar_sur_la_A7_%C3%A0_Allan_le_13_f%C3%A9vrier_2017_-_4.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Version reproduite sous CC BY-SA 3.0.",
+    "src": "media/editorial/secours-mecanique-17h/7502.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Véhicule de balisage à l’arrêt",
+    "ru": "Машина дорожной службы на стоянке"
+  },
+  "sm17-7503": {
+    "author": "Raimond Spekking",
+    "source": "https://commons.wikimedia.org/wiki/File:Firefighters%2C_post-extinguishing_work_on_a_burnt-out_passenger_car%2C_I-19%2C_Slovakia-0629.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Visages, marquages ou immatriculations floutés selon l’image. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-17h/7503.jpg",
+    "width": 800,
+    "height": 450,
+    "fr": "Intervention près d’une voiture",
+    "ru": "Работа спасателей возле автомобиля"
+  },
+  "sm17-7506": {
+    "author": "Oregon Department of Transportation (Kacey L. Davey)",
+    "source": "https://commons.wikimedia.org/wiki/File:EmergencyKit_%2851799078467%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné ; recadrage sur les éléments de la question.",
+    "src": "media/editorial/secours-mecanique-17h/7506.jpg",
+    "width": 800,
+    "height": 451,
+    "fr": "Matériel dans un coffre",
+    "ru": "Снаряжение в багажнике"
+  },
+  "sm17-7507": {
+    "author": "Florian Pépellin",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_%C3%A0_St-Michel-de-Maurienne_suite_%C3%A0_%C3%A9boulement_de_2023_%282024%29.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné ; recadrage sur les éléments de la question. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-17h/7507.jpg",
+    "width": 611,
+    "height": 372,
+    "fr": "Deux groupes de panneaux à un carrefour",
+    "ru": "Две группы указателей на перекрёстке"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "h17-tapis": {
+    "author": "Keystones",
+    "source": "https://commons.wikimedia.org/wiki/File:Fitted-rubber-car-mats-image.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-17h/tapis.jpg",
+    "width": 850,
+    "height": 850,
+    "fr": "Plancher visible depuis la porte avant",
+    "ru": "Пол, видимый из передней двери"
+  },
+  "h17-boite-basse": {
+    "author": "CZmarlin (Christopher Ziemnowicz)",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Dodge_Grand_Caravan_SE_in_silver_-_view_of_the_lower_glove_box_open.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-17h/boite-basse.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Tableau de bord côté passager",
+    "ru": "Приборная панель со стороны пассажира"
+  }
+}
