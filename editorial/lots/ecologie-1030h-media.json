@@ -1,0 +1,14 @@
+{
+  "eco1030-bornes-vides": {
+    "src": "media/editorial/ecologie-1030h/station.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Un espace aménagé devant une rue bordée d’arbres.",
+    "ru": "Оборудованная площадка перед улицей с деревьями.",
+    "author": "ErnestoLaPomme",
+    "source": "https://commons.wikimedia.org/wiki/File:Station_IDECycle_Lyautay-Alsace_Lorraine.jpeg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG ; véhicule en arrière-plan flouté."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "up1030-evac": {
+    "author": "Sushiflinger",
+    "source": "https://commons.wikimedia.org/wiki/File:Bus_Emergency_Exit.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/evac.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Équipement de l’habitacle d’un autobus",
+    "ru": "Деталь салона автобуса"
+  },
+  "up1030-lentille": {
+    "author": "dani31-at",
+    "source": "https://commons.wikimedia.org/wiki/File:Volvo_s60_2010_camera_side_4831427005_d827d7586e_z.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/lentille.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Extérieur d’une portière",
+    "ru": "Наружная часть двери автомобиля"
+  },
+  "up1030-equipe": {
+    "author": "MHM55",
+    "source": "https://commons.wikimedia.org/wiki/File:Chemin_des_Cr%C3%AAts-travaux-1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/equipe.jpg",
+    "width": 960,
+    "height": 386,
+    "fr": "Un autobus près d’un chantier",
+    "ru": "Автобус рядом с зоной дорожных работ"
+  },
+  "up1030-visibilite": {
+    "author": "Oksdfjkllrwe",
+    "source": "https://commons.wikimedia.org/wiki/File:Reflektoren_am_Rollator.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/visibilite.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Détail d’une aide à la marche",
+    "ru": "Деталь ходунков"
+  },
+  "up1030-trajectoire": {
+    "author": "Roger A Smith",
+    "source": "https://commons.wikimedia.org/wiki/File:A_heavy_haulage_vehicle_negotiating_a_roundabout_on_Pilton_Causeway_-_geograph.org.uk_-_7794973.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/trajectoire.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Un ensemble routier en cours de manœuvre",
+    "ru": "Автопоезд во время манёвра"
+  },
+  "up1030-deuxniveaux": {
+    "author": "Basili",
+    "source": "https://commons.wikimedia.org/wiki/File:Camion_de_transport_de_barri%C3%A8res_m%C3%A9talliques_-_P1280489.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/deuxniveaux.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Un véhicule chargé vu de côté",
+    "ru": "Гружёный автомобиль, вид сбоку"
+  },
+  "up1030-benne": {
+    "author": "BLW",
+    "source": "https://commons.wikimedia.org/wiki/File:BumperPull.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/benne.jpg",
+    "width": 960,
+    "height": 519,
+    "fr": "Véhicule avec une remorque vu de côté",
+    "ru": "Машина с прицепом, вид сбоку"
+  },
+  "up1030-valise": {
+    "author": "Jean-Pierre Bazard Jpbazard",
+    "source": "https://commons.wikimedia.org/wiki/File:Une_Triumph_roadster_TR3A_%282%29.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1030h/valise.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Voiture rouge à l’arrêt",
+    "ru": "Красный автомобиль на стоянке"
+  }
+}

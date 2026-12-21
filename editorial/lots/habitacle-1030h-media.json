@@ -1,0 +1,38 @@
+{
+  "h1030-porte-gelee": {
+    "author": "Kiwiev",
+    "source": "https://commons.wikimedia.org/wiki/File:Ice_on_frozen_car_door_-_This_photo_has_been_released_into_the_public_domain._There_are_no_copyrights_you_can_use_and_modify_this_photo_without_asking%2C_and_without_attribution.JPG",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1030h/porte-gelee.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Côté d’une voiture bleue",
+    "ru": "Бок синего автомобиля"
+  },
+  "h1030-vitesse-gelee": {
+    "author": "Oregon Department of Transportation",
+    "source": "https://commons.wikimedia.org/wiki/File:Frozen_speed_signs_%2832259661062%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1030h/vitesse-gelee.jpg",
+    "width": 528,
+    "height": 850,
+    "fr": "Deux panneaux superposés",
+    "ru": "Два знака один над другим"
+  },
+  "h1030-neige-voiture": {
+    "author": "MilesDewar1896",
+    "source": "https://commons.wikimedia.org/wiki/File:Accumulation_covering_car_in_Pleasant_Prairie_Wisconsin.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1030h/neige-voiture.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Voiture et clôture autour d’un accès",
+    "ru": "Автомобиль и ограда у подъезда"
+  }
+}

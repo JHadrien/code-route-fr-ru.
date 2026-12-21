@@ -1,0 +1,98 @@
+{
+  "cr1030-accotement-indication": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_C50_accotement_conseill%C3%A9_cycles_et_cyclomoteurs.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1030h/64342693-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Panneaux près d’un mur bas",
+    "ru": "Знаки у невысокой стены"
+  },
+  "cr1030-cote-cones-travaux": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoroute_A9_panneaux_A3b_CE2a_C28.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1030h/63884080-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Route rapide avec signalisation latérale",
+    "ru": "Скоростная дорога с боковой сигнализацией"
+  },
+  "cr1030-voie-disparait": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:D903_panneaux_C28_M1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1030h/51506109-anon.jpg",
+    "width": 980,
+    "height": 551,
+    "fr": "Courbe avec panneau bleu",
+    "ru": "Поворот с синим знаком"
+  },
+  "cr1030-chiffre-sous-danger": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_Durin_(Vichy)_-_VL_20,_vers_la_rue_des_Bartins_2025-12-14.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1030h/180260859.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Signalisation avant un ouvrage",
+    "ru": "Знаки перед дорожным сооружением"
+  },
+  "cr1030-surface-chemin": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Chemin_vers_le_plan_d%27eau_Jalicot_apr%C3%A8s_les_stades_(SGF)_2023-04-23.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1030h/133025338.jpg",
+    "width": 972,
+    "height": 650,
+    "fr": "Chaussée à proximité d’un pré",
+    "ru": "Дорога рядом с лугом"
+  },
+  "cr1030-prochaine-commune": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Billy_vers_Vichy_2015-08-12.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1030h/42286664.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Panneaux au bord d’une avenue",
+    "ru": "Знаки у проспекта"
+  },
+  "cr1030-ilot-deux-traversees": {
+    "author": "Panoramax / Gonéo",
+    "source": "https://panoramax.openstreetmap.fr/?pic=c914fa0c-1f56-4ef7-8359-ab02e8573cb9",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1030h/sd-5-0.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue d’une intersection",
+    "ru": "Вид на перекрёсток"
+  },
+  "cr1030-arbres-alignes": {
+    "author": "Panoramax / JLZIMMERMANN",
+    "source": "https://panoramax.openstreetmap.fr/?pic=d7e8e7fb-6a69-4052-b6e5-e97b64181c85",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1030h/sd-8-1.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue dans une rue en ville",
+    "ru": "Вид на городскую улицу"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "d1030-plug": {
+    "author": "Myke2020",
+    "source": "https://commons.wikimedia.org/wiki/File:Spark_plugs_old_and_replacement_7058.JPG",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Spark_plugs_old_and_replacement_7058.JPG#Licensing",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1030h/d1030-plug.jpg",
+    "width": 960,
+    "height": 611,
+    "fr": "Deux pièces près d’une surface de travail",
+    "ru": "Две детали на рабочей поверхности"
+  },
+  "d1030-bonnet": {
+    "author": "Nenad Stojkovic",
+    "source": "https://commons.wikimedia.org/wiki/File:Peugeot_205_cabrio_with_open_hood_in_auto_repair_shop.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1030h/d1030-bonnet.jpg",
+    "width": 388,
+    "height": 397,
+    "fr": "Automobile vue de face dans un atelier",
+    "ru": "Автомобиль спереди в мастерской"
+  },
+  "d1030-ds": {
+    "author": "Rundvald",
+    "source": "https://commons.wikimedia.org/wiki/File:Citroen-DS-capot-ouvert.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1030h/d1030-ds.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule à l’arrêt avec compartiment ouvert",
+    "ru": "Автомобиль с открытым отсеком"
+  },
+  "d1030-under": {
+    "author": "simonov",
+    "source": "https://commons.wikimedia.org/wiki/File:Underside.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1030h/d1030-under.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue du soubassement d’un véhicule",
+    "ru": "Вид на днище автомобиля"
+  },
+  "d1030-subaru": {
+    "author": "Mike Babcock from Peterborough, Ontario, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Under_Subaru%27s_hood_%283286822463%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1030h/d1030-subaru.jpg",
+    "width": 663,
+    "height": 439,
+    "fr": "Vue d’un compartiment mécanique",
+    "ru": "Вид моторного отсека"
+  }
+}

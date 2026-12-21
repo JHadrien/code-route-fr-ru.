@@ -1,0 +1,26 @@
+{
+  "p1030-terrasse-angle": {
+    "author": "Panoramax / Carto'Cité",
+    "source": "https://panoramax.openstreetmap.fr/?pic=31a7fa0e-ad29-4e0b-86da-b60dfc4bee8b",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-1030h/terrasse-angle.jpg",
+    "width": 660,
+    "height": 258,
+    "fr": "Un croisement étroit et ses abords.",
+    "ru": "Узкий перекрёсток и пространство рядом с ним."
+  },
+  "p1030-bordures-pierre": {
+    "author": "Panoramax / TheFighter137",
+    "source": "https://panoramax.openstreetmap.fr/?pic=1f1f12e6-8ab6-47fc-8824-b51733f3ffa0",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/pano-mobilite-1030h/bordures-pierre.jpg",
+    "width": 495,
+    "height": 274,
+    "fr": "Une rue bordée de façades en pierre.",
+    "ru": "Улица с каменными фасадами."
+  }
+}
