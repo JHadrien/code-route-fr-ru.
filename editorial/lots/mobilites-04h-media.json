@@ -1,0 +1,50 @@
+{
+  "env04-allex": {
+    "author": "Marianne Casamance",
+    "source": "https://commons.wikimedia.org/wiki/File:Allex_-_covoiturage.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/mobilites-04h/allex.jpg",
+    "width": 433,
+    "height": 650,
+    "fr": "Ensemble de panneaux sur un poteau",
+    "ru": "Несколько знаков на одном столбе"
+  },
+  "env04-arlac": {
+    "author": "Mspecht",
+    "source": "https://commons.wikimedia.org/wiki/File:Parc_Relais_de_M%C3%A9rignac_Arlac_%28Gironde%29.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/mobilites-04h/arlac.jpg",
+    "width": 855,
+    "height": 480,
+    "fr": "Façade et aménagements sur le parvis",
+    "ru": "Фасад и площадка перед зданием"
+  },
+  "env04-jons": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Jons_-_Borne_recharge_v%C3%A9hicule_%C3%A9lectrique_%28juin_2025%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/mobilites-04h/jons.jpg",
+    "width": 650,
+    "height": 640,
+    "fr": "Chaussée devant un équipement électrique",
+    "ru": "Площадка перед электрическим оборудованием"
+  },
+  "env04-saint": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Ferr%C3%A9ol-Trente-Pas_-_Borne_recharge_%C3%A9lectrique_%28sept_2026%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/mobilites-04h/saint.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Panneau et marquages près d’une borne",
+    "ru": "Знак и разметка возле терминала"
+  }
+}

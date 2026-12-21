@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 import first from './observations-photos.mjs';
 import second from './observations-photos-lot2.mjs';
+import { repartirPhotos } from './repartition-photos.mjs';
 
 const root=new URL('../',import.meta.url);
 const themes=['Circulation','Conducteur','Route','Autres usagers','Notions diverses','Premiers secours','Installation','Mécanique','Sécurité','Environnement'];
@@ -77,6 +78,12 @@ for(const [i,row] of entries.entries()){
 const missing=target.map((n,g)=>Math.max(0,n-total[g]));
 const result={questions:entries.length,lotsSansManifeste:incomplete,cible:target.reduce((s,n)=>s+n,0),restent:missing.reduce((s,n)=>s+n,0),parTheme:themes.map((nom,i)=>({nom,prêtes:total[i],cible:target[i]})),condition:'Un test ne peut pas garantir la pertinence visuelle ; contrôle éditorial obligatoire.'};
 console.log(JSON.stringify(result,null,2));
-if(process.argv.includes('--release'))assert(!result.restent&&!incomplete.length, 'Catalogue incomplet : publication interdite.');
+if(process.argv.includes('--release')){
+ assert(!result.restent&&!incomplete.length, 'Catalogue incomplet : publication interdite.');
+ const allocation=repartirPhotos(entries);
+ const actual=[...allocation.train.flat(2),...allocation.exams.flat(),...allocation.mixed.flat(),...allocation.reserve];
+ assert.equal(actual.length,entries.length,'Répartition : question perdue');
+ assert.equal(new Set(actual).size,actual.length,'Répartition : photo utilisée plusieurs fois');
+}
 
 if(process.argv.includes('--preview'))await fs.writeFile(new URL('aperçu.json',import.meta.url),JSON.stringify({questions:entries,media:Object.fromEntries(entries.map(q=>[q.photo,meta[q.photo]])),status:result})+'\n');

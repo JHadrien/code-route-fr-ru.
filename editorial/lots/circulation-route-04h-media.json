@@ -1,0 +1,98 @@
+{
+  "cr04-quand-verglas": {
+    "author": "Mathis73",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_dont_A4_(chauss%C3%A9e_glissante)_et_panonceau_M9z_(verglas)_pliables..jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/32628697.jpg",
+    "width": 620,
+    "height": 650,
+    "fr": "Deux panneaux et une route en courbe",
+    "ru": "Два знака и поворот дороги"
+  },
+  "cr04-rampe-physique": {
+    "author": "Misiryeong",
+    "source": "https://commons.wikimedia.org/wiki/File:Emergency_Escape_Ramp_on_Misiryeong_Penetrating_Road.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/45507955.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Deux branches d’une route à flanc de montagne",
+    "ru": "Две ветки дороги на горном склоне"
+  },
+  "cr04-deviation-crue": {
+    "author": "KiwiNeko14",
+    "source": "https://commons.wikimedia.org/wiki/File:FR_17_Port_d%27Envaux_-_Crue_de_la_Charente_et_ouverture_de_la_Chauss%C3%A9e_Saint-James.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/65821073.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation et accès routiers entre des arbres",
+    "ru": "Знаки и подъезды между деревьями"
+  },
+  "cr04-expression-spray": {
+    "author": "Lamiot",
+    "source": "https://commons.wikimedia.org/wiki/File:Embruns_neige_route_alsace.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/35570153.jpg",
+    "width": 907,
+    "height": 650,
+    "fr": "Vue à travers un pare-brise",
+    "ru": "Вид через лобовое стекло"
+  },
+  "cr04-glissiere-rail": {
+    "author": "JLZIMMERMANN",
+    "source": "https://commons.wikimedia.org/wiki/File:Bridge_road-railway_in_Courth%C3%A9zon.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/185012325.jpg",
+    "width": 980,
+    "height": 442,
+    "fr": "Vue d’infrastructures de transport sous un ouvrage",
+    "ru": "Транспортная инфраструктура под путепроводом"
+  },
+  "cr04-tunnel-balisage": {
+    "author": "Poudou99",
+    "source": "https://commons.wikimedia.org/wiki/File:A40_-_2014-08-25_-_MG_9522.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/35324514.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Chaussée à l’entrée d’un tunnel",
+    "ru": "Дорога у въезда в тоннель"
+  },
+  "cr04-convoi-debord": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Parc_%C3%A9olien_de_Pougny,_remorque_Nooteboom_(1).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-04h/73897380.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Matériel routier sur une aire",
+    "ru": "Дорожное оборудование на площадке"
+  },
+  "cr04-equipements-lateraux": {
+    "author": "Poudou99",
+    "source": "https://commons.wikimedia.org/wiki/File:A43_-_2012-07-12_-_IMG_5211.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des plaques lisibles.",
+    "src": "media/editorial/circulation-route-04h/36692266-anon.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Signalisation à un portail routier en montagne",
+    "ru": "Знаки у въезда в горное дорожное сооружение"
+  }
+}

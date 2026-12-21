@@ -1,0 +1,98 @@
+{
+  "h04-brume-a616": {
+    "author": "Nic Franklin-Woolley",
+    "source": "https://commons.wikimedia.org/wiki/File:Drivers_in_fog_on_A616_-_geograph.org.uk_-_1769976.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/brume-a616.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Route photographiée avec une visibilité réduite",
+    "ru": "Дорога в условиях ограниченной видимости"
+  },
+  "h04-radar-info": {
+    "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+    "source": "https://commons.wikimedia.org/wiki/File:SpeedFeedbackRoadSign.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/radar-info.jpg",
+    "width": 960,
+    "height": 636,
+    "fr": "Rue avec plusieurs panneaux",
+    "ru": "Улица с несколькими дорожными знаками"
+  },
+  "h04-tunnel-bastia": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_sud_du_tunnel_du_vieux_Port_%C3%A0_Bastia.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/tunnel-bastia.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue d’une entrée de tunnel",
+    "ru": "Вид на въезд в тоннель"
+  },
+  "h04-tunnel-grasse": {
+    "author": "Olivier Cleynen",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunnel_de_Grasse.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/tunnel-grasse.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Deux voies vues en plein jour",
+    "ru": "Два проезда при дневном свете"
+  },
+  "h04-tunnel-vru": {
+    "author": "Florian Pépellin",
+    "source": "https://commons.wikimedia.org/wiki/File:VRU_Chamb%C3%A9ry_depuis_tunnel_sud-est_%282014%29.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/tunnel-vru.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Portion de chaussée vue en hauteur",
+    "ru": "Участок дороги с высоты"
+  },
+  "h04-circulation-acces": {
+    "author": "oatsy40",
+    "source": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_%2849064122901%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/circulation-acces.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Carrefour vu de haut",
+    "ru": "Перекрёсток с высоты"
+  },
+  "h04-checks-avant": {
+    "author": "Arisepeter",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_dash.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-04h/checks-avant.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue du poste de conduite",
+    "ru": "Вид с места водителя"
+  },
+  "h04-tunnel-petite": {
+    "author": "France64160",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_tunnel_c%C3%B4t%C3%A9_francais_vue_2.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG et recadrage vers la signalisation.",
+    "src": "media/editorial/habitacle-04h/tunnel-petite.jpg",
+    "width": 814,
+    "height": 361,
+    "fr": "Approche d’un tunnel avec plusieurs panneaux",
+    "ru": "Подъезд к тоннелю с несколькими знаками"
+  }
+}

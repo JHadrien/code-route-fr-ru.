@@ -1,0 +1,98 @@
+{
+  "d04-towtruck": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Tow_truck_in_Paris_2012.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-04h/d04-towtruck.jpg",
+    "width": 849,
+    "height": 359,
+    "fr": "Véhicules dans une rue",
+    "ru": "Машины на улице"
+  },
+  "d04-pressurepoint": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Station_gonflage_des_pneus_%28ao%C3%BBt_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-04h/d04-pressurepoint.jpg",
+    "width": 233,
+    "height": 472,
+    "fr": "Équipements devant un bâtiment",
+    "ru": "Оборудование перед зданием"
+  },
+  "d04-ticket": {
+    "author": "GilPe",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_Ticket_A%C3%A9roport_de_Toulouse_Blagnac_P2_%282026%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et anonymisée.",
+    "src": "media/editorial/divers-04h/d04-ticket.jpg",
+    "width": 420,
+    "height": 167,
+    "fr": "Extrait anonymisé d’un ticket imprimé",
+    "ru": "Анонимизированный фрагмент печатного талона"
+  },
+  "d04-receipt": {
+    "author": "TCY . Original uploader was TCY at meta Wikimedia Foundation Governance Wiki .",
+    "source": "https://commons.wikimedia.org/wiki/File:Ticket_p%C3%A9age.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et anonymisée.",
+    "src": "media/editorial/divers-04h/d04-receipt.jpg",
+    "width": 368,
+    "height": 174,
+    "fr": "Extrait anonymisé d’un reçu",
+    "ru": "Анонимизированный фрагмент квитанции"
+  },
+  "d04-fluxstop": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%A9age_flux_libre_de_Molinet_-_Arr%C3%AAt_interdit_sauf_paiement_manuel_2022-11-20.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-04h/d04-fluxstop.jpg",
+    "width": 802,
+    "height": 430,
+    "fr": "Un panneau près d’une aire",
+    "ru": "Знак возле площадки"
+  },
+  "d04-motorwayportal": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_A79_au_nord-est_de_Montmarault_et_portique_%281%29_2022-11-06.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-04h/d04-motorwayportal.jpg",
+    "width": 775,
+    "height": 397,
+    "fr": "Équipements au-dessus d’une chaussée",
+    "ru": "Оборудование над проезжей частью"
+  },
+  "d04-phonepoint": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_CE2b_panonceau_M3b2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-04h/d04-phonepoint.jpg",
+    "width": 581,
+    "height": 410,
+    "fr": "Un panneau et son panonceau",
+    "ru": "Знак и дополнительная табличка"
+  },
+  "d04-bootclamp": {
+    "author": "Jupitonze",
+    "source": "https://commons.wikimedia.org/wiki/File:Sabot-de-denver-Paris.JPG",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Sabot-de-denver-Paris.JPG#Licensing",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-04h/d04-bootclamp.jpg",
+    "width": 595,
+    "height": 601,
+    "fr": "Vue rapprochée d’un véhicule à l’arrêt",
+    "ru": "Крупный план стоящей машины"
+  }
+}

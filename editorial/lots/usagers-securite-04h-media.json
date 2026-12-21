@@ -1,0 +1,122 @@
+{
+  "up04-livraison": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Camion_de_livraison_gar%C3%A9_dans_un_couloir_de_bus_rue_du_D%C3%A9part_%C3%A0_Paris_le_22_mai_2015.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/livraison.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Scène de livraison au bord d’une rue",
+    "ru": "Разгрузка у края улицы"
+  },
+  "up04-toupie": {
+    "author": "Benoît Prieur (1975–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_du_Chevaleret_%28Paris%29_en_mai_2019_-_camion_toupie.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/toupie.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Accès à un chantier urbain",
+    "ru": "Въезд на стройку в городе"
+  },
+  "up04-kayak": {
+    "author": "Wicycle",
+    "source": "https://commons.wikimedia.org/wiki/File:Bike_and_kayak_front.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/kayak.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Cycle et chargement près d’un cours d’eau",
+    "ru": "Велосипед с грузом у воды"
+  },
+  "up04-liaison": {
+    "author": "Srenrichter",
+    "source": "https://commons.wikimedia.org/wiki/File:Fahrradanh%C3%A4ngerkupplung.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/liaison.jpg",
+    "width": 422,
+    "height": 750,
+    "fr": "Arrière d’un cycle et de son attelage",
+    "ru": "Задняя часть велосипеда и сцепки"
+  },
+  "up04-velib": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9hicule_V%C3%A9lib%27_M%C3%A9tropole_Rue_Rivoli_-_Paris_IV_%28FR75%29_-_2021-01-03_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/velib.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule de transport vu de côté",
+    "ru": "Транспортная машина, вид сбоку"
+  },
+  "up04-cyclistes": {
+    "author": "Benoît Prieur (1975–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_Jules_Favre_%28Lyon%29_-_camion_de_pompiers_et_cyclistes_%28septembre_2020%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/cyclistes.jpg",
+    "width": 960,
+    "height": 710,
+    "fr": "Carrefour lyonnais",
+    "ru": "Лионский перекрёсток"
+  },
+  "up04-seuil": {
+    "author": "Therud",
+    "source": "https://commons.wikimedia.org/wiki/File:Alstom_Citadis_100_-_rampa.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/seuil.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Encadrement de porte d’un véhicule collectif",
+    "ru": "Дверной проём общественного транспорта"
+  },
+  "up04-obstaclebas": {
+    "author": "Benoît Prieur (1975–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Des_livreurs_%C3%A0_v%C3%A9los_de_plats_cuisin%C3%A9s_attendent_la_fin_de_pr%C3%A9paration_de_leurs_livraisons_devant_PanzerotTiamo_%28cours_Lafayette%2C_Lyon%2C_France%29_en_f%C3%A9vrier_2019.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/obstaclebas.jpg",
+    "width": 960,
+    "height": 694,
+    "fr": "Premier plan d’une rue à Lyon",
+    "ru": "Передний план улицы в Лионе"
+  },
+  "up04-quailivraison": {
+    "author": "Johanbiss",
+    "source": "https://commons.wikimedia.org/wiki/File:Semi-remorque_TC_Transports.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/quailivraison.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule devant un bâtiment logistique",
+    "ru": "Машина у логистического здания"
+  },
+  "up04-drapeaux": {
+    "author": "Déménagement Myette",
+    "source": "https://commons.wikimedia.org/wiki/File:Service_de_d%C3%A9m%C3%A9nagement_%C3%A0_v%C3%A9lo_-_Montr%C3%A9al.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-04h/drapeaux.jpg",
+    "width": 601,
+    "height": 422,
+    "fr": "Cycle chargé dans une rue",
+    "ru": "Велосипед с грузом на улице"
+  }
+}
