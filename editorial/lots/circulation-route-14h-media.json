@@ -1,0 +1,98 @@
+{
+  "cr14-consignes-passerelle": {
+    "author": "Totorvdr59",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_aubevoye_abris_20160519.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-14h/48943553.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Aménagement à proximité de voies ferrées",
+    "ru": "Оборудование рядом с железнодорожными путями"
+  },
+  "cr14-departement-riverain": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:D103_Panneau_d%C3%A9partement_de_la_Loire.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-14h/81911388-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation dans une courbe",
+    "ru": "Знаки на повороте"
+  },
+  "cr14-disque-et-maxi": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Aubi%C3%A8re_-_Panneau_disque_europ%C3%A9en.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-14h/18184900.jpg",
+    "width": 455,
+    "height": 650,
+    "fr": "Panneau et cartouches",
+    "ru": "Знак с табличками"
+  },
+  "cr14-tram-support-ticket": {
+    "author": "Smiley.toerist",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_tram_Bordeaux.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-14h/37257236.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Intérieur d’un véhicule collectif",
+    "ru": "Салон общественного транспорта"
+  },
+  "cr14-tram-espace-circulable": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rame_Tramway_Bordeaux_Ligne_A_Pont_Pierre_-_Bordeaux_(FR33)_-_2022-09-10_-_2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-14h/122930208-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Véhicule collectif sur un pont",
+    "ru": "Общественный транспорт на мосту"
+  },
+  "cr14-barriere-cour-tram": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rame_Tramway_Bordeaux_Ligne_C_Cours_Verdun_-_Bordeaux_(FR33)_-_2022-09-10_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-14h/122930227.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Véhicule collectif dans une avenue",
+    "ru": "Общественный транспорт на проспекте"
+  },
+  "cr14-panier-velo-toulouse": {
+    "author": "Clemcloum8",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9l%C3%B4Toulouse_publicit%C3%A9_panier_travail_typographique_2025.jpg",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-14h/189614966.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Détail d’un vélo en station",
+    "ru": "Деталь велосипеда на станции"
+  },
+  "cr14-espace-tampon-velo": {
+    "author": "Panoramax / Blueberry",
+    "source": "https://panoramax.openstreetmap.fr/?pic=e5b19754-6e68-4cae-a289-f12ce165363c",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-14h/sd-4-1.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue dans l’axe d’une rue",
+    "ru": "Вид вдоль улицы"
+  }
+}

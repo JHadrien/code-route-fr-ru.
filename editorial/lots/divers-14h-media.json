@@ -1,0 +1,50 @@
+{
+  "d14-combo": {
+    "author": "Mark Hunter",
+    "source": "https://commons.wikimedia.org/wiki/File:Sealey_hydraulic_jack_and_jack_stand.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-14h/d14-combo.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Deux outils d’atelier",
+    "ru": "Два инструмента из мастерской"
+  },
+  "d14-chock": {
+    "author": "UlrichHeither",
+    "source": "https://commons.wikimedia.org/wiki/File:Unterlegkeil-2.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-14h/d14-chock.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue d’une roue et de son environnement",
+    "ru": "Колесо и окружающее пространство"
+  },
+  "d14-cabin": {
+    "author": "UnifiedFunctionality",
+    "source": "https://commons.wikimedia.org/wiki/File:A_dirty_cabin_filter.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-14h/d14-cabin.jpg",
+    "width": 960,
+    "height": 960,
+    "fr": "Pièce rectangulaire sur un support",
+    "ru": "Прямоугольная деталь на подставке"
+  },
+  "d14-defect": {
+    "author": "Kychot",
+    "source": "https://commons.wikimedia.org/wiki/File:Opel_Astra_Classic_-_Bearing_of_the_front_shock_absorber_-_defect.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-14h/d14-defect.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Détail d’un organe automobile",
+    "ru": "Деталь автомобильного узла"
+  }
+}

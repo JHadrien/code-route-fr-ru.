@@ -1,0 +1,50 @@
+{
+  "sm14-7103": {
+    "author": "Frmatt",
+    "source": "https://commons.wikimedia.org/wiki/File:Firstrespondersexercisetbayontarionov08.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné ; recadrage sur la zone d’intervention. Visages, marquages ou immatriculations floutés selon l’image. Version reproduite sous CC BY-SA 3.0.",
+    "src": "media/editorial/secours-mecanique-14h/7103.jpg",
+    "width": 703,
+    "height": 271,
+    "fr": "Exercice avec plusieurs intervenants",
+    "ru": "Учения с несколькими бригадами"
+  },
+  "sm14-7105": {
+    "author": "Rosemary Oakeshott",
+    "source": "https://commons.wikimedia.org/wiki/File:Accident_involving_a_high_lorry_and_a_low_bridge_-_geograph.org.uk_-_658054.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné ; recadrage sur la zone d’intervention. Visages, marquages ou immatriculations floutés selon l’image. Version reproduite sous CC BY-SA 2.0.",
+    "src": "media/editorial/secours-mecanique-14h/7105.jpg",
+    "width": 565,
+    "height": 347,
+    "fr": "Intervention près d’un pont",
+    "ru": "Место происшествия возле моста"
+  },
+  "sm14-7107": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunnel_du_Mont-Blanc%2C_sortie_de_secours_avec_panneau_CE30a.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-14h/7107.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Vue d’un tunnel routier",
+    "ru": "Вид автодорожного тоннеля"
+  },
+  "sm14-7109": {
+    "author": "Jocelyn Augustino",
+    "source": "https://commons.wikimedia.org/wiki/File:FEMA_-_38615_-_A_car_rests_against_a_utillity_pole_on_Bolivar_Peninsula.jpg",
+    "licence": "Domaine public (FEMA)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:FEMA_-_38615_-_A_car_rests_against_a_utillity_pole_on_Bolivar_Peninsula.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-14h/7109.jpg",
+    "width": 800,
+    "height": 531,
+    "fr": "Véhicule immobilisé sur un terrain inondé",
+    "ru": "Автомобиль на затопленном участке"
+  }
+}

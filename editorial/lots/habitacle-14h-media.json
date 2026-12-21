@@ -1,0 +1,38 @@
+{
+  "h14-rampe-depliee": {
+    "author": "Snowmanradio~commonswiki",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_wheel_chair_15a07.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-14h/rampe-depliee.jpg",
+    "width": 637,
+    "height": 850,
+    "fr": "Arrière d’un véhicule blanc en bordure de rue",
+    "ru": "Задняя часть белого автомобиля у края улицы"
+  },
+  "h14-retro-pendant": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Broken_car_side_mirror_hanging_on_the_door_of_a_blue_vehicle_at_a_parking_area.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-14h/retro-pendant.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Côté d’une voiture bleue, en gros plan",
+    "ru": "Бок синего автомобиля крупным планом"
+  },
+  "h14-cable-charge": {
+    "author": "Pamsimhaho",
+    "source": "https://commons.wikimedia.org/wiki/File:EV_Type2_Charging_Cable.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-14h/cable-charge.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Côté d’un véhicule à l’arrêt",
+    "ru": "Бок стоящего автомобиля"
+  }
+}

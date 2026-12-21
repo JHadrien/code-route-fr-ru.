@@ -1,0 +1,26 @@
+{
+  "repc14-park": {
+    "src": "media/editorial/reperes-conducteur-14h/park.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Véhicule à l’arrêt sur un parking.",
+    "ru": "Автомобиль на парковке.",
+    "author": "Riley (NZ Car Freak)",
+    "source": "https://commons.wikimedia.org/wiki/File:Nice_parking%21_%288687679099%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG. Plaque floutée."
+  },
+  "repc14-bird": {
+    "src": "media/editorial/reperes-conducteur-14h/bird.jpg",
+    "width": 812,
+    "height": 650,
+    "fr": "Un écran embarqué près du tableau de bord.",
+    "ru": "Экран на приборной панели.",
+    "author": "Tessa Bury",
+    "source": "https://commons.wikimedia.org/wiki/File:360-degree_surround-view_parking_camera_display_on_an_infotainment_screen.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

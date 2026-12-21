@@ -1,0 +1,50 @@
+{
+  "acces14-vichy": {
+    "src": "media/editorial/acces-secours-14h/vichy.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Un bâtiment et un ouvrage au-dessus de l’eau.",
+    "ru": "Здание и сооружение над водой.",
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9hicule_intervention_pompiers_SDIS_03_sur_b%C3%A2timent%2C_pont_de_l%27avenue_Thermale_depuis_la_rue_de_Constantine_%28Vichy%29_2022-06-11.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "acces14-acacias": {
+    "src": "media/editorial/acces-secours-14h/acacias.jpg",
+    "width": 960,
+    "height": 292,
+    "fr": "Vue d’une chaussée au bord d’un îlot.",
+    "ru": "Проезжая часть рядом с островком.",
+    "author": "MHM55",
+    "source": "https://commons.wikimedia.org/wiki/File:Accident-rte-Acacias-1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "acces14-rochelle": {
+    "src": "media/editorial/acces-secours-14h/rochelle.jpg",
+    "width": 923,
+    "height": 650,
+    "fr": "Un véhicule et du personnel sur une zone bitumée.",
+    "ru": "Машина и люди на асфальтированной площадке.",
+    "author": "Françoise Fillonneau",
+    "source": "https://commons.wikimedia.org/wiki/File:Vehicule_de_secours_routier_la_rochelle_demo_ste_soulle_010901.jpeg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG. Éléments identifiants floutés."
+  },
+  "acces14-velizy": {
+    "src": "media/editorial/acces-secours-14h/velizy.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Des véhicules sur une route en plein jour.",
+    "ru": "Машины на дороге днём.",
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Accident_%C3%A0_V%C3%A9lizy-Villacoublay_sur_la_nationale_118_le_10_septembre_2015.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG. Éléments identifiants floutés."
+  }
+}
