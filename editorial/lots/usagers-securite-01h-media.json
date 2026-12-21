@@ -1,0 +1,122 @@
+{
+  "up01-crash": {
+    "author": "Transport For NSW ( https://www.transport.nsw.gov.au/ )",
+    "source": "https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Image fixe autorisée, issue d’un essai filmé. JPEG redimensionné sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/crash.jpg",
+    "width": 960,
+    "height": 651,
+    "fr": "Essai de choc réel, vue latérale",
+    "ru": "Реальное ударное испытание, вид сбоку"
+  },
+  "up01-tactile": {
+    "author": "Celeda",
+    "source": "https://commons.wikimedia.org/wiki/File:Bande_podotactile%2C_h%C3%B4pital_g%C3%A9riatrique_de_Mont%C3%A9limar.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/tactile.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Cheminement près d’un bâtiment",
+    "ru": "Проход рядом со зданием"
+  },
+  "up01-portiere": {
+    "author": "MIGORMCZ",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_at_International_Engineering_Fair_Brno_2017_%285%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/portiere.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Démonstration technique sur un véhicule",
+    "ru": "Техническая демонстрация на автомобиле"
+  },
+  "up01-plots": {
+    "author": "Coyau",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_R%C3%A9publique_%28Paris%29%2C_r%C3%A9am%C3%A9nagement%2C_2013-06-14_29.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/plots.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Traversée d’une avenue parisienne",
+    "ru": "Переход через парижский проспект"
+  },
+  "up01-arbre": {
+    "author": "Coyau",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_Saint-Martin_%28Paris%29%2C_passage_pi%C3%A9ton_pour_arbre_01.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/arbre.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Traversée d’un boulevard",
+    "ru": "Переход через бульвар"
+  },
+  "up01-camera": {
+    "author": "Michal.setlak",
+    "source": "https://commons.wikimedia.org/wiki/File:Lexus_Safety_System_Plus_Camera_RX_450h_IAA_2015_IMG_9636.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/camera.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Vue depuis l’extérieur du véhicule",
+    "ru": "Вид снаружи автомобиля"
+  },
+  "up01-arrimage": {
+    "author": "English: CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:1960_Rambler_Custom_Cross_Country_-_red_and_white_station_wagon_with_luggage_in_Pennsylvania_5of5.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/arrimage.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Chargement extérieur sur un véhicule",
+    "ru": "Наружный груз на автомобиле"
+  },
+  "up01-velotoit": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Rinaldo_Nocentini%27s_BH_Bikes_G5.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/velotoit.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule chargé, détail de la partie supérieure",
+    "ru": "Гружёный автомобиль, верхняя часть"
+  },
+  "up01-tiroir": {
+    "author": "Acgskup",
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_%E2%80%93_luggage_compartment_details.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/tiroir.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Espace arrière d’un véhicule, hayon ouvert",
+    "ru": "Задняя часть автомобиля с открытой дверью багажника"
+  },
+  "up01-position": {
+    "author": "Brady Holt",
+    "source": "https://commons.wikimedia.org/wiki/File:IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-01h/position.jpg",
+    "width": 483,
+    "height": 750,
+    "fr": "Mannequin installé pour un essai",
+    "ru": "Манекен, установленный для испытания"
+  }
+}

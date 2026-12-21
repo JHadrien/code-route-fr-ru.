@@ -1,0 +1,74 @@
+{
+  "de01-tow": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Mise_en_fourri%C3%A8re_imm%C3%A9diate_%28Lyon%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-01h/de01-tow.jpg",
+    "width": 922,
+    "height": 1080,
+    "fr": "Panneau et panonceau sur un mât",
+    "ru": "Знак и табличка на стойке"
+  },
+  "de01-lightcar": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_Parking_V%C3%A9hicules_L%C3%A9gers_Aire_Planons_St_Cyr_Menthon_2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-environnement-01h/de01-lightcar.jpg",
+    "width": 500,
+    "height": 750,
+    "fr": "Panneau à côté d’une aire",
+    "ru": "Знак рядом с площадкой"
+  },
+  "de01-roadcontrol": {
+    "author": "PENdjeng",
+    "source": "https://commons.wikimedia.org/wiki/File:Centre_de_contr%C3%B4le_technique_automobile.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-01h/de01-roadcontrol.jpg",
+    "width": 642,
+    "height": 212,
+    "fr": "Façade et porte d’un établissement",
+    "ru": "Фасад и ворота заведения"
+  },
+  "de01-type2": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Centre_commercial_Portes_de_Lyon_-_Borne_recharge_v%C3%A9hicule_%C3%A9lectrique_2_%28ao%C3%BBt_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-01h/de01-type2.jpg",
+    "width": 566,
+    "height": 589,
+    "fr": "Panneau et équipements le long de places",
+    "ru": "Знак и оборудование рядом с парковочными местами"
+  },
+  "de01-greenway": {
+    "author": "Bwwarfff",
+    "source": "https://commons.wikimedia.org/wiki/File:Voie_verte_-_panneau_de_fin.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-01h/de01-greenway.jpg",
+    "width": 548,
+    "height": 475,
+    "fr": "Ensemble de panneaux le long d’une voie",
+    "ru": "Группа знаков вдоль пути"
+  },
+  "de01-fastcharge": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Aire_de_Romagnieu_%28A43%29_-_Station_de_recharge_Fastned_2_%28juin_2023%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-environnement-01h/de01-fastcharge.jpg",
+    "width": 293,
+    "height": 493,
+    "fr": "Borne numérotée, vue rapprochée",
+    "ru": "Крупный план пронумерованной колонки"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "h01-alerte-pause": {
+    "author": "TheNoelster",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_alertness_warning.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/alerte-pause.jpg",
+    "width": 637,
+    "height": 850,
+    "fr": "Gros plan du combiné d’instruments",
+    "ru": "Панель приборов крупным планом"
+  },
+  "h01-arret-millau": {
+    "author": "Christophe Marcheux",
+    "source": "https://commons.wikimedia.org/wiki/File:Aire_de_repos_du_viaduc_de_Millau_Autoroute_A75.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/arret-millau.jpg",
+    "width": 960,
+    "height": 206,
+    "fr": "Aménagement vu depuis un versant",
+    "ru": "Вид со склона на оборудованную территорию"
+  },
+  "h01-souffle-test": {
+    "author": "Raimond Spekking",
+    "source": "https://commons.wikimedia.org/wiki/File:Drivesafe_Breathalyzer-92752.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/souffle-test.jpg",
+    "width": 637,
+    "height": 850,
+    "fr": "Appareil avec cadran, photographié de face",
+    "ru": "Прибор со шкалой, вид спереди"
+  },
+  "h01-nuit-volant": {
+    "author": "Israel Sundseth (kappuru)",
+    "source": "https://commons.wikimedia.org/wiki/File:Late_Night_Driving_%28Unsplash%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/nuit-volant.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Rue éclairée de nuit",
+    "ru": "Освещённая ночная улица"
+  },
+  "h01-indicateur-golf": {
+    "author": "Nakonana",
+    "source": "https://commons.wikimedia.org/wiki/File:Speedometer_of_a_VW_Golf_IV_at_night.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/indicateur-golf.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Deux cadrans et plusieurs afficheurs",
+    "ru": "Два циферблата и несколько дисплеев"
+  },
+  "h01-capteur-oeil": {
+    "author": "C Ling Fan",
+    "source": "https://commons.wikimedia.org/wiki/File:Lexus_instrument_LCD_and_Driver_Monitoring_System.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/capteur-oeil.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Tableau de bord avec plusieurs voyants",
+    "ru": "Приборная панель с несколькими индикаторами"
+  },
+  "h01-portiere-icone": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashboard_display_showing_warning_lights_in_a_vehicle_during_nighttime_driving.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-01h/portiere-icone.jpg",
+    "width": 567,
+    "height": 850,
+    "fr": "Tableau de bord dans un habitacle sombre",
+    "ru": "Приборная панель в тёмном салоне"
+  }
+}

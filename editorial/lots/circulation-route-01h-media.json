@@ -1,0 +1,122 @@
+{
+  "cr01-gois": {
+    "author": "Florian Pépellin",
+    "source": "https://commons.wikimedia.org/wiki/File:Passage_du_Gois_immerg%C3%A9.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/12573150.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Chaussée et signalisation au bord de la mer",
+    "ru": "Дорога и знаки у моря"
+  },
+  "cr01-bus-milieu": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:D150_panneau_C24a_avec_SC3.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/51505247.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Voies et panneau bleu en bordure de rue",
+    "ru": "Полосы и синий знак у улицы"
+  },
+  "cr01-eboulement": {
+    "author": "JLQ",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_de_signalisation_routi%C3%A8re_fran%C3%A7aise_A19.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/55175443.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Un panneau près d’un mur de pierre",
+    "ru": "Знак у каменной стены"
+  },
+  "cr01-double-ilot": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_Caporal_Peugeot_Paris_2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/58569656.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Signalisation dans un large carrefour",
+    "ru": "Дорожные знаки на широком перекрёстке"
+  },
+  "cr01-fermeture-sncf": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:01-Road_sign,_SNCF_R%C3%A9seau.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/60962731.jpg",
+    "width": 924,
+    "height": 650,
+    "fr": "Ancien avis d’information routière",
+    "ru": "Старое информационное объявление у дороги"
+  },
+  "cr01-adherence-soleil": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_A4_et_E36a_Bienvenue_dans_la_Dr%C3%B4me.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/64369110.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Route bordée de roche et de panneaux",
+    "ru": "Дорога со скалами и знаками"
+  },
+  "cr01-echappement": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:N205_panneau_de_voie_de_d%C3%A9tresse.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des plaques lisibles.",
+    "src": "media/editorial/circulation-route-01h/72040709-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Route à plusieurs voies et panneau bleu",
+    "ru": "Многополосная дорога и синий знак"
+  },
+  "cr01-creneau-trafic": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:D_2144_vers_Montlu%C3%A7on_(pr%C3%A8s_de_Montaigut-en-Combraille)_-_D%C3%A9but_cr%C3%A9neau_de_d%C3%A9passement_sur_400_m_2023-03-12.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/138654864.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Configuration de voies indiquée au bord d’une route",
+    "ru": "Указатель схемы полос у дороги"
+  },
+  "cr01-contresens-cycles": {
+    "author": "Florian Pépellin",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_de_la_R%C3%A9publique_d%27Albertville_(mai_2025).JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/166224871.jpg",
+    "width": 847,
+    "height": 650,
+    "fr": "Entrée d’une rue commerçante",
+    "ru": "Въезд на торговую улицу"
+  },
+  "cr01-bord-arrets-bus": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_de_l%27Union-Sovi%C3%A9tique_(Clermont-Ferrand)_-_Voie_de_bus_depuis_le_nord-est_2025-09-27.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-01h/175755810.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue sur une avenue depuis un trottoir",
+    "ru": "Вид на проспект с тротуара"
+  }
+}

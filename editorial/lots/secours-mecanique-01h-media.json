@@ -1,0 +1,110 @@
+{
+  "sm01-5101": {
+    "author": "Shaddack",
+    "source": "https://commons.wikimedia.org/wiki/File:Photo-CarBattery-top.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Photo-CarBattery-top.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5101.jpg",
+    "width": 696,
+    "height": 600,
+    "fr": "Face supérieure d’une batterie avec des pictogrammes",
+    "ru": "Верхняя сторона аккумулятора с пиктограммами"
+  },
+  "sm01-5102": {
+    "author": "Andrej Dundovic",
+    "source": "https://commons.wikimedia.org/wiki/File:A_broken_car_mirror%2839165393995%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5102.jpg",
+    "width": 800,
+    "height": 534,
+    "fr": "Gros plan d’une surface de rétroviseur",
+    "ru": "Поверхность зеркала заднего вида крупным планом"
+  },
+  "sm01-5103": {
+    "author": "Christopher Ziemnowicz (CZmarlin)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tire_Severe_Under_Inflation_Wear.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Tire_Severe_Under_Inflation_Wear.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5103.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Pneu photographié près de son bord",
+    "ru": "Шина, снятая крупным планом у края"
+  },
+  "sm01-5104": {
+    "author": "Geralix",
+    "source": "https://commons.wikimedia.org/wiki/File:Borne_d%27appel_d%27urgence_28_du_bd_p%C3%A9riph%C3%A9rique_de_Paris.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5104.jpg",
+    "width": 450,
+    "height": 600,
+    "fr": "Borne orange au bord de la chaussée",
+    "ru": "Оранжевая стойка у края проезжей части"
+  },
+  "sm01-5105": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A51_tunnel_de_Sinard_poste_de_secours.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5105.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Paroi d’un tunnel avec deux panneaux",
+    "ru": "Стена тоннеля с двумя знаками"
+  },
+  "sm01-5006": {
+    "author": "F1jmm",
+    "source": "https://commons.wikimedia.org/wiki/File:Borne_appel_urgence_passage_%C3%A0_niveau.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5006.jpg",
+    "width": 318,
+    "height": 600,
+    "fr": "Boîtier et affichage d’une borne",
+    "ru": "Корпус стойки и таблички"
+  },
+  "sm01-5007": {
+    "author": "Louis Bafrance",
+    "source": "https://commons.wikimedia.org/wiki/File:Steinschlag_Autoscheibe.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5007.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Vue rapprochée du pare-brise",
+    "ru": "Ветровое стекло крупным планом"
+  },
+  "sm01-5008": {
+    "author": "IM027",
+    "source": "https://commons.wikimedia.org/wiki/File:First_Aid_Basic_Kit.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5008.jpg",
+    "width": 800,
+    "height": 596,
+    "fr": "Matériel de secours disposé sur une surface",
+    "ru": "Средства первой помощи на столе"
+  },
+  "sm01-5009": {
+    "author": "Garsd",
+    "source": "https://commons.wikimedia.org/wiki/File:Automovel-farol-roto-farol-ileso.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-01h/5009.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Face avant d’une voiture à l’arrêt",
+    "ru": "Передняя часть стоящего автомобиля"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "cv1-sunset": {
+    "author": "Luckytent",
+    "source": "https://commons.wikimedia.org/wiki/File:Road_at_sunset.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/sunset.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Route observée à travers une vitre",
+    "ru": "Дорога через стекло"
+  },
+  "cv1-wet": {
+    "author": "Adam Ward",
+    "source": "https://commons.wikimedia.org/wiki/File:Wet_Delivery_-_geograph.org.uk_-_231813.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/wet.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Deux véhicules vus de côté",
+    "ru": "Две машины, вид сбоку"
+  },
+  "cv1-fogcar": {
+    "author": "Hannah Schwalbe / NPS",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_driving_through_fog_%2824364758341%29.jpg",
+    "licence": "Domaine public (gouvernement fédéral américain)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Car_driving_through_fog_%2824364758341%29.jpg#Licensing",
+    "adaptation": "Redimensionnement JPEG, cadrage original. Plaque floutée.",
+    "src": "media/editorial/conducteur-visibilite-01h/fogcar.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Chaussée avec une voiture au premier plan",
+    "ru": "Дорога с машиной на переднем плане"
+  },
+  "cv1-foglight": {
+    "author": "Raghav veturi",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_Light_Through_Fog.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/foglight.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Véhicule face à l’appareil",
+    "ru": "Машина напротив камеры"
+  },
+  "cv1-dark": {
+    "author": "RealGPTV01",
+    "source": "https://commons.wikimedia.org/wiki/File:Driving_in_dark_road.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/dark.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Vue prise depuis l’avant d’un véhicule",
+    "ru": "Вид из передней части автомобиля"
+  },
+  "cv1-firetruck": {
+    "author": "Famartin",
+    "source": "https://commons.wikimedia.org/wiki/File:2025-04-26_16_18_58_Fire_truck_driving_through_water_on_the_side_of_Burlington_County_Route_630_%28Woodlane_Road%29_during_heavy_rain_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/firetruck.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Un véhicule vu de profil",
+    "ru": "Автомобиль в профиль"
+  },
+  "cv1-reflection": {
+    "author": "Cfbartolotta23",
+    "source": "https://commons.wikimedia.org/wiki/File:Reflection_of_Sunset_in_Car_Mirror.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/reflection.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Détail d’un miroir extérieur",
+    "ru": "Наружное зеркало крупным планом"
+  },
+  "cv1-headlight": {
+    "author": "Bernard Spragg. NZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Headlight.._%2815231656888%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/conducteur-visibilite-01h/headlight.jpg",
+    "width": 950,
+    "height": 650,
+    "fr": "Détail à l’avant d’un véhicule rouge",
+    "ru": "Деталь передней части красной машины"
+  },
+  "cv1-wetroad": {
+    "author": "Andre Carrotflower",
+    "source": "https://commons.wikimedia.org/wiki/File:Streetlight_glare_on_a_wet_Main_Street%2C_Buffalo%2C_New_York_-_20211206.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original. Plaque floutée.",
+    "src": "media/editorial/conducteur-visibilite-01h/wetroad.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Rue à la tombée de la nuit",
+    "ru": "Улица в сумерках"
+  }
+}
