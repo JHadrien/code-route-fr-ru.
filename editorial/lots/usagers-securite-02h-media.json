@@ -1,0 +1,98 @@
+{
+  "up02-chin": {
+    "author": "A7N8X",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinghia_del_casco.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie unique du coin inférieur gauche extraite de la planche originale ; recadrage en JPEG.",
+    "src": "media/editorial/usagers-securite-02h/chin.jpg",
+    "width": 332,
+    "height": 249,
+    "fr": "Gros plan d’une sangle",
+    "ru": "Крупный план ремешка"
+  },
+  "up02-ecelabel": {
+    "author": "Benutzer:Thomas Ihle",
+    "source": "https://commons.wikimedia.org/wiki/File:Ece-Sticker.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/ecelabel.jpg",
+    "width": 320,
+    "height": 240,
+    "fr": "Étiquette cousue sur une sangle",
+    "ru": "Этикетка на ремешке"
+  },
+  "up02-gants": {
+    "author": "lmnop88a",
+    "source": "https://commons.wikimedia.org/wiki/File:Dainese_racing_gloves.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/gants.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Deux gants vus de près",
+    "ru": "Две перчатки крупным планом"
+  },
+  "up02-bussecours": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Dietrich_City_29_n%C2%B04_-_J%E2%80%99yBus_%28marteaux_brise-vitres%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/bussecours.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Partie supérieure d’un habitacle collectif",
+    "ru": "Верхняя часть салона общественного транспорта"
+  },
+  "up02-combine": {
+    "author": "Stefan Bellini",
+    "source": "https://commons.wikimedia.org/wiki/File:Gurtmesser_Nothammer2.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/combine.jpg",
+    "width": 960,
+    "height": 678,
+    "fr": "Outil photographié avec un crayon pour l’échelle",
+    "ru": "Инструмент и карандаш для масштаба"
+  },
+  "up02-bottes": {
+    "author": "Ocdp",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpinestars_S-MX_Motorcycle_boots.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/bottes.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Paire d’équipements montants",
+    "ru": "Пара высоких предметов экипировки"
+  },
+  "up02-vitre": {
+    "author": "Geolina163",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoglas_gesplittert_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/vitre.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vitre avant vue de l’extérieur",
+    "ru": "Ветровое стекло, вид снаружи"
+  },
+  "up02-tenue": {
+    "author": "サフィル",
+    "source": "https://commons.wikimedia.org/wiki/File:MotoEqipments_HelmetBootsJacketAndGloves.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-02h/tenue.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Équipements disposés au sol",
+    "ru": "Экипировка, разложенная на полу"
+  }
+}

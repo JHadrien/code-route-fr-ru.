@@ -1,0 +1,98 @@
+{
+  "env02-prius": {
+    "author": "Kmf164",
+    "source": "https://commons.wikimedia.org/wiki/File:Prius_mfd_energy.jpg",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-prius.jpg",
+    "width": 918,
+    "height": 650,
+    "fr": "Écran central et console du véhicule",
+    "ru": "Центральный экран и консоль"
+  },
+  "env02-mode": {
+    "author": "Mariordo (Mario Roberto Duran Ortiz)",
+    "source": "https://commons.wikimedia.org/wiki/File:Camry_Hybrid_2012_07_VA_4177.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-mode.jpg",
+    "width": 960,
+    "height": 478,
+    "fr": "Rangée de boutons sur le tableau de bord",
+    "ru": "Ряд кнопок на панели"
+  },
+  "env02-kia": {
+    "author": "Michael Sheehan (HighTechDad)",
+    "source": "https://commons.wikimedia.org/wiki/File:ECO_meter_-_2012_Kia_Optima_Hybrid_%287309649908%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-kia.jpg",
+    "width": 947,
+    "height": 650,
+    "fr": "Deux cadrans autour d’un écran",
+    "ru": "Две шкалы по сторонам экрана"
+  },
+  "env02-belfort": {
+    "author": "Zz42",
+    "source": "https://commons.wikimedia.org/wiki/File:Station_V%C3%A9lo_Optymo_Gare.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-belfort.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Installations sur une place pavée",
+    "ru": "Оборудование на мощёной площади"
+  },
+  "env02-paca": {
+    "author": "TCY",
+    "source": "https://commons.wikimedia.org/wiki/File:TER_Paca%2C_signes_des_v%C3%A9los_autoris%C3%A9s_dans_le_train.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-paca.jpg",
+    "width": 366,
+    "height": 650,
+    "fr": "Pictogrammes sur deux vantaux bleus",
+    "ru": "Значки на двух синих створках"
+  },
+  "env02-lyon": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Cargo_V%C3%A9lo%27v_stationn%C3%A9_1_%28juin_2023%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-lyon.jpg",
+    "width": 835,
+    "height": 385,
+    "fr": "Vélo vu de profil dans une rue",
+    "ru": "Велосипед сбоку на улице"
+  },
+  "env02-bordeaux": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_33100_-_2026.07.05_-_Parking-relais_%C2%AB_Stalingrad_%C2%BB_%28affiche_indiquant_l%E2%80%99interruption_des_lignes_A_et_E_du_tramway%29_%C2%A9_Anthony_Levrot.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-bordeaux.jpg",
+    "width": 665,
+    "height": 435,
+    "fr": "Affiche sous une barre horizontale",
+    "ru": "Объявление под горизонтальной перекладиной"
+  },
+  "env02-loire": {
+    "author": "VVVCFFrance",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_en_hauteur_dans_train_Corail.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-02h/env02-loire.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Espace à côté d’une porte de wagon",
+    "ru": "Пространство рядом с дверью вагона"
+  }
+}

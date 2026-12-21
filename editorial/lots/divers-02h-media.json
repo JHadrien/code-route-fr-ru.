@@ -1,0 +1,74 @@
+{
+  "d02-townew": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_halte_p%C3%A9age_sauf_t%C3%A9l%C3%A9p%C3%A9age%2C_70_kmh_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-02h/d02-townew.jpg",
+    "width": 576,
+    "height": 418,
+    "fr": "Ensemble de panneaux à droite de la chaussée",
+    "ru": "Несколько знаков справа от дороги"
+  },
+  "d02-weigh": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Poids_Public_-_Manziat_%28FR01%29_-_2020-09-14_-_4.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-02h/d02-weigh.jpg",
+    "width": 594,
+    "height": 302,
+    "fr": "Indications sur deux murs et sur un mât",
+    "ru": "Указатели на стенах и стойке"
+  },
+  "d02-tollstop": {
+    "author": "KiwiNeko14",
+    "source": "https://commons.wikimedia.org/wiki/File:FR_17_Tonnay-Charente_-_Panneau_B5c_au_p%C3%A9age_A837.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-02h/d02-tollstop.jpg",
+    "width": 844,
+    "height": 612,
+    "fr": "Vue des voies au niveau des barrières",
+    "ru": "Полосы проезда у шлагбаумов"
+  },
+  "d02-barlock": {
+    "author": "Infrogmation of New Orleans",
+    "source": "https://commons.wikimedia.org/wiki/File:EsplanadeMercuryJuly07DashboardClub.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-02h/d02-barlock.jpg",
+    "width": 633,
+    "height": 479,
+    "fr": "Vue de l’intérieur d’une voiture",
+    "ru": "Вид салона автомобиля"
+  },
+  "d02-meter": {
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Car%27s_trip_meter.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-02h/d02-meter.jpg",
+    "width": 480,
+    "height": 468,
+    "fr": "Afficheur dans l’habitacle",
+    "ru": "Дисплей в салоне"
+  },
+  "d02-paid": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Villeurbanne_-_Panneau_entr%C3%A9e_rue_Alexandre_Boutin_%28janv_2019%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-02h/d02-paid.jpg",
+    "width": 556,
+    "height": 482,
+    "fr": "Signalisation près d’une rue",
+    "ru": "Знаки у улицы"
+  }
+}

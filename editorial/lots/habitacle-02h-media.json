@@ -1,0 +1,98 @@
+{
+  "h02-telephone-main": {
+    "author": "Oregon Department of Transportation",
+    "source": "https://commons.wikimedia.org/wiki/File:Texting_while_at_the_wheel_%284351110509%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/telephone-main.jpg",
+    "width": 569,
+    "height": 850,
+    "fr": "Gros plan dans un habitacle",
+    "ru": "Деталь салона крупным планом"
+  },
+  "h02-lane-pic": {
+    "author": "Nozilla",
+    "source": "https://commons.wikimedia.org/wiki/File:Lane_Assist.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/lane-pic.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Détail d’un vitrage de véhicule",
+    "ru": "Фрагмент остекления автомобиля"
+  },
+  "h02-acc-dash": {
+    "author": "Nozilla",
+    "source": "https://commons.wikimedia.org/wiki/File:Adaptive_Cruise_Control.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/acc-dash.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Afficheur entre deux cadrans",
+    "ru": "Дисплей между двумя циферблатами"
+  },
+  "h02-assistance-tesla": {
+    "author": "Ian Maddox",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_Engaged_in_Model_X.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/assistance-tesla.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue depuis le poste de conduite",
+    "ru": "Вид с места водителя"
+  },
+  "h02-aux-pause": {
+    "author": "Marianne Casamance",
+    "source": "https://commons.wikimedia.org/wiki/File:A6_aire_de_repotte%2C_sens_sud_nord_%2844809%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/aux-pause.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue d’un espace extérieur aménagé",
+    "ru": "Вид на оборудованную площадку"
+  },
+  "h02-laterale": {
+    "author": "Tony Webster",
+    "source": "https://commons.wikimedia.org/wiki/File:Headlights_-_Night_Driving_on_the_Gunflint_Trail%2C_Minnesota_%2841329948150%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/laterale.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Chaussée de nuit",
+    "ru": "Дорога ночью"
+  },
+  "h02-avant-signal": {
+    "author": "Nozilla",
+    "source": "https://commons.wikimedia.org/wiki/File:ACC_Sensor.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/avant-signal.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Détail d’une face avant",
+    "ru": "Деталь передней части автомобиля"
+  },
+  "h02-pause-fleche": {
+    "author": "Jef-Infojef",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_Aire_du_Boulet.JPG",
+    "licence": "CC BY 1.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-02h/pause-fleche.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Signalisation sur le bord d’une chaussée",
+    "ru": "Таблички на краю дороги"
+  }
+}
