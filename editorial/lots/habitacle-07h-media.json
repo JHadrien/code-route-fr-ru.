@@ -1,0 +1,50 @@
+{
+  "h07-plateau": {
+    "author": "Carauto",
+    "source": "https://commons.wikimedia.org/wiki/File:Turntable_car_parking.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-07h/plateau.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Cour devant deux portes",
+    "ru": "Площадка перед двумя воротами"
+  },
+  "h07-pick-up": {
+    "author": "Greg Gjerdingen",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Blackwood_bed_open.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-07h/pick-up.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Arrière d’un véhicule gris",
+    "ru": "Задняя часть серого автомобиля"
+  },
+  "h07-banquette": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_Seats_Folded_Down_%286545520235%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-07h/banquette.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Habitacle vu depuis le hayon",
+    "ru": "Салон со стороны багажника"
+  },
+  "h07-cables": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashboard_of_car_showing_wires_and_controls_inside_a_vehicle_while_parked_at_a_location.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-07h/cables.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Gros plan du poste de conduite",
+    "ru": "Место водителя крупным планом"
+  }
+}

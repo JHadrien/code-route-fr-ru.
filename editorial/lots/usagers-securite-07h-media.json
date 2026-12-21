@@ -1,0 +1,98 @@
+{
+  "up07-trimal": {
+    "author": "eXtensionHorses",
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_trailer_window_%285910386198%29_%282%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/trimal.jpg",
+    "width": 300,
+    "height": 400,
+    "fr": "Détail d’une remorque à l’arrêt",
+    "ru": "Деталь стоящего прицепа"
+  },
+  "up07-attelage": {
+    "author": "Wikiboeck",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%B6ckmann_Master_Fahrsituation.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/attelage.jpg",
+    "width": 960,
+    "height": 679,
+    "fr": "Ensemble routier en mouvement",
+    "ru": "Транспортная сцепка в движении"
+  },
+  "up07-collier": {
+    "author": "F ASTILY",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_1_2017-08-16.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/collier.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Équipement fixé sur le côté d’un véhicule",
+    "ru": "Оборудование, закреплённое сбоку машины"
+  },
+  "up07-ecrans": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Headrest_DVDs_in_Cadillac_Escalade_%286035381629%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/ecrans.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Deux sièges vus depuis l’arrière",
+    "ru": "Два сиденья, вид сзади"
+  },
+  "up07-caisse": {
+    "author": "The original uploader was Elf at English Wikipedia .",
+    "source": "https://commons.wikimedia.org/wiki/File:DogCarCrate_wb.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/caisse.jpg",
+    "width": 600,
+    "height": 573,
+    "fr": "Animal transporté dans un véhicule",
+    "ru": "Животное в транспортном средстве"
+  },
+  "up07-convoi": {
+    "author": "Xavier66",
+    "source": "https://commons.wikimedia.org/wiki/File:Convoi_exceptionnel.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/convoi.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue de trois quarts d’un camion",
+    "ru": "Грузовик, вид вполоборота"
+  },
+  "up07-rampes": {
+    "author": "Moinats",
+    "source": "https://commons.wikimedia.org/wiki/File:Tracteur_routier_semi-remorque_porte-engin_forestier.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/rampes.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Un plateau professionnel vu de côté",
+    "ru": "Профессиональная платформа, вид сбоку"
+  },
+  "up07-cabriolet": {
+    "author": "Lukasz19930915",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_Saab_9-3_cabrio_2001.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-07h/cabriolet.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Habitacle vu de haut",
+    "ru": "Салон, вид сверху"
+  }
+}

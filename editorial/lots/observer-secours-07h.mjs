@@ -1,0 +1,9 @@
+const q=(p,fr,ru,answers,correct,clue,clueRu)=>({group:5,photo:'s07-'+p,fr,ru,answers,correct,clue,clueRu});
+export default [
+q('ramstein','Dans cette formation, où est posé le petit mannequin qui permet de reconnaître qu’on s’exerce aussi sur un gabarit d’enfant ?','Где находится маленький манекен, по которому видно, что на занятии предусмотрена отработка помощи ребёнку?',[
+ ['Sur la table, derrière la personne agenouillée','На столе за человеком, стоящим на коленях'],['Sur le sol, au second plan derrière le grand mannequin','На полу позади большого манекена'],['Dans le bac inférieur de l’étagère rouge','В нижнем отделении красной полки'],['Sur la chaise de droite, à la place du dossier','На правом стуле вместо спинки']
+],0,'Le petit mannequin est visible à plat sur la table, tandis que le mannequin de taille adulte se trouve au sol devant l’intervenant. La photo montre deux gabarits d’exercice différents.','Маленький манекен виден на столе, а манекен взрослого размера лежит на полу перед участником. На фото есть два разных размера учебных манекенов.'),
+q('piscine','Quels éléments du support entourent la tête du mannequin, sans la recouvrir, dans cet exercice ?','Какие элементы опоры находятся по бокам от головы манекена, не закрывая её, на этом учении?',[
+ ['Deux sangles grises posées sur son visage','Два серых ремня на лице'],['Une couverture repliée sous le menton','Сложенное одеяло под подбородком'],['Deux blocs rigides orange de part et d’autre','Два жёстких оранжевых блока по обе стороны'],['Deux poches souples de couleur bleue','Два мягких синих мешка']
+],2,'Les deux blocs orange sont posés à côté de la tête, et non au-dessus du visage. Il s’agit du matériel d’une équipe formée : la photo montre un exercice, pas une consigne de manipulation pour un témoin.','Два оранжевых блока расположены по бокам головы, а не поверх лица. Это оборудование подготовленной команды; снимок показывает учение, а не инструкцию для очевидца.'),
+];

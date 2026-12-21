@@ -1,0 +1,74 @@
+{
+  "d07-park": {
+    "author": "Szkodnik 0526",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_sensor-Renault_Laguna_2.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-07h/d07-park.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue de carrosserie prise de près",
+    "ru": "Кузов автомобиля крупным планом"
+  },
+  "d07-rust": {
+    "author": "Snoopy1974",
+    "source": "https://commons.wikimedia.org/wiki/File:Corrosion_r45.JPG",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Corrosion_r45.JPG#Licensing",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-07h/d07-rust.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Détail d’une carrosserie",
+    "ru": "Деталь кузова"
+  },
+  "d07-tpms": {
+    "author": "TpmsReset",
+    "source": "https://commons.wikimedia.org/wiki/File:Tire_pressure_sensor_in_tire.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-07h/d07-tpms.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue d’un assemblage de roue",
+    "ru": "Колесо в сборе крупным планом"
+  },
+  "d07-tread": {
+    "author": "Simon Speed",
+    "source": "https://commons.wikimedia.org/wiki/File:TyreDepthGauge.JPG",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-07h/d07-tread.jpg",
+    "width": 960,
+    "height": 887,
+    "fr": "Instrument de mesure vu de près",
+    "ru": "Измерительный прибор крупным планом"
+  },
+  "d07-fan": {
+    "author": "dave_7 from Lethbridge, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Fan_works_now_%282406081357%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-07h/d07-fan.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Vue d’un compartiment mécanique",
+    "ru": "Вид на моторный отсек"
+  },
+  "d07-diff": {
+    "author": "Michael Robinson ( unixxx )",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeep_Liberty_Rear_Diff_8.25_2005.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-07h/d07-diff.jpg",
+    "width": 640,
+    "height": 480,
+    "fr": "Vue du dessous d’un véhicule",
+    "ru": "Вид снизу на автомобиль"
+  }
+}
