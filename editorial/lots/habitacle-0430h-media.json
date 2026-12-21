@@ -1,0 +1,110 @@
+{
+  "h0430-pente-roues": {
+    "author": "Tony Webster",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_on_Hill_-_Turn_Tires_Toward_Curb.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/pente-roues.jpg",
+    "width": 960,
+    "height": 675,
+    "fr": "Voiture stationnée vue en hauteur",
+    "ru": "Стоящая машина, вид сверху"
+  },
+  "h0430-parking-virage": {
+    "author": "Adrian S Pye",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_a_car_on_a_bend_is_not_a_good_idea_-_geograph.org.uk_-_6218035.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/parking-virage.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Rue bordée de maisons et de haies",
+    "ru": "Улица с домами и изгородями"
+  },
+  "h0430-route-vallon": {
+    "author": "Nigel Williams",
+    "source": "https://commons.wikimedia.org/wiki/File:Long_straight_on_undulating_road_-_geograph.org.uk_-_169258.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/route-vallon.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Route dans un paysage rural",
+    "ru": "Дорога в сельской местности"
+  },
+  "h0430-verglas-avis": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_Risque_de_verglas.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/verglas-avis.jpg",
+    "width": 478,
+    "height": 850,
+    "fr": "Deux éléments de signalisation",
+    "ru": "Два элемента дорожной сигнализации"
+  },
+  "h0430-route-neige": {
+    "author": "J. Steve Bond",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Bay_Road_Hazard.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/route-neige.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Chaussée traversant une forêt",
+    "ru": "Дорога через лес"
+  },
+  "h0430-vue-fog": {
+    "author": "Umar Waseem",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_a_Foggy_Road.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/vue-fog.jpg",
+    "width": 960,
+    "height": 573,
+    "fr": "Vue d’une chaussée entre des arbres",
+    "ru": "Вид дороги между деревьями"
+  },
+  "h0430-park-bergame": {
+    "author": "Marek Ślusarczyk",
+    "source": "https://commons.wikimedia.org/wiki/File:001_Difficult_parking_situation_in_narrow_street_in_Bergamo%2C_Italy_-_parking_challenge.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/park-bergame.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Voiture dans une rue étroite",
+    "ru": "Автомобиль на узкой улице"
+  },
+  "h0430-cycle-median": {
+    "author": "Eric Fischer",
+    "source": "https://commons.wikimedia.org/wiki/File:Bikeway_protected_by_parked_cars_and_narrow_median_%2818824934181%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/cycle-median.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicules stationnés en bord de voie",
+    "ru": "Машины, припаркованные у края дороги"
+  },
+  "h0430-stationnement-ete": {
+    "author": "Eric Fischer",
+    "source": "https://commons.wikimedia.org/wiki/File:Diagonal_parking_on_street_%2829771730288%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0430h/stationnement-ete.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue de places le long d’une rue",
+    "ru": "Вид парковочных мест вдоль улицы"
+  }
+}

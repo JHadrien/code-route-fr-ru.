@@ -1,0 +1,6 @@
+.real-photo [data-required-status]:empty { display: none; }
+.real-photo .photo-button { margin: .4rem .25rem .4rem 0; max-width: 100%; }
+.real-photo .photo-notice, .permit-photo-dialog .photo-notice { display: block; font-size: .82rem; }
+.permit-photo-dialog { width: min(94vw, 66rem); max-width: 94vw; max-height: 90dvh; padding: .8rem; box-sizing: border-box; border-radius: .8rem; overflow: auto; }
+.permit-photo-dialog img { display: block; width: auto; max-width: 100%; max-height: 72dvh; object-fit: contain; margin: auto; }
+.permit-photo-dialog::backdrop { background: rgb(0 0 0 / 70%); }

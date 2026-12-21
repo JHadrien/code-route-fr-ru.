@@ -1,0 +1,50 @@
+{
+  "p0430-cyclistes": {
+    "author": "Panoramax / Mathias_ADAV",
+    "source": "https://panoramax.openstreetmap.fr/?pic=85819bae-5fa5-4802-ad87-8acafb029012",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/voirie-mobilite-0430h/cyclistes.jpg",
+    "width": 488,
+    "height": 475,
+    "fr": "Marquages près d’une intersection",
+    "ru": "Дорожная разметка возле перекрёстка"
+  },
+  "p0430-ilot-veloparc": {
+    "author": "Panoramax / Vétérini",
+    "source": "https://panoramax.openstreetmap.fr/?pic=4311a500-9a79-44f2-9b73-3b2a6f1ef0e6",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG. Éléments identifiants floutés.",
+    "src": "media/editorial/voirie-mobilite-0430h/ilot-veloparc.jpg",
+    "width": 980,
+    "height": 444,
+    "fr": "Allée à proximité d’un carrefour",
+    "ru": "Проход рядом с перекрёстком"
+  },
+  "p0430-ecole-chaussee": {
+    "author": "Panoramax / vincent_95",
+    "source": "https://panoramax.openstreetmap.fr/?pic=b988607f-d353-48f7-a8be-7c69b4556756",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/voirie-mobilite-0430h/ecole-chaussee.jpg",
+    "width": 777,
+    "height": 485,
+    "fr": "Rue, trottoirs et marquages routiers",
+    "ru": "Улица, тротуары и разметка"
+  },
+  "p0430-chantier": {
+    "author": "Panoramax / JLZIMMERMANN",
+    "source": "https://panoramax.openstreetmap.fr/?pic=7da3d509-74e4-437b-b8bb-a5df08f03e32",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/voirie-mobilite-0430h/chantier.jpg",
+    "width": 757,
+    "height": 447,
+    "fr": "Chaussée près d’une zone clôturée",
+    "ru": "Дорога рядом с ограждённой зоной"
+  }
+}

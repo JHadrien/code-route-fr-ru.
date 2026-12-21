@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import { adapterPhotos } from './adaptateur-photos.mjs';
+const questions=Array.from({length:1159},(_,i)=>({group:i%10,photo:'p'+i,fr:'Question '+i,ru:'Вопрос '+i,clue:'Indice '+i,clueRu:'Подсказка '+i,answers:[['A','А'],['B','Б'],['C','В'],['D','Г']],correct:i%4}));
+const media=Object.fromEntries(questions.map(q=>[q.photo,{src:'media/editorial/test/'+q.photo+'.jpg',author:'Auteur',source:'https://example.test/a',licenceUrl:'https://creativecommons.org/licenses/by/4.0/'}]));
+const draft=adapterPhotos({questions,media},[104,1160,104]);
+const newer=adapterPhotos({questions:[...questions].reverse(),media},[104,1160]);
+assert.deepEqual(newer.byId['photo:p123'],draft.byId['photo:p123']);
+assert.deepEqual(draft.byId['photo:p123'].slice(2,5),[8,'Indice 123','Подсказка 123']);
+assert.equal(draft.standardSets.allIds.length,new Set(draft.standardSets.allIds).size);
+assert.deepEqual(draft.standardSets.films,[104,1160]);
+assert.equal(draft.standardSets.allIds.length,1142);
+assert.equal(draft.reserveIds.length,19);
+assert(!draft.groups.flat().some(id=>draft.reserveIds.includes(id)));
+assert.throws(()=>adapterPhotos({questions,media:{}},[]),/absente/);
+console.log('Adaptateur : identifiants stables, barème actuel, historique numérique intact, illustrations obligatoires.');

@@ -1,0 +1,86 @@
+{
+  "d0430-endban": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_B6a1_et_panonceau_M8b%2C_rue_des_Fr%C3%A8res_Tassile%2C_Annemasse.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0430h/d0430-endban.jpg",
+    "width": 571,
+    "height": 511,
+    "fr": "Panneau et panonceau près de la rue",
+    "ru": "Знак и дополнительная табличка у улицы"
+  },
+  "d0430-weighbridge": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Weighbridge_in_Saint-Satur%2C_France.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0430h/d0430-weighbridge.jpg",
+    "width": 836,
+    "height": 501,
+    "fr": "Plateforme au sol et petit bâtiment",
+    "ru": "Платформа в покрытии и небольшое здание"
+  },
+  "d0430-motobay": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Annecy_panneaux_C1a_M4c_M8f.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-0430h/d0430-motobay.jpg",
+    "width": 778,
+    "height": 537,
+    "fr": "Plusieurs indications sur le même support",
+    "ru": "Несколько указаний на одной стойке"
+  },
+  "d0430-floodpark": {
+    "author": "Moreau.henri",
+    "source": "https://commons.wikimedia.org/wiki/File:Carantec_01_La_chauss%C3%A9e_submersible_menant_%C3%A0_l%27%C3%AEle_Callot_%282%29.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0430h/d0430-floodpark.jpg",
+    "width": 669,
+    "height": 514,
+    "fr": "Signalisation près d’un accès",
+    "ru": "Знаки возле въезда"
+  },
+  "d0430-haul": {
+    "author": "Jpbazard Jean-Pierre Bazard",
+    "source": "https://commons.wikimedia.org/wiki/File:Transport_routier_d%27_un_voilier_de_plaisance_et_de_ses_m%C3%A2ts_%281%29.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-0430h/d0430-haul.jpg",
+    "width": 900,
+    "height": 426,
+    "fr": "Véhicule et chargement de profil",
+    "ru": "Машина и груз, вид сбоку"
+  },
+  "d0430-carcarrier": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Lohr_car_transporter_system-3.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-0430h/d0430-carcarrier.jpg",
+    "width": 792,
+    "height": 569,
+    "fr": "Véhicule de transport vu de côté",
+    "ru": "Транспортная машина сбоку"
+  },
+  "d0430-grocery": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Magasin_Vival_%28rez-de-chauss%C3%A9e%29_et_boulangerie_%C3%A0_l%27%C3%A9tage_%28Creuzier-le-Vieux%29_2024-08-14.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0430h/d0430-grocery.jpg",
+    "width": 700,
+    "height": 358,
+    "fr": "Rue et commerce en rez-de-chaussée",
+    "ru": "Улица и магазин на первом этаже"
+  }
+}

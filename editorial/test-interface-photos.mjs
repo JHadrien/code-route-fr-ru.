@@ -1,0 +1,43 @@
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+const {chromium,devices}=createRequire(import.meta.url)('playwright');
+const get=p=>fs.readFile(new URL(p,import.meta.url));
+const p={src:'/photo.jpg',author:'Auteur test',source:'https://example.test/answer-in-title',licence:'Domaine public (DVIDS)',licenceUrl:'https://www.dvidshub.net/about/copyright',width:960,height:540};
+const page='<!doctype html><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="/fixture.css"><main></main><script src="/fixture.js"></script><script>window.selected=null; window.draw=(quiz)=>{const a=document.querySelector("main");a.innerHTML=PermitPhotoUI.markup('+JSON.stringify(p)+',(fr,ru)=>fr,quiz)+(quiz?\'<button data-quiz-choice>Choix</button><button data-quiz-next>Valider</button>\':\'\');const c=a.querySelector("[data-quiz-choice]");if(c)c.onclick=()=>{if(!PermitPhotoUI.loaded(a))return;window.selected=1;a.querySelector("[data-quiz-next]").disabled=false;};PermitPhotoUI.wire(a,{isAnswered:()=>false,answer:()=>window.selected});};draw(true);</script>';
+const server=http.createServer(async(req,res)=>{
+ const pathname=new URL(req.url,'http://127.0.0.1').pathname;
+ if(pathname==='/fixture.js')return res.writeHead(200,{'Content-Type':'text/javascript'}).end(await get('interface-photos.js'));
+ if(pathname==='/fixture.css')return res.writeHead(200,{'Content-Type':'text/css'}).end(await get('interface-photos.css'));
+ if(pathname==='/photo.jpg')return res.writeHead(200,{'Content-Type':'image/jpeg'}).end(await get('../media/photos/stop.jpg'));
+ res.writeHead(200,{'Content-Type':'text/html;charset=UTF-8'}).end(page);
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+let browser;
+try{
+ browser=await chromium.launch({executablePath:process.env.CHROMIUM || undefined,args:['--no-sandbox','--disable-dev-shm-usage']});
+ const n=await browser.newPage({...devices['iPhone 13']});
+ let attempts=0;
+ await n.route('**/photo.jpg*',r=>++attempts===1?r.abort():r.continue());
+ await n.goto('http://127.0.0.1:'+server.address().port);
+ await n.locator('[data-required-retry]').waitFor({state:'visible'});
+ assert(await n.locator('[data-quiz-choice]').isDisabled());
+ assert(await n.locator('[data-quiz-next]').isDisabled());
+ assert(!await n.evaluate(()=>PermitPhotoUI.loaded(document.querySelector('main'))));
+ assert.match(await n.locator('.photo-notice').innerText(),/does not imply or constitute DoW endorsement/);
+ assert.equal(await n.locator('a[href*="example.test"]').count(),0);
+ await n.locator('[data-required-retry]').click();
+ await n.waitForFunction(()=>!document.querySelector('[data-quiz-choice]').disabled);
+ assert(await n.locator('[data-quiz-next]').isDisabled());
+ await n.locator('[data-required-zoom]').click();
+ await n.locator('dialog').waitFor();
+ assert.match(await n.locator('dialog').innerText(),/does not imply or constitute DoW endorsement/);
+ await n.locator('dialog button').click();
+ await n.locator('[data-quiz-choice]').click();
+ assert(!await n.locator('[data-quiz-next]').isDisabled());
+ await n.evaluate(()=>draw(false));
+ assert.equal(await n.locator('a[href*="example.test"]').count(),1);
+ assert(await n.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ console.log('Composant quiz sur mobile : chargement bloquant, nouvelle tentative, zoom, correction et crédits vérifiés.');
+}finally{await browser?.close();server.close()}
