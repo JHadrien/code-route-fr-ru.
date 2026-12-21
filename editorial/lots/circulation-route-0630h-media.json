@@ -1,0 +1,98 @@
+{
+  "cr0630-auto-masque-passage": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Annecy_panneaux_B6b4_M6e_M9z.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-0630h/54034451-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Abords d’un passage en ville",
+    "ru": "Подъезд к переходу в городе"
+  },
+  "cr0630-bord-mer-balises": {
+    "author": "ketou-daisuki from Kyoto, japansko",
+    "source": "https://commons.wikimedia.org/wiki/File:Basque_(3643851).jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-0630h/178888853-anon.jpg",
+    "width": 900,
+    "height": 630,
+    "fr": "Route près du littoral",
+    "ru": "Дорога у побережья"
+  },
+  "cr0630-route-barree-viaduc": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Viaduc_Grands_Pr%C3%A9s_-_Chartres_(FR28)_-_2021-03-14_-_3.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-0630h/101590262.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Route au pied d’un ouvrage",
+    "ru": "Дорога у сооружения"
+  },
+  "cr0630-numero-departementale": {
+    "author": "François GOGLINS",
+    "source": "https://commons.wikimedia.org/wiki/File:Corps-Nuds-FR-35-panneau_d%27agglom%C3%A9ration-06.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-0630h/47617970.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Plusieurs panneaux près d’un village",
+    "ru": "Несколько знаков у населённого пункта"
+  },
+  "cr0630-bordure-jaune-passage": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Marquage_stationnement_et_arr%C3%AAt_interdits_2013-11-17.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-0630h/29690646.jpg",
+    "width": 960,
+    "height": 309,
+    "fr": "Marquage au pied d’une bordure",
+    "ru": "Разметка у бордюра"
+  },
+  "cr0630-couloir-provisoire": {
+    "author": "PanierAvide",
+    "source": "https://commons.wikimedia.org/wiki/File:Couloir_pi%C3%A9ton_temporaire.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-0630h/40830041.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Cheminement près d’un chantier",
+    "ru": "Проход рядом с дорожными работами"
+  },
+  "cr0630-orientation-figurines": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Bonne_figurines_voie_cyclable_panneau_C116.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-0630h/68223744-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Marquages près d’une courbe",
+    "ru": "Разметка около поворота"
+  },
+  "cr0630-alerte-proximite": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Lissieu_-_Marquage_%C3%A9cole_sur_la_route_(ao%C3%BBt_2018).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-0630h/72306323.jpg",
+    "width": 960,
+    "height": 336,
+    "fr": "Marquage sur une chaussée",
+    "ru": "Надпись на проезжей части"
+  }
+}

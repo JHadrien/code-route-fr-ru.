@@ -1,0 +1,26 @@
+{
+  "m0630-gauge": {
+    "author": "Tokino",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_pressure_gauge.jpg",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Air_pressure_gauge.jpg#Licensing",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/instruments-mecaniques-0630h/gauge.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Instrument à cadran",
+    "ru": "Прибор со шкалой"
+  },
+  "m0630-cables": {
+    "author": "Wtshymanski",
+    "source": "https://commons.wikimedia.org/wiki/File:Jumper_cables.jpg",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Jumper_cables.jpg#Licensing",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/instruments-mecaniques-0630h/cables.jpg",
+    "width": 936,
+    "height": 650,
+    "fr": "Équipement posé à terre",
+    "ru": "Предмет на земле"
+  }
+}

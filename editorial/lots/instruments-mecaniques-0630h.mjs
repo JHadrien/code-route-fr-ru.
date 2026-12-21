@@ -1,0 +1,9 @@
+const q=(p,fr,ru,answers,correct,clue,clueRu)=>({group:7,photo:'m0630-'+p,fr,ru,answers,correct,clue,clueRu});
+export default [
+q('gauge','Je ne veux pas confondre l’unité du manomètre avec celle indiquée sur l’étiquette de ma voiture. Quelle unité est inscrite dans le cadran photographié ?', 'Мне нужно отличить единицы манометра от единиц на наклейке автомобиля. Какая единица указана на шкале?', [
+ ['Le bar','Бар'],['La livre-force par pouce carré (psi)','Фунт-сила на квадратный дюйм (psi)'],['Le kilopascal (kPa)','Килопаскаль (кПа)'],['Le kilogramme (kg)','Килограмм (кг)']
+],2,'On lit « kPa » au centre du cadran. Il faut vérifier ou convertir l’unité avant de comparer ce relevé à la pression recommandée pour le véhicule.','В центре шкалы написано «kPa». Прежде чем сравнивать показание с рекомендуемым давлением, нужно проверить или перевести единицы.'),
+q('cables','Les deux gaines du câble de secours se ressemblent. Quelle partie permet ici de distinguer visuellement un conducteur de l’autre ?', 'Изоляция двух пусковых проводов выглядит одинаково. По какой детали здесь можно отличить один провод от другого?', [
+ ['Les pinces : rouges sur l’un, sombres sur l’autre','По зажимам: красные на одном проводе и тёмные на другом'],['Le diamètre : un câble est deux fois plus épais','По диаметру: один провод вдвое толще'],['Deux étiquettes blanches au milieu de l’enroulement','По двум белым биркам в середине витков'],['Les gaines : l’une est jaune et l’autre est verte','По изоляции: одна жёлтая, другая зелёная']
+],0,'Les deux longueurs sont sombres ; ce sont les pinces des extrémités qui les distinguent ici. Pour savoir si et comment cet équipement peut être utilisé, je consulte la notice du véhicule, pas cette photo seule.','Оба провода тёмные; на этом снимке их различают по зажимам. Чтобы узнать, можно ли использовать этот комплект и как именно, нужно читать руководство автомобиля, а не ориентироваться только по фото.'),
+];

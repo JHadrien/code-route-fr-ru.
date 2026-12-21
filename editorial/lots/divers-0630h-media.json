@@ -1,0 +1,62 @@
+{
+  "d0630-boot": {
+    "author": "Ildar Sagdejev ( Specious )",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-04-23_Cracked_CV_boot.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0630h/d0630-boot.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Vue rapprochée d’un assemblage près d’une roue",
+    "ru": "Узел рядом с колесом крупным планом"
+  },
+  "d0630-weights": {
+    "author": "ProjectManhattan",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheel_balancing.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0630h/d0630-weights.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Roue et appareil dans un atelier",
+    "ru": "Колесо и оборудование в мастерской"
+  },
+  "d0630-altern": {
+    "author": "Zinnsoldat",
+    "source": "https://commons.wikimedia.org/wiki/File:Automotive_alternator._Terminals.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0630h/d0630-altern.jpg",
+    "width": 960,
+    "height": 757,
+    "fr": "Vue d’un appareil électrique automobile",
+    "ru": "Электрический узел автомобиля"
+  },
+  "d0630-dmg": {
+    "author": "DolorsMasats",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheel_damage.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0630h/d0630-dmg.jpg",
+    "width": 500,
+    "height": 839,
+    "fr": "Vue rapprochée d’une roue",
+    "ru": "Колесо крупным планом"
+  },
+  "d0630-lamp": {
+    "author": "Prabhupuducherry",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_headlamp.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0630h/d0630-lamp.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Vue d’un bloc de carrosserie à l’avant",
+    "ru": "Узел передней части кузова"
+  }
+}

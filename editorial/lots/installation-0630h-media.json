@@ -1,0 +1,50 @@
+{
+  "inst0630-skoda": {
+    "author": "Severin.stalder",
+    "source": "https://commons.wikimedia.org/wiki/File:Skoda-yeti-with-two-mountainbikes-in-the-trunk.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/installation-0630h/skoda.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Intérieur vu depuis l’arrière",
+    "ru": "Вид в салон сзади"
+  },
+  "inst0630-borne": {
+    "author": "Photnart",
+    "source": "https://commons.wikimedia.org/wiki/File:CarDamagedByManualParkingBollard1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/installation-0630h/borne.jpg",
+    "width": 366,
+    "height": 650,
+    "fr": "Arrière d’un véhicule près d’un emplacement",
+    "ru": "Задняя часть машины рядом с парковочным местом"
+  },
+  "inst0630-frein": {
+    "author": "Guido Gybels",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_W221_start_button%2C_light_switch_and_parking_brake.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/installation-0630h/frein.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Commandes sur un tableau de bord",
+    "ru": "Органы управления на панели"
+  },
+  "inst0630-garage": {
+    "author": "Infantefr",
+    "source": "https://commons.wikimedia.org/wiki/File:Box_voiture.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG. Plaque masquée dans la source et floutée.",
+    "src": "media/editorial/installation-0630h/garage.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Entrée d’un box de stationnement",
+    "ru": "Въезд в гаражный бокс"
+  }
+}

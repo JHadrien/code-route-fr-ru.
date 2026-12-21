@@ -1,0 +1,26 @@
+{
+  "p0630-voie-direction": {
+    "author": "Panoramax / motocultrice",
+    "source": "https://panoramax.openstreetmap.fr/?pic=241f5755-b7db-4ac4-921f-74132cd25473",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/pano-mobilite-0630h/voie-direction.jpg",
+    "width": 773,
+    "height": 523,
+    "fr": "Plusieurs voies matérialisées sur une route",
+    "ru": "Несколько полос размечены на дороге"
+  },
+  "p0630-angles-trottoir": {
+    "author": "Panoramax / barnes38",
+    "source": "https://panoramax.openstreetmap.fr/?pic=4c61f585-c9da-45b5-8e53-5fad2c6cb351",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-0630h/angles-trottoir.jpg",
+    "width": 627,
+    "height": 240,
+    "fr": "Voitures arrêtées près d’un angle de rue",
+    "ru": "Автомобили возле угла улицы"
+  }
+}

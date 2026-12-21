@@ -1,0 +1,110 @@
+{
+  "up0630-mobdog": {
+    "author": "Kolforn",
+    "source": "https://commons.wikimedia.org/wiki/File:-2022-02-11_Motability_scooter_dog_walker%2C_High_Street%2C_Mundesley.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/mobdog.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Abords d’un passage dans une rue",
+    "ru": "Место перехода на улице"
+  },
+  "up0630-cheval": {
+    "author": "Robert Ashby",
+    "source": "https://commons.wikimedia.org/wiki/File:A_tricky_crossing_-_geograph.org.uk_-_4259120.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/cheval.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Une intersection et ses abords",
+    "ru": "Перекрёсток и его окрестности"
+  },
+  "up0630-moutons": {
+    "author": "Ciaran036",
+    "source": "https://commons.wikimedia.org/wiki/File:Animals-Sheep-Road-Donegal-Ireland.JPG",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/moutons.jpg",
+    "width": 960,
+    "height": 713,
+    "fr": "Bord d’une route à la campagne",
+    "ru": "Край загородной дороги"
+  },
+  "up0630-troupeau": {
+    "author": "Lamiot",
+    "source": "https://commons.wikimedia.org/wiki/File:Ecopaturage_urbain_Lille_Mai_2019_b.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/troupeau.jpg",
+    "width": 760,
+    "height": 750,
+    "fr": "Usagers sur un espace public pavé",
+    "ru": "Участники движения на общественной площадке"
+  },
+  "up0630-refuge": {
+    "author": "Alan Murray-Rust",
+    "source": "https://commons.wikimedia.org/wiki/File:Bridleway_crossing_-_geograph.org.uk_-_983168.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/refuge.jpg",
+    "width": 640,
+    "height": 480,
+    "fr": "Aménagement au centre d’un axe routier",
+    "ru": "Устройство посередине дороги"
+  },
+  "up0630-bovins": {
+    "author": "Muktee1494",
+    "source": "https://commons.wikimedia.org/wiki/File:Cows_passing_on_road.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/bovins.jpg",
+    "width": 960,
+    "height": 432,
+    "fr": "Occupation de la chaussée en zone rurale",
+    "ru": "Занятая проезжая часть в сельской местности"
+  },
+  "up0630-marquage": {
+    "author": "Kevin.B",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9hicule_DiRIF%2C_Paris_%282021%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/marquage.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule à l’arrêt à Paris",
+    "ru": "Машина на стоянке в Париже"
+  },
+  "up0630-signalcheval": {
+    "author": "Ian Capper",
+    "source": "https://commons.wikimedia.org/wiki/File:Equestrian_crossing_-_geograph.org.uk_-_5585039.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/signalcheval.jpg",
+    "width": 497,
+    "height": 750,
+    "fr": "Traversée au Royaume-Uni",
+    "ru": "Переход в Великобритании"
+  },
+  "up0630-module": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Talisman_Grandtour_%285%29_-_Undeployed_airbag.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0630h/module.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Intérieur en coupe d’une voiture",
+    "ru": "Салон автомобиля в разрезе"
+  }
+}
