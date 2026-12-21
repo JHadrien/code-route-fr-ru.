@@ -21,6 +21,10 @@ function draw(){
  const n=element('p',(pos+1)+' / '+items.length),h=tr('h2',q.fr,q.ru,{id:'stem'});
  const figure=element('figure'),img=element('img','',{alt:'Photographie à examiner / Фото для задания',width:p.width,height:p.height,id:'exercise-photo'});
  const caption=tr('figcaption','Observe la photo avant de répondre.','Сначала посмотри на фото.');
+ if(p.licence==='Domaine public (DVIDS)'){
+  const loc=element('span',p.author+' — The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement. ',{class:'line-ru',lang:'en'});
+  loc.append(element('a','Conditions DVIDS',{href:p.licenceUrl,target:'_blank',rel:'noopener noreferrer'}));caption.append(loc);
+ }
  const zoom=tr('button','Agrandir la photo','Увеличить фото',{type:'button',disabled:'',id:'zoom'});
  const retry=tr('button','Réessayer de charger la photo','Загрузить фото снова',{type:'button',hidden:'',id:'retry'});
  const menu=element('div','',{class:'answers','aria-labelledby':'stem'}),buttons=[];
@@ -34,7 +38,7 @@ function draw(){
    if(i===q.correct)good++;
    const correct=q.answers[q.correct];
    feedback.append(tr('strong',i===q.correct?'Bonne réponse':'Réponse correcte : '+correct[0],i===q.correct?'Верно':'Правильный ответ: '+correct[1]),tr('p',q.clue,q.clueRu));
-   const credit=element('p');credit.append(element('a',p.author,{href:p.source,target:'_blank',rel:'noopener noreferrer'}),document.createTextNode(' · '),element('a',p.licence,{href:p.licenceUrl,target:'_blank',rel:'noopener noreferrer'}));feedback.append(credit);
+   const credit=element('p');credit.append(element('a',p.author,{href:p.source,target:'_blank',rel:'noopener noreferrer'}),document.createTextNode(' · '),element('a',p.licence,{href:p.licenceUrl,target:'_blank',rel:'noopener noreferrer'}));if(p.adaptation&&p.licence!=='Domaine public (DVIDS)')credit.append(document.createTextNode(' · '+p.adaptation));feedback.append(credit);
    feedback.hidden=false;next.hidden=false;next.focus();
   };
  }
@@ -49,7 +53,7 @@ function draw(){
  img.addEventListener('load',ready);img.addEventListener('error',error);
  retry.onclick=()=>{status.textContent='Chargement… / Загрузка…';retry.hidden=true;img.src=src+'?retry='+Date.now()};
  zoom.onclick=()=>{
-  const modal=element('dialog'),large=element('img','',{src:img.currentSrc,alt:img.alt});const close=tr('button','Fermer','Закрыть');modal.append(close,large);document.body.append(modal);
+  const modal=element('dialog'),large=element('img','',{src:img.currentSrc,alt:img.alt});const close=tr('button','Fermer','Закрыть');modal.append(close,large);if(p.licence==='Domaine public (DVIDS)')modal.append(caption.lastElementChild.cloneNode(true));document.body.append(modal);
   close.onclick=()=>modal.close();modal.addEventListener('close',()=>{modal.remove();zoom.focus()});modal.showModal();close.focus();
  };
  next.onclick=()=>{pos++;draw();document.querySelector('#stem')?.scrollIntoView({block:'start'});};

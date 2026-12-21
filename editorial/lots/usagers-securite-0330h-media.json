@@ -1,0 +1,86 @@
+{
+  "up0330-tt": {
+    "author": "Badgernet",
+    "source": "https://commons.wikimedia.org/wiki/File:TT_Reversing_Camera.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/tt.jpg",
+    "width": 960,
+    "height": 543,
+    "fr": "Affichage au tableau de bord lors d’une manœuvre",
+    "ru": "Приборная панель при маневрировании"
+  },
+  "up0330-vw": {
+    "author": "Nozilla",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Rearview_camera.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/vw.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Détail extérieur d’un hayon",
+    "ru": "Наружная деталь двери багажника"
+  },
+  "up0330-audi": {
+    "author": "Ilya Varlamov",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_%28Marbella%2C_Spain%29_-_190213_DSC_2063.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/audi.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue latérale depuis une portière",
+    "ru": "Боковой вид из салона"
+  },
+  "up0330-arrierebus": {
+    "author": "Matti Blume",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Master_Citybus_E-Tech%2C_Busworld_Europe_2025%2C_Brussels_%28LRM_20251003_162443%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/arrierebus.jpg",
+    "width": 500,
+    "height": 668,
+    "fr": "Vue arrière d’un véhicule collectif",
+    "ru": "Микроавтобус, вид сзади"
+  },
+  "up0330-rideaux": {
+    "author": "Guyon from Richmond, VA, United States of America",
+    "source": "https://commons.wikimedia.org/wiki/File:1989_Toyota_Hiace_Super_Custom_RZH100-0000115_%2853499306693%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/rideaux.jpg",
+    "width": 960,
+    "height": 600,
+    "fr": "Habitacle vu depuis l’arrière",
+    "ru": "Салон, вид сзади"
+  },
+  "up0330-levier": {
+    "author": "Ben Kamm.",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Honda_Ridgeline_RTL_two-tone_leather_seat.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/levier.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Siège ouvert sur le côté",
+    "ru": "Сиденье у открытой двери"
+  },
+  "up0330-appui": {
+    "author": "Aaron Dominguez",
+    "source": "https://commons.wikimedia.org/wiki/File:Saab_Active_Head_Restraint.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0330h/appui.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Détail de siège devant la vitre latérale",
+    "ru": "Деталь сиденья у бокового стекла"
+  }
+}

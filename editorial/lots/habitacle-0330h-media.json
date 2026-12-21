@@ -1,0 +1,110 @@
+{
+  "h0330-seat-adj": {
+    "author": "VWphaetonfan",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Caravelle_Seat_Adj.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/seat-adj.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Partie basse d’un siège automobile",
+    "ru": "Нижняя часть автомобильного сиденья"
+  },
+  "h0330-seat-heat": {
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_seat_heater_switch.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/seat-heat.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Une molette dans l’habitacle",
+    "ru": "Колёсико управления в салоне"
+  },
+  "h0330-park-sens": {
+    "author": "ProjectManhattan",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_park_sensor.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/park-sens.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Rangée dans un parking couvert",
+    "ru": "Ряд машин на крытой парковке"
+  },
+  "h0330-rear-dirt": {
+    "author": "Nenad Stojković",
+    "source": "https://commons.wikimedia.org/wiki/File:Dirty_back_car_window_-_49757773438.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/rear-dirt.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Gros plan d’un vitrage",
+    "ru": "Стекло крупным планом"
+  },
+  "h0330-rear-glass": {
+    "author": "Rudolf Stricker ; recadrage par Bukk",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_window_opel_kadett.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné depuis le recadrage Commons crédité.",
+    "src": "media/editorial/habitacle-0330h/rear-glass.jpg",
+    "width": 960,
+    "height": 597,
+    "fr": "Arrière d’une voiture rouge",
+    "ru": "Задняя часть красной машины"
+  },
+  "h0330-rear-seat": {
+    "author": "Gmail56789",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_rear_seats.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/rear-seat.jpg",
+    "width": 960,
+    "height": 807,
+    "fr": "Vue d’une banquette automobile",
+    "ru": "Вид на заднее сиденье"
+  },
+  "h0330-rear-door": {
+    "author": "Tarasna0922",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_doors.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/rear-door.jpg",
+    "width": 960,
+    "height": 672,
+    "fr": "Détail d’une portière verte",
+    "ru": "Фрагмент зелёной двери"
+  },
+  "h0330-door-dent": {
+    "author": "Garitzko",
+    "source": "https://commons.wikimedia.org/wiki/File:Damaged_car_door.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Damaged_car_door.jpg#Licensing",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/door-dent.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Flanc d’une voiture immobilisée",
+    "ru": "Боковая часть стоящей машины"
+  },
+  "h0330-door-modern": {
+    "author": "David Cantrell",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_electric_window_controls.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0330h/door-modern.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Bloc de commandes photographié seul",
+    "ru": "Отдельный блок кнопок управления"
+  }
+}

@@ -34,10 +34,14 @@ for(const name of files.filter(n=>n.endsWith('.mjs'))){
  entries.push(...list);
 }
 const normalize=s=>s.normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const dvidsSource=/^https:\/\/www\.dvidshub\.net\/image\/([0-9]+)\/[a-z0-9-]+$/;
+const dvidsCopyright='https://www.dvidshub.net/about/copyright';
+const dvidsDisclaimer='The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.';
 const original=s=>{
  const u=new URL(s);
  // Equal File: names are one photo even if encoded differently or presented
  // in another language on the file-description page.
+ if(dvidsSource.test(s))return 'dvids:'+s.match(dvidsSource)[1];
  if(u.hostname.startsWith('panoramax.'))return 'panoramax:'+String(u.searchParams.get('pic')).toLowerCase();
  return decodeURIComponent(u.pathname).replaceAll('_',' ').normalize('NFC').trim().toLowerCase();
 };
@@ -55,8 +59,13 @@ for(const [i,row] of entries.entries()){
  assert(Number.isInteger(row.correct)&&row.correct>=0&&row.correct<=3,label+' barème');
  const p=meta[row.photo];assert(p,label+' photo absente du manifeste');
  assert.match(p.src,/^media\/(?:photos|editorial)\/[a-zA-Z0-9/_-]+\.jpe?g$/i,label+' format');
- assert.match(p.source,/^https:\/\/(?:commons\.wikimedia\.org\/wiki\/File:|panoramax\.(?:openstreetmap|ign)\.fr\/\?pic=[0-9a-f-]+)/i,label+' source');
- assert(/^https?:\/\/creativecommons\.org\//.test(p.licenceUrl)||(p.licence.startsWith('Domaine public')&&p.licenceUrl===p.source+'#Licensing'),label+' licence');
+ const official=dvidsSource.test(p.source);
+ if(official) {
+  assert(p.licence==='Domaine public (DVIDS)'&&p.licenceUrl===dvidsCopyright&&String(p.adaptation).includes(dvidsDisclaimer),label+' DVIDS : conditions publiques et mention obligatoires');
+ } else {
+  assert.match(p.source,/^https:\/\/(?:commons\.wikimedia\.org\/wiki\/File:|panoramax\.(?:openstreetmap|ign)\.fr\/\?pic=[0-9a-f-]+)/i,label+' source');
+  assert(/^https?:\/\/creativecommons\.org\//.test(p.licenceUrl)||(p.licence.startsWith('Domaine public')&&p.licenceUrl===p.source+'#Licensing'),label+' licence');
+ }
  assert(p.author&&p.licence&&p.width>150&&p.height>150,label+' crédits, licence ou taille');
  const key=original(p.source);
  assert(!seenPhoto.has(key),label+' copie de '+seenPhoto.get(key));seenPhoto.set(key,label);

@@ -1,0 +1,50 @@
+{
+  "p0330-entre-ligne-bordure": {
+    "author": "Panoramax / Blueberry",
+    "source": "https://panoramax.openstreetmap.fr/?pic=dc37c2ac-2af9-4af8-ba1a-fcc42cb9fcc4",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/heterogene-0330h/entre-ligne-bordure.jpg",
+    "width": 763,
+    "height": 400,
+    "fr": "Chaussée près d’une bordure et d’un mur",
+    "ru": "Дорога рядом с бордюром и стеной"
+  },
+  "p0330-velo-inverse": {
+    "author": "Panoramax / trucbidule",
+    "source": "https://panoramax.openstreetmap.fr/?pic=952df6d5-45fc-4f22-af6c-3f4357c4e86b",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Immatriculation floutée.",
+    "src": "media/editorial/heterogene-0330h/velo-inverse.jpg",
+    "width": 510,
+    "height": 347,
+    "fr": "Entrée de rue et panneau bleu",
+    "ru": "Въезд на улицу и синий знак"
+  },
+  "p0330-parking-cote": {
+    "author": "Panoramax / gitouche",
+    "source": "https://panoramax.openstreetmap.fr/?pic=6e248897-e3cd-488c-9f26-10eae0de753c",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/heterogene-0330h/parking-cote.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Allée bitumée près d’une zone en pavés",
+    "ru": "Асфальтированный проезд рядом с брусчаткой"
+  },
+  "p0330-branches-ilot": {
+    "author": "Panoramax / Koreller",
+    "source": "https://panoramax.openstreetmap.fr/?pic=861dd881-40ec-497b-8107-6929db8bdf53",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/heterogene-0330h/branches-ilot.jpg",
+    "width": 563,
+    "height": 274,
+    "fr": "Intersection avec marquages et îlot",
+    "ru": "Перекрёсток с разметкой и островком"
+  }
+}

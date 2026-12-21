@@ -1,0 +1,110 @@
+{
+  "d0330-street": {
+    "author": "Jeroen Hoek",
+    "source": "https://commons.wikimedia.org/wiki/File:20200925-parking-lined-parallel.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-street.jpg",
+    "width": 810,
+    "height": 557,
+    "fr": "Trois surfaces le long d’une haie",
+    "ru": "Три вида покрытия вдоль изгороди"
+  },
+  "d0330-plate": {
+    "author": "Sacha3131",
+    "source": "https://commons.wikimedia.org/wiki/File:Aa-001-aa.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée ; le numéro complet est occulté.",
+    "src": "media/editorial/divers-0330h/d0330-plate.jpg",
+    "width": 276,
+    "height": 158,
+    "fr": "Parties latérales d’une plaque photographiée",
+    "ru": "Боковые части номерного знака на фотографии"
+  },
+  "d0330-private": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Vichy_-_Ancien_pnneau_voie_priv%C3%A9e%2C_d%C3%A9fense_de_stationner_%28sept_2019%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-private.jpg",
+    "width": 809,
+    "height": 560,
+    "fr": "Plaque portant des indications à l’entrée d’une impasse",
+    "ru": "Табличка с указаниями у въезда в тупик"
+  },
+  "d0330-bollards": {
+    "author": "Mathis73 B.",
+    "source": "https://commons.wikimedia.org/wiki/File:Potelets_de_ville_-_Aix-les-Bains.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-bollards.jpg",
+    "width": 960,
+    "height": 700,
+    "fr": "Aménagement de rue et plusieurs petits objets fixes",
+    "ru": "Уличное оборудование и небольшие неподвижные элементы"
+  },
+  "d0330-parkbar": {
+    "author": "Mouahé",
+    "source": "https://commons.wikimedia.org/wiki/File:Barri%C3%A8re_de_parking_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-parkbar.jpg",
+    "width": 1219,
+    "height": 891,
+    "fr": "Objet fixé au sol",
+    "ru": "Устройство, закреплённое на земле"
+  },
+  "d0330-arrow": {
+    "author": "Roulex 45",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_B6a1_et_panonceau_M8a.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-arrow.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Panneau sur un poteau en bordure de rue",
+    "ru": "Знак на стойке у края дороги"
+  },
+  "d0330-whitepark": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Maur-des-Foss%C3%A9s_-_Panneau_stationnement_autoris%C3%A9_%28nov_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-whitepark.jpg",
+    "width": 380,
+    "height": 417,
+    "fr": "Panneau bleu visible près du trottoir",
+    "ru": "Синий знак возле тротуара"
+  },
+  "d0330-chainroad": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Risque_de_verglas_et_cha%C3%AEnes_%C3%A0_neige_obligatoires_sur_la_D_328_en_direction_du_col_de_la_Plantade_2025-02-09.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-chainroad.jpg",
+    "width": 626,
+    "height": 442,
+    "fr": "Panneaux en bord de route en hiver",
+    "ru": "Знаки у дороги зимой"
+  },
+  "d0330-busstop": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9but_voie_gare_routi%C3%A8re_de_Vichy_2026-12-12.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0330h/d0330-busstop.jpg",
+    "width": 249,
+    "height": 300,
+    "fr": "Panneaux près de l’entrée d’une rue",
+    "ru": "Знаки рядом с въездом на улицу"
+  }
+}
