@@ -1,0 +1,62 @@
+{
+  "d1230-post": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Vichy%2C_Parking_de_la_Poste%2C_panneau_interdit_aux_pi%C3%A9tons.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1230h/d1230-post.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Accès bordé de panneaux",
+    "ru": "Въезд с дорожными знаками"
+  },
+  "d1230-reserved": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_routi%C3%A8re_de_Vichy_-_Espace_r%C3%A9serv%C3%A9_aux_autocars_%28sauf_de_tourisme%29_et_taxis_2026-12-12.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1230h/d1230-reserved.jpg",
+    "width": 412,
+    "height": 341,
+    "fr": "Aire et panneau de signalisation",
+    "ru": "Площадка и дорожный знак"
+  },
+  "d1230-lyon": {
+    "author": "Benoît Prieur (1975–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Borne_escamotable_automatique%2C_rue_Garibaldi_%28Lyon%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1230h/d1230-lyon.jpg",
+    "width": 363,
+    "height": 643,
+    "fr": "Vue d’un équipement près de la chaussée",
+    "ru": "Вид на оборудование у проезжей части"
+  },
+  "d1230-champ": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_du_Champ-d%27Auger_%28Cusset%29_2024-11-02.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1230h/d1230-champ.jpg",
+    "width": 493,
+    "height": 541,
+    "fr": "Rue avec signalisation et marquage",
+    "ru": "Улица со знаками и разметкой"
+  },
+  "d1230-disc": {
+    "author": "GilPe",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxembourg%2C_parking_disc_multilingual.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1230h/d1230-disc.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Cadran de stationnement",
+    "ru": "Шкала парковочного диска"
+  }
+}

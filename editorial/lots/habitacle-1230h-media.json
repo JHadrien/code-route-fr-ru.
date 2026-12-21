@@ -1,0 +1,38 @@
+{
+  "h1230-sabot": {
+    "author": "CZmarlin (Christopher Ziemnowicz)",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheel_clamp_on_Opel_in_Warsaw_2.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1230h/sabot.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Gros plan du côté d’une voiture",
+    "ru": "Бок автомобиля крупным планом"
+  },
+  "h1230-antivol": {
+    "author": "Bill Abbott",
+    "source": "https://commons.wikimedia.org/wiki/File:A_steering-wheel_lock_is_a_visible_anti-theft_device.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1230h/antivol.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Intérieur d’un véhicule ancien",
+    "ru": "Салон старого автомобиля"
+  },
+  "h1230-sommet": {
+    "author": "Roger W Haworth / Blind summit",
+    "source": "https://commons.wikimedia.org/wiki/File:Blind_summit_-_geograph.org.uk_-_465307.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1230h/sommet.jpg",
+    "width": 960,
+    "height": 760,
+    "fr": "Route bordée de végétation",
+    "ru": "Дорога вдоль растительности"
+  }
+}

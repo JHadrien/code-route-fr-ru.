@@ -1,0 +1,62 @@
+{
+  "up1230-protections": {
+    "author": "Tobeck20",
+    "source": "https://commons.wikimedia.org/wiki/File:Benno_Boost_E_with_accessories.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1230h/protections.jpg",
+    "width": 931,
+    "height": 750,
+    "fr": "Cycle aménagé vu de côté",
+    "ru": "Оборудованный велосипед сбоку"
+  },
+  "up1230-sortiemag": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Castorama_aux_Ulis_le_19_avril_2017_-_91.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1230h/sortiemag.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Double porte à côté d’un espace extérieur",
+    "ru": "Двойная дверь рядом с открытой площадкой"
+  },
+  "up1230-butee": {
+    "author": "Lionel Allorge",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_Aristide_Briand_%C3%A0_Limours_le_6_ao%C3%BBt_2016_-_22.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1230h/butee.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Place de stationnement bordant un cheminement",
+    "ru": "Парковочное место рядом с проходом"
+  },
+  "up1230-avancee": {
+    "author": "Nascendi",
+    "source": "https://commons.wikimedia.org/wiki/File:Przystanek_p%C3%B3%C5%82wyspowy_w_Budapeszcie.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1230h/avancee.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Un autobus près du trottoir",
+    "ru": "Автобус рядом с тротуаром"
+  },
+  "up1230-interaction": {
+    "author": "Eric Fischer",
+    "source": "https://commons.wikimedia.org/wiki/File:Bicyclist_passes_bus_bulb_%2818790890305%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1230h/interaction.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Cycliste dans une rue commerçante",
+    "ru": "Велосипедист на торговой улице"
+  }
+}

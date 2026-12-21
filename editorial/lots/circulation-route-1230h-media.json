@@ -1,0 +1,110 @@
+{
+  "cr1230-location-minute": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_V%C3%A9hicule_libre-service_ZITY_rue_Raoul_Servant_(juin_2023).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/132826640.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Voiture stationnée dans un espace pavé",
+    "ru": "Автомобиль на площадке с брусчаткой"
+  },
+  "cr1230-partage-prise": {
+    "author": "Raphael Desrosiers",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Coms,_station_autopartage_Grenoble_-_Nov_20,_2014.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1230h/144988440-anon.jpg",
+    "width": 865,
+    "height": 650,
+    "fr": "Stationnement avec un équipement en bordure",
+    "ru": "Стоянка с оборудованием у края"
+  },
+  "cr1230-velo-casier-grille": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Box_v%C3%A9los_gare_de_Dompierre-Sept-Fons_2022-03-24.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/116403528.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Équipement à proximité d’une gare",
+    "ru": "Оборудование рядом с вокзалом"
+  },
+  "cr1230-casier-ouvert": {
+    "author": "Kalepom",
+    "source": "https://commons.wikimedia.org/wiki/File:Box_%C3%A0_v%C3%A9lo_Cou%C3%ABron_Even.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/139421781.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Aménagement en bordure d’une place",
+    "ru": "Оборудование на краю площади"
+  },
+  "cr1230-gare-itineraire-velo": {
+    "author": "Havang(nl)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cycling_route_sign_in_Paris_Clignancourt.JPG",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1230h/22981927-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Direction dans une avenue",
+    "ru": "Указатели на проспекте"
+  },
+  "cr1230-passerelle-rail-alternative": {
+    "author": "VVVCFFrance",
+    "source": "https://commons.wikimedia.org/wiki/File:27_passerelle_cyclable_de_la_porte_de_Vanves.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/81055956.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Cheminement à proximité de voies ferrées",
+    "ru": "Дорожка рядом с железнодорожными путями"
+  },
+  "cr1230-gare-entree-consigne": {
+    "author": "Remontees",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_la_gare_de_Saint-Georges-de-Commiers_avec_les_validateurs_et_une_petite_consigne_%C3%A0_v%C3%A9los.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/183783982.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Aire d’accès près d’une gare",
+    "ru": "Площадка при входе на станцию"
+  },
+  "cr1230-voie-bus-fleche": {
+    "author": "Panoramax / Blueberry",
+    "source": "https://panoramax.openstreetmap.fr/?pic=af9c5ca4-f58f-4299-bb61-c97f8784ec21",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/sd-6-1.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Marquages visibles sur une voie",
+    "ru": "Разметка на полосе"
+  },
+  "cr1230-branche-sens-interdit": {
+    "author": "Panoramax / Blueberry",
+    "source": "https://panoramax.openstreetmap.fr/?pic=103dd2d7-b08e-47ec-b6da-e99fe2b09bda",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1230h/sd-5-1.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue avant un carrefour urbain",
+    "ru": "Вид перед городским перекрёстком"
+  }
+}

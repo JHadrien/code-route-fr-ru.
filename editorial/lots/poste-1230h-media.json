@@ -1,0 +1,26 @@
+{
+  "poste1230-clio": {
+    "src": "media/editorial/poste-1230h/clio.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue depuis l’intérieur d’une voiture.",
+    "ru": "Вид из салона автомобиля.",
+    "author": "Sovxx",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_IV_%C3%A0_double_commande.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "poste1230-parebrise": {
+    "src": "media/editorial/poste-1230h/parebrise.jpg",
+    "width": 960,
+    "height": 603,
+    "fr": "Détail d’une portière de voiture entrouverte.",
+    "ru": "Деталь приоткрытой двери автомобиля.",
+    "author": "LastDeer",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_sun_shade.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

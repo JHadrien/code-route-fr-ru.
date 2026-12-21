@@ -1,0 +1,26 @@
+{
+  "vis1230-heat": {
+    "src": "media/editorial/visibilite-1230h/heat.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Détail d’un panneau de commandes et d’un afficheur.",
+    "ru": "Деталь панели кнопок и дисплея.",
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Finger_presses_windshield_defrost_control_on_a_car_climate_panel.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "vis1230-nav": {
+    "src": "media/editorial/visibilite-1230h/nav.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Vue d’un habitacle devant un paysage hivernal.",
+    "ru": "Вид из салона на зимний пейзаж.",
+    "author": "Usien",
+    "source": "https://commons.wikimedia.org/wiki/File:Mobiles_Navigationsgeraet_Navigon_im_Einsatz.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}
