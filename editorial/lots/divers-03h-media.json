@@ -1,0 +1,98 @@
+{
+  "d03-sidepark": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Noisy-le-Grand_-_Panneau_stationnement_en_partie_sur_trottoir_%28ao%C3%BBt_2024%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-sidepark.jpg",
+    "width": 285,
+    "height": 325,
+    "fr": "Panneau et marquage au sol",
+    "ru": "Знак и разметка на дорожном покрытии"
+  },
+  "d03-ticket": {
+    "author": "François GOGLINS",
+    "source": "https://commons.wikimedia.org/wiki/File:Avis_de_contravention-France-vitesse_routi%C3%A8re-a1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et anonymisée : seule la phrase utile est conservée.",
+    "src": "media/editorial/divers-03h/d03-ticket.jpg",
+    "width": 279,
+    "height": 171,
+    "fr": "Extrait anonymisé d’un document imprimé",
+    "ru": "Анонимизированный фрагмент печатного документа"
+  },
+  "d03-valuables": {
+    "author": "Андрей Романенко",
+    "source": "https://commons.wikimedia.org/wiki/File:Don%27t_leave_valuables_inside_your_car.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-valuables.jpg",
+    "width": 263,
+    "height": 291,
+    "fr": "Plaque d’information devant un espace de stationnement",
+    "ru": "Информационная табличка перед стоянкой"
+  },
+  "d03-stopover": {
+    "author": "Elgaard",
+    "source": "https://commons.wikimedia.org/wiki/File:Besencon_access_way_motorhome_stopover.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-stopover.jpg",
+    "width": 732,
+    "height": 400,
+    "fr": "Accès à un espace aménagé",
+    "ru": "Въезд на оборудованную территорию"
+  },
+  "d03-sidewalk": {
+    "author": "Remi Mathis",
+    "source": "https://commons.wikimedia.org/wiki/File:Villejuif-_rue_Emile_Zola_-_trottoir_encombr%C3%A9_avril_2020_01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-sidewalk.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Une rue en agglomération",
+    "ru": "Городская улица"
+  },
+  "d03-parkplaces": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Places_de_stationnement_de_la_rue_de_Banville_%28Vichy%29_2024-07-21.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-parkplaces.jpg",
+    "width": 600,
+    "height": 346,
+    "fr": "Rue avec emplacements matérialisés",
+    "ru": "Улица с обозначенными местами"
+  },
+  "d03-snowrule": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Col_de_Lescou_-_Panneau_entr%C3%A9e_zone_chaine_et_pneus_neige_%28mai_2022%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-snowrule.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Signalisation en bord de route",
+    "ru": "Дорожные знаки у обочины"
+  },
+  "d03-apiair": {
+    "author": "Alexandre66000",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_A%C3%A9roport_Perpignan-Rivesaltes.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-03h/d03-apiair.jpg",
+    "width": 528,
+    "height": 377,
+    "fr": "Aménagement devant un espace de stationnement",
+    "ru": "Оборудованное место перед парковкой"
+  }
+}

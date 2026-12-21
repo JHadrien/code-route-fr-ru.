@@ -1,0 +1,74 @@
+{
+  "h03-buckle-teen": {
+    "author": "State Farm",
+    "source": "https://commons.wikimedia.org/wiki/File:Teen_fastening_seat_belt.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-03h/buckle-teen.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Personne assise devant le volant",
+    "ru": "Человек на водительском сиденье"
+  },
+  "h03-foot-out": {
+    "author": "Nenad Stojković",
+    "source": "https://commons.wikimedia.org/wiki/File:Woman_holding_a_steering_wheel_and_resting_her_legs_on_an_open_car_door._%2851634340455%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-03h/foot-out.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Un habitacle et son occupant",
+    "ru": "Салон автомобиля и человек в нём"
+  },
+  "h03-ev-sound": {
+    "author": "Major Nelson",
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_warning_sound_switch.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-03h/ev-sound.jpg",
+    "width": 478,
+    "height": 850,
+    "fr": "Plusieurs commandes dans l’habitacle",
+    "ru": "Несколько кнопок в салоне"
+  },
+  "h03-leaf-panel": {
+    "author": "RudolfSimon",
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_Dashboard_Display_2.JPG",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-03h/leaf-panel.jpg",
+    "width": 960,
+    "height": 577,
+    "fr": "Un groupe d’indicateurs lumineux",
+    "ru": "Блок светящихся индикаторов"
+  },
+  "h03-fm-panneau": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_CE22_inforoute_AREA.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-03h/fm-panneau.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Deux éléments de signalisation près d’une clôture",
+    "ru": "Два знака возле ограды"
+  },
+  "h03-fm-a62": {
+    "author": "Père Igor",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoroute_A62_panneau.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-03h/fm-a62.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Panneau d’information sous un ouvrage",
+    "ru": "Информационный знак под путепроводом"
+  }
+}

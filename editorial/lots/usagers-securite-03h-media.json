@@ -1,0 +1,98 @@
+{
+  "up03-capteur": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_parking_sensor_closeup.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/capteur.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Détail de carrosserie",
+    "ru": "Деталь кузова"
+  },
+  "up03-parkpilot": {
+    "author": "Nozilla",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_Assist.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/parkpilot.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Écran au centre de la planche de bord",
+    "ru": "Экран в центре приборной панели"
+  },
+  "up03-anglecommande": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Blind_Spot_Indicator_%26_Controller_-_2012_Audi_A4_Quattro_%287590857080%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/anglecommande.jpg",
+    "width": 960,
+    "height": 686,
+    "fr": "Angle de vitre vu de l’intérieur",
+    "ru": "Угол стекла, вид из салона"
+  },
+  "up03-angleallume": {
+    "author": "Ellery",
+    "source": "https://commons.wikimedia.org/wiki/File:Blind_Spot_Indicator-2016_Ford_Focus_1.5T_%28mark_3.5%29-DSC_1455.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/angleallume.jpg",
+    "width": 500,
+    "height": 750,
+    "fr": "Détail d’un rétroviseur",
+    "ru": "Деталь зеркала заднего вида"
+  },
+  "up03-optique": {
+    "author": "User:Emancipator",
+    "source": "https://commons.wikimedia.org/wiki/File:Volvo_BLIS.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/optique.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue de la portière et de son rétroviseur",
+    "ru": "Вид двери и бокового зеркала"
+  },
+  "up03-distance": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Blind_Spot_Indicator_-_2014_Hyundai_Santa_Fe_Limited_%2816093386809%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/distance.jpg",
+    "width": 960,
+    "height": 741,
+    "fr": "Glace latérale vue de près",
+    "ru": "Боковое зеркало крупным планом"
+  },
+  "up03-vue": {
+    "author": "Jonathan Schilling",
+    "source": "https://commons.wikimedia.org/wiki/File:Liberty_gas_station_in_New_Jersey_and_blind_spot_warning_in_side_view_mirror.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/vue.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Vue vers l’extérieur au niveau d’un carrefour",
+    "ru": "Вид из салона возле перекрёстка"
+  },
+  "up03-depot": {
+    "author": "Vicnetes",
+    "source": "https://commons.wikimedia.org/wiki/File:Velo_freefloating_parking.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-03h/depot.jpg",
+    "width": 422,
+    "height": 750,
+    "fr": "Aménagement au sol sur une avenue",
+    "ru": "Разметка на широкой улице"
+  }
+}

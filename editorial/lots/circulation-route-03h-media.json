@@ -1,0 +1,98 @@
+{
+  "cr03-feu-affiche": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Monthoux_A17_R11v.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/50512633.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Signalisation et route urbaine",
+    "ru": "Дорожные знаки и городская дорога"
+  },
+  "cr03-branches-gabarit": {
+    "author": "Florian Pépellin",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrefour_Rue_Galibier_%C3%A0_St-Michel-de-Maurienne_(janvier_2026).JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/182845176.jpg",
+    "width": 879,
+    "height": 650,
+    "fr": "Jalonnement à un carrefour en montagne",
+    "ru": "Указатели на перекрёстке в горах"
+  },
+  "cr03-transhumance": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Attention_travers%C3%A9e_de_troupeaux.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/93178986.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation sur une route de montagne",
+    "ru": "Знаки на горной дороге"
+  },
+  "cr03-fin-sans-perte-prio": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:D903_panneaux_AB6_B31.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/52041699.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Deux panneaux sur un même support au bord d’une chaussée",
+    "ru": "Два знака на одной опоре у дороги"
+  },
+  "cr03-cyclomoteur-parc": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Belleville_(Rh%C3%B4ne)_-_Panneau_interdiction_cyclomoteurs_et_barbecue_(ao%C3%BBt_2018).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/71691066.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Panneaux en bordure d’une allée",
+    "ru": "Знаки у дорожки"
+  },
+  "cr03-annonce-zone": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_de_Thiers_(Abrest)_-_Zone_30_%C3%A0_90_m,_direction_Vichy_2024-08-11.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/151408865.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Signalisation à l’approche d’un secteur urbain",
+    "ru": "Знаки при подъезде к городскому участку"
+  },
+  "cr03-car-place": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Aire_de_Valleiry_panneau_C6.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage de la plaque et du visage lisibles.",
+    "src": "media/editorial/circulation-route-03h/69705990-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation et véhicule dans un espace d’arrêt",
+    "ru": "Знаки и транспорт на остановке"
+  },
+  "cr03-intersection-pistes": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_Mesdames_(Cusset)_-_Fin_de_piste_cyclable_sur_passage_pi%C3%A9tons,_vers_Presles_(1)_2025-10-04.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-03h/176932741.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Traversée et aménagements dans une rue",
+    "ru": "Переход и благоустройство на улице"
+  }
+}

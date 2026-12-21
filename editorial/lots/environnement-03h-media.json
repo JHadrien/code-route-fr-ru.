@@ -1,0 +1,98 @@
+{
+  "env03-tyremarr": {
+    "author": "Schorle",
+    "source": "https://commons.wikimedia.org/wiki/File:Marrakesch_tire_recycling_01.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-tyremarr.jpg",
+    "width": 490,
+    "height": 540,
+    "fr": "Objets exposés sur un pan de mur",
+    "ru": "Предметы на стене"
+  },
+  "env03-filter": {
+    "author": "Elliott R. Plack",
+    "source": "https://commons.wikimedia.org/wiki/File:Baltimore_County_Central_Acceptance_Facility_Used_Oil_Filter_Container.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-filter.jpg",
+    "width": 386,
+    "height": 463,
+    "fr": "Fût, poteau et conteneurs",
+    "ru": "Бочка, стойка и контейнеры"
+  },
+  "env03-dump": {
+    "author": "P Flannagan",
+    "source": "https://commons.wikimedia.org/wiki/File:Recycling_of_waste_oil_-_geograph.org.uk_-_1202969.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-dump.jpg",
+    "width": 827,
+    "height": 313,
+    "fr": "Rangée de bacs et de panneaux",
+    "ru": "Ряд баков и табличек"
+  },
+  "env03-tank": {
+    "author": "CT0104",
+    "source": "https://commons.wikimedia.org/wiki/File:Tankdeckel_E10.png",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-tank.jpg",
+    "width": 855,
+    "height": 650,
+    "fr": "Étiquette à l’intérieur d’une trappe",
+    "ru": "Наклейка внутри лючка"
+  },
+  "env03-haul": {
+    "author": "Dev Ncp",
+    "source": "https://commons.wikimedia.org/wiki/File:Truck_loaded_with_scrap_car_bodies.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-haul.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Véhicule à plateau chargé",
+    "ru": "Грузовик с грузом на платформе"
+  },
+  "env03-woods": {
+    "author": "Ser Amantio di Nicolao",
+    "source": "https://commons.wikimedia.org/wiki/File:Collection_of_automotive_detritus_in_the_woods.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-woods.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Objets près de la végétation",
+    "ru": "Предметы возле кустов"
+  },
+  "env03-tire": {
+    "author": "Spielvogel",
+    "source": "https://commons.wikimedia.org/wiki/File:Tire_piles_waiting_for_recycling.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-tire.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Plusieurs piles d’objets en extérieur",
+    "ru": "Несколько стопок предметов на открытой площадке"
+  },
+  "env03-e10": {
+    "author": "Marnie172",
+    "source": "https://commons.wikimedia.org/wiki/File:Petrol_Station_Pump_E10_fuel.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-03h/env03-e10.jpg",
+    "width": 295,
+    "height": 405,
+    "fr": "Distributeur avec étiquettes colorées",
+    "ru": "Колонка с цветными метками"
+  }
+}
