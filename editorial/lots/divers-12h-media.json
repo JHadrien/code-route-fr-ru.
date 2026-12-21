@@ -1,0 +1,50 @@
+{
+  "d12-clutch": {
+    "author": "Sonett72",
+    "source": "https://commons.wikimedia.org/wiki/File:Clutchdisc.jpg",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Clutchdisc.jpg#Licensing",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-12h/d12-clutch.jpg",
+    "width": 450,
+    "height": 500,
+    "fr": "Pièce mécanique ronde vue de face",
+    "ru": "Круглая механическая деталь спереди"
+  },
+  "d12-gearbox": {
+    "author": "dave_7 from Lethbridge, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Gearbox_out_-_Datsun_210_4_speed_%285177365165%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-12h/d12-gearbox.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Organe automobile déposé",
+    "ru": "Снятый автомобильный узел"
+  },
+  "d12-gearcut": {
+    "author": "Damian Lewandowski",
+    "source": "https://commons.wikimedia.org/wiki/File:Vw-Phaeton-gear-excar-tnc.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-12h/d12-gearcut.jpg",
+    "width": 600,
+    "height": 400,
+    "fr": "Vue d’un équipement mécanique",
+    "ru": "Вид механического узла"
+  },
+  "d12-aiways": {
+    "author": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Aiways_U5_%282023%29_%2852911642902%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-12h/d12-aiways.jpg",
+    "width": 533,
+    "height": 431,
+    "fr": "Vue d’une automobile et de ses éléments",
+    "ru": "Автомобиль и его элементы"
+  }
+}

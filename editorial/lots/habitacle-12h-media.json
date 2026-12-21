@@ -1,0 +1,38 @@
+{
+  "h12-sable": {
+    "author": "Fquasie",
+    "source": "https://commons.wikimedia.org/wiki/File:Sand_on_the_road.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-12h/sable.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Voitures sur une chaussée bordée de végétation",
+    "ru": "Машины на дороге вдоль растительности"
+  },
+  "h12-vehicule-etrange": {
+    "author": "Charlie (charlie cars)",
+    "source": "https://commons.wikimedia.org/wiki/File:How_did_you_get_there%3F%21_%2812568529614%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-12h/vehicule-etrange.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Voiture et silhouettes près d’une jetée",
+    "ru": "Автомобиль и силуэты у пирса"
+  },
+  "h12-plateau-haut": {
+    "author": "Mavencostseg (Anastasia Zhuch)",
+    "source": "https://commons.wikimedia.org/wiki/File:Stacked_Parking_Lift_With_a_Tower_Behind%2C_Vertical%2C_in_the_Washington_Square_Park_Area%2C_Manhattan%2C_New_York_City_%28MV-NYC-0812%29.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-12h/plateau-haut.jpg",
+    "width": 567,
+    "height": 850,
+    "fr": "Aire de stationnement au pied d’une tour",
+    "ru": "Парковка у высокого здания"
+  }
+}

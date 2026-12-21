@@ -1,0 +1,38 @@
+{
+  "aide12-croix": {
+    "src": "media/editorial/reperes-secours-12h/croix.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une route et deux ouvertures dans un mur de soutènement.",
+    "ru": "Дорога и два проёма в подпорной стене.",
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_tunnel_de_la_Croix-Rousse_et_borne_SOS_c%C3%B4t%C3%A9_Sa%C3%B4ne_%28f%C3%A9v_2019%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG. Véhicules identifiables floutés."
+  },
+  "aide12-nanterre": {
+    "src": "media/editorial/reperes-secours-12h/nanterre.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une rue longe une façade en béton.",
+    "ru": "Улица проходит вдоль бетонного фасада.",
+    "author": "Akiry",
+    "source": "https://commons.wikimedia.org/wiki/File:Issue_de_secours_du_tunnel_a14_a_Nanterre.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "aide12-rassemblement": {
+    "src": "media/editorial/reperes-secours-12h/rassemblement.jpg",
+    "width": 385,
+    "height": 650,
+    "fr": "Un panneau orange sur un support.",
+    "ru": "Оранжевый знак на опоре.",
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:02-Road_sign%2C_PRS_n%C2%B0_58-09.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}
