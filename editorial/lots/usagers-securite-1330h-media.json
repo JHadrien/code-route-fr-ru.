@@ -1,0 +1,98 @@
+{
+  "up1330-cote": {
+    "author": "Arbalete",
+    "source": "https://commons.wikimedia.org/wiki/File:Lodi_-_via_Magenta_-_shared_space.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/cote.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Vue en hauteur d’une rue",
+    "ru": "Улица, вид сверху"
+  },
+  "up1330-chaines": {
+    "author": "Tony Webster",
+    "source": "https://commons.wikimedia.org/wiki/File:Camping_Trailer_on_Ball_Hitch_-_Towing_with_Safety_Chains_%2852953247534%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/chaines.jpg",
+    "width": 960,
+    "height": 701,
+    "fr": "Ensemble attelé vu de près",
+    "ru": "Сцепка крупным планом"
+  },
+  "up1330-marque": {
+    "author": "Witcater",
+    "source": "https://commons.wikimedia.org/wiki/File:Break_point_on_the_window_in_a_bus_%28Chinese_and_English%29.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/marque.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Marquage sur une vitre",
+    "ru": "Маркировка на стекле"
+  },
+  "up1330-portebus": {
+    "author": "Comyu ( talk )",
+    "source": "https://commons.wikimedia.org/wiki/File:Tobus_B-R111_emergency-exit-opened.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/portebus.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Autobus vu de côté",
+    "ru": "Автобус сбоку"
+  },
+  "up1330-chariots": {
+    "author": "nigelb",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Docks_Vauban%22_in_Le_Havre_-_panoramio.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/chariots.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Abords d’un centre commercial",
+    "ru": "Территория у торгового центра"
+  },
+  "up1330-couloir": {
+    "author": "The original uploader was Anamorphose at French Wikipedia .",
+    "source": "https://commons.wikimedia.org/wiki/File:Busandbike.jpg",
+    "licence": "CC BY-SA 1.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/couloir.jpg",
+    "width": 640,
+    "height": 480,
+    "fr": "Marquage au sol dans une rue",
+    "ru": "Дорожная разметка на улице"
+  },
+  "up1330-arrimext": {
+    "author": "Ottenhof",
+    "source": "https://commons.wikimedia.org/wiki/File:Aanhanger_voorzien_van_tent-unit.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/arrimext.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Remorque immobile vue de côté",
+    "ru": "Стоящий прицеп, вид сбоку"
+  },
+  "up1330-ombrage": {
+    "author": "KiwiNeko14",
+    "source": "https://commons.wikimedia.org/wiki/File:France_-_17_-_Saint-Froult_-_Rue_de_l%27Europe.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1330h/ombrage.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Rue à hauteur de bâtiments publics",
+    "ru": "Улица у общественных зданий"
+  }
+}

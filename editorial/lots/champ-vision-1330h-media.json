@@ -1,0 +1,50 @@
+{
+  "champ1330-affiche": {
+    "src": "media/editorial/champ-vision-1330h/affiche.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une voiture immobile vue de trois quarts.",
+    "ru": "Неподвижная машина, вид сбоку и спереди.",
+    "author": "DanTD",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Chevy_Bel_Air_For_Sale%3B_Orient_Point%2C_NY-7.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG. Identifiants floutés."
+  },
+  "champ1330-orage": {
+    "src": "media/editorial/champ-vision-1330h/orage.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Un miroir et un paysage vallonné.",
+    "ru": "Зеркало и холмистый пейзаж.",
+    "author": "Joshua Tree National Park",
+    "source": "https://commons.wikimedia.org/wiki/File:Storm_clouds_in_mirror_view_%2852353810984%29.jpg",
+    "licence": "Domaine public (Public Domain Mark)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Storm_clouds_in_mirror_view_%2852353810984%29.jpg#Licensing",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "champ1330-retro": {
+    "src": "media/editorial/champ-vision-1330h/retro.jpg",
+    "width": 571,
+    "height": 650,
+    "fr": "Un miroir extérieur et ses environs.",
+    "ru": "Наружное зеркало и окружающее пространство.",
+    "author": "Tomwsulcer",
+    "source": "https://commons.wikimedia.org/wiki/File:Scene_in_the_rear_view_mirror_of_a_car.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "champ1330-sunset": {
+    "src": "media/editorial/champ-vision-1330h/sunset.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une perspective urbaine à travers une surface mouillée.",
+    "ru": "Городская улица сквозь мокрое стекло.",
+    "author": "formulanone",
+    "source": "https://commons.wikimedia.org/wiki/File:Wet_Sunset_%283467996331%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG. Identifiants floutés."
+  }
+}

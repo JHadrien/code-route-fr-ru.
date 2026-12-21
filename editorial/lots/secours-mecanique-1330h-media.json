@@ -1,0 +1,26 @@
+{
+  "sm1330-7002": {
+    "author": "Ingwik",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_accident_E6.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné ; recadrage autour de la chaussée. Visages, marquages ou immatriculations floutés selon l’image. Version reproduite sous CC BY-SA 3.0.",
+    "src": "media/editorial/secours-mecanique-1330h/7002.jpg",
+    "width": 692,
+    "height": 390,
+    "fr": "Intervention le long d’une route à chaussées séparées",
+    "ru": "Работа спасателей на дороге с разделёнными проезжими частями"
+  },
+  "sm1330-7010": {
+    "author": "Khaosaming",
+    "source": "https://commons.wikimedia.org/wiki/File:Emergency_traffic_control_on_Bang_Na_Trat_Highway_near_Chanthaburi.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné ; recadrage autour de la chaussée. Visages, marquages ou immatriculations floutés selon l’image. Version reproduite sous CC BY-SA 3.0.",
+    "src": "media/editorial/secours-mecanique-1330h/7010.jpg",
+    "width": 800,
+    "height": 402,
+    "fr": "Vue d’une intervention sur route",
+    "ru": "Место происшествия на дороге"
+  }
+}

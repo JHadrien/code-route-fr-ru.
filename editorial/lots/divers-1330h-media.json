@@ -1,0 +1,62 @@
+{
+  "d1330-attachment": {
+    "author": "Ildar Sagdejev ( Specious )",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-04-24_Windshield_wiper_arm_attachment.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1330h/d1330-attachment.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Éléments d’un assemblage déposés",
+    "ru": "Снятые детали узла"
+  },
+  "d1330-landes": {
+    "author": "Père Igor",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoroute_A62_panneau_aire_des_Landes.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1330h/d1330-landes.jpg",
+    "width": 402,
+    "height": 334,
+    "fr": "Signalisation au bord de l’autoroute",
+    "ru": "Дорожные знаки у автомагистрали"
+  },
+  "d1330-borne": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_acc%C3%A8s_aire_de_La_Grande_Borne%2C_autoroute_A7%2C_Is%C3%A8re%2C_France_%28mars_2022%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1330h/d1330-borne.jpg",
+    "width": 478,
+    "height": 308,
+    "fr": "Panneau près d’une bretelle",
+    "ru": "Знак рядом со съездом"
+  },
+  "d1330-drome": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_CE4b_%C3%A0_l%27aire_Porte_de_la_Dr%C3%B4me.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1330h/d1330-drome.jpg",
+    "width": 572,
+    "height": 494,
+    "fr": "Panneau et aménagement routier",
+    "ru": "Знак и дорожное оборудование"
+  },
+  "d1330-coiranne": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A43_approche_aire_de_Coiranne.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1330h/d1330-coiranne.jpg",
+    "width": 377,
+    "height": 313,
+    "fr": "Signalisation sur la droite de l’autoroute",
+    "ru": "Знаки справа от автомагистрали"
+  }
+}

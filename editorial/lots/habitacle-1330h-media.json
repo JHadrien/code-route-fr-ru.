@@ -1,0 +1,26 @@
+{
+  "h1330-ombre-tache": {
+    "author": "Patrick Mackie / Dappled Sunlight on Forest Road",
+    "source": "https://commons.wikimedia.org/wiki/File:Dappled_Sunlight_on_Forest_Road_-_geograph.org.uk_-_84302.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1330h/ombre-tache.jpg",
+    "width": 637,
+    "height": 850,
+    "fr": "Chemin au milieu des arbres",
+    "ru": "Дорога среди деревьев"
+  },
+  "h1330-portes-coulissantes": {
+    "author": "Papakuro (Japanese Wikipedia)",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Isis_with_doors_open.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1330h/portes-coulissantes.jpg",
+    "width": 960,
+    "height": 441,
+    "fr": "Côté d’un véhicule, habitacle visible",
+    "ru": "Бок автомобиля с видимым салоном"
+  }
+}

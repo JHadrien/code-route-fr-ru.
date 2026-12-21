@@ -1,0 +1,26 @@
+{
+  "repc1330-wet": {
+    "src": "media/editorial/reperes-conducteur-1330h/wet.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Vue routière par visibilité réduite.",
+    "ru": "Дорога в условиях ограниченной видимости.",
+    "author": "Oregon Department of Transportation (OregonDOT)",
+    "source": "https://commons.wikimedia.org/wiki/File:Wet_roads%2C_low_visibility.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG ; marquage ou détail identificatoire flouté."
+  },
+  "repc1330-oppose": {
+    "src": "media/editorial/reperes-conducteur-1330h/oppose.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue à travers un vitrage sous la pluie.",
+    "ru": "Вид через стекло во время дождя.",
+    "author": "Sidoine Mbogni",
+    "source": "https://commons.wikimedia.org/wiki/File:Mauvaise_visibilit%C3%A9_02.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG ; marquage ou détail identificatoire flouté."
+  }
+}

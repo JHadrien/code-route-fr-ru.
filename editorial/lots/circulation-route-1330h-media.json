@@ -1,0 +1,98 @@
+{
+  "cr1330-support-libre": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Station_V%C3%A9lo_V_Rillieux_Canellas_-_Rillieux-la-Pape_(FR69)_-_2023-12-28_-_2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1330h/143108938.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Station de mobilité près d’une façade",
+    "ru": "Пункт транспорта у фасада"
+  },
+  "cr1330-numero-flotte": {
+    "author": "Vélogik",
+    "source": "https://commons.wikimedia.org/wiki/File:Station_C.V%C3%A9lo.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1330h/27809320.jpg",
+    "width": 960,
+    "height": 552,
+    "fr": "Série de vélos stationnés",
+    "ru": "Ряд припаркованных велосипедов"
+  },
+  "cr1330-vehicules-picto-zfe": {
+    "author": "Romainbehar",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Rue_Jean_Grolier,_panneau_Zone_faibles_%C3%A9missions.jpg",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1330h/77372398.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Affichage à côté d’un chemin",
+    "ru": "Информационный щит рядом с дорожкой"
+  },
+  "cr1330-voie-sous-ouvrage": {
+    "author": "Ulamm (talk)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bd_de_la_Villette36dehors_Paris_sans_voitures.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1330h/44665982-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue au bord d’une avenue",
+    "ru": "Вид с края проспекта"
+  },
+  "cr1330-route-par-foret": {
+    "author": "Gilles Guillamot",
+    "source": "https://commons.wikimedia.org/wiki/File:39130_Ch%C3%A2tel-de-Joux,_France_-_panoramio.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1330h/54810387.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Jalonnement à un embranchement boisé",
+    "ru": "Указатели на лесной развилке"
+  },
+  "cr1330-branche-activites": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Acc%C3%A8s_au_centre-ville_de_Vichy_depuis_la_rue_de_Thiers_2024-06-22.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1330h/156821662.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Carrefour avec jalonnement",
+    "ru": "Перекрёсток с указателями"
+  },
+  "cr1330-pluie-panneau": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_C25b,_autoroute_A7.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1330h/63929560-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation au bord d’une route à plusieurs voies",
+    "ru": "Знак у дороги с несколькими полосами"
+  },
+  "cr1330-remous-vehicule": {
+    "author": "Paul Collins",
+    "source": "https://commons.wikimedia.org/wiki/File:Flash_Flood_on_Billesley_Lane_-_geograph.org.uk_-_6278993.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1330h/148010549-anon.jpg",
+    "width": 960,
+    "height": 467,
+    "fr": "Rue bordée d’arbres et de maisons",
+    "ru": "Улица среди деревьев и домов"
+  }
+}
