@@ -1,0 +1,98 @@
+{
+  "d0530-station": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Station-service_Cora_r%C3%A9nov%C3%A9e_depuis_le_pont_de_l%27Europe_%28Vichy%29_2024-06-23.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0530h/d0530-station.jpg",
+    "width": 207,
+    "height": 192,
+    "fr": "Entrée de station avec plusieurs indications",
+    "ru": "Въезд на заправку с несколькими указателями"
+  },
+  "d0530-prrail": {
+    "author": "Remontees",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_en_plong%C3%A9e_de_la_gare_de_Pont-de-Claix_l%27%C3%89toile_et_du_parking_relais_attenant_depuis_la_passerelle_reliant_le_terminus_de_la_ligne_A_de_tramway_au_reste_du_PEM.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0530h/d0530-prrail.jpg",
+    "width": 778,
+    "height": 456,
+    "fr": "Infrastructures vues depuis une passerelle",
+    "ru": "Инфраструктура в виде с пешеходного моста"
+  },
+  "d0530-bikebox": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Box_v%C3%A9los_gare_de_Clermont-La_Pardieu_2023-04-09.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0530h/d0530-bikebox.jpg",
+    "width": 832,
+    "height": 440,
+    "fr": "Installations près d’une gare",
+    "ru": "Оборудование рядом с вокзалом"
+  },
+  "d0530-hydrobus": {
+    "author": "Kyah117",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_Olympics_2024_-_Bus_Caetano_Toyota_Hydrogen_%281%29.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-0530h/d0530-hydrobus.jpg",
+    "width": 329,
+    "height": 299,
+    "fr": "Vue extérieure d’un autobus",
+    "ru": "Внешний вид автобуса"
+  },
+  "d0530-pumpcompare": {
+    "author": "Mnalis",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_car_fuel_types%2C_Crodux_Janj%C4%8De.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0530h/d0530-pumpcompare.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Distributeur dans une station-service",
+    "ru": "Колонка на заправочной станции"
+  },
+  "d0530-radarfeedback": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Radar_speed_sign_in_France-Excessive_speed.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0530h/d0530-radarfeedback.jpg",
+    "width": 205,
+    "height": 216,
+    "fr": "Afficheur et signalisation",
+    "ru": "Световое табло и знак"
+  },
+  "d0530-carpoolnew": {
+    "author": "Corentin Eustacchi",
+    "source": "https://commons.wikimedia.org/wiki/File:Aire_de_covoiturage_du_quai_Gailleton_%28Lyon%2C_2026%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0530h/d0530-carpoolnew.jpg",
+    "width": 379,
+    "height": 277,
+    "fr": "Panneaux au bord d’une zone de stationnement",
+    "ru": "Указатели у стоянки"
+  },
+  "d0530-motolimit": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_B9h_interdit_aux_motos_et_B12_hauteur_limite_2%2C2_m_parking_P1_Bonifacio.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-0530h/d0530-motolimit.jpg",
+    "width": 698,
+    "height": 524,
+    "fr": "Signalisation près d’un accès",
+    "ru": "Знаки у въезда"
+  }
+}

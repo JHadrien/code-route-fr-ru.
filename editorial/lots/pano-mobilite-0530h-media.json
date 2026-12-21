@@ -1,0 +1,38 @@
+{
+  "p0530-mobilite-place": {
+    "author": "Panoramax / jerome92370",
+    "source": "https://panoramax.openstreetmap.fr/?pic=b77439df-3e1d-4410-8d51-f9040090c85c",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-0530h/mobilite-place.jpg",
+    "width": 646,
+    "height": 300,
+    "fr": "Abords d’une place et d’un passage",
+    "ru": "Подъезд к площади и переходу"
+  },
+  "p0530-passage-rue": {
+    "author": "Panoramax / schabanel",
+    "source": "https://panoramax.openstreetmap.fr/?pic=09124f2e-c252-4f27-967d-90441362197d",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/pano-mobilite-0530h/passage-rue.jpg",
+    "width": 393,
+    "height": 186,
+    "fr": "Rue ensoleillée avec une partie à l’ombre",
+    "ru": "Улица, частично находящаяся в тени"
+  },
+  "p0530-chambre-echappement": {
+    "author": "Stahlkocher",
+    "source": "https://commons.wikimedia.org/wiki/File:FAP-Filter_Peugeot.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/pano-mobilite-0530h/chambre-echappement.jpg",
+    "width": 696,
+    "height": 650,
+    "fr": "Pièces métalliques sous un véhicule",
+    "ru": "Металлические детали под автомобилем"
+  }
+}

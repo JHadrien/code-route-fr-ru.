@@ -1,0 +1,86 @@
+{
+  "h0530-barriere-garage": {
+    "author": "ParkingBOXXSolutions",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_garage_entrance_with_wide_barrier_gate.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/barriere-garage.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Accès à un parking couvert",
+    "ru": "Въезд на крытую парковку"
+  },
+  "h0530-eboulement": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Tronche_-_Chemin_de_Maubec_-_Effondrement_chauss%C3%A9e_%28sept_2026%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/eboulement.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue d’un passage avec balisage",
+    "ru": "Вид на проезд с ограждением"
+  },
+  "h0530-eau-route": {
+    "author": "Jlgay38",
+    "source": "https://commons.wikimedia.org/wiki/File:Route_Pont_Rouge_inond%C3%A9e_01.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/eau-route.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Petite route de campagne",
+    "ru": "Небольшая сельская дорога"
+  },
+  "h0530-trottoir-voie": {
+    "author": "Bulwersator",
+    "source": "https://commons.wikimedia.org/wiki/File:Crossing_of_driveway_with_sidewalk.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/trottoir-voie.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Bord d’une rue près d’un portail",
+    "ru": "Край улицы у ворот"
+  },
+  "h0530-eau-projections": {
+    "author": "Bidgee",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_vehicles_aquaplaning.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/eau-projections.jpg",
+    "width": 960,
+    "height": 532,
+    "fr": "Véhicules sur une chaussée mouillée",
+    "ru": "Машины на мокрой дороге"
+  },
+  "h0530-protection-sol": {
+    "author": "ProjectManhattan",
+    "source": "https://commons.wikimedia.org/wiki/File:Automated_barrier_at_car_park.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/protection-sol.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Contrôle d’accès à un parking",
+    "ru": "Пункт контроля въезда на парковку"
+  },
+  "h0530-bordure-voirie": {
+    "author": "Trovatore",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_strip.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0530h/bordure-voirie.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Un accès dans un espace de stationnement",
+    "ru": "Проезд в зоне парковки"
+  }
+}
