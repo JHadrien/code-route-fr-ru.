@@ -1,0 +1,110 @@
+{
+  "h06-descente": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Villards-d%27H%C3%A9ria_-_Panneau_A16_descente_dangereuse_%28juil_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/descente.jpg",
+    "width": 636,
+    "height": 850,
+    "fr": "Signalisation au bord d’une chaussée",
+    "ru": "Дорожные знаки у проезжей части"
+  },
+  "h06-stationnement-minute": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9gny_-_Arr%C3%AAt_minute_marquage_au_sol.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/stationnement-minute.jpg",
+    "width": 960,
+    "height": 718,
+    "fr": "Un emplacement bordant un trottoir",
+    "ru": "Место вдоль тротуара"
+  },
+  "h06-soleil-hiwar": {
+    "author": "Susan Drury",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_on_the_Highway_%2812513956145%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/soleil-hiwar.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Voie entre des arbres en hiver",
+    "ru": "Дорога между деревьями зимой"
+  },
+  "h06-pierres-rayon": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Les_Grivats_%28Cusset%29%2C_danger_chutes_de_pierres%2C_vers_Vichy_2026-09-13.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/pierres-rayon.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Route au pied d’un versant",
+    "ru": "Дорога у подножия склона"
+  },
+  "h06-hiver-conduite": {
+    "author": "Paul Tomlin",
+    "source": "https://commons.wikimedia.org/wiki/File:Snowy_Driving.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/hiver-conduite.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Circulation hivernale",
+    "ru": "Движение зимой"
+  },
+  "h06-hiver-lent": {
+    "author": "Oliur Rahman (ultralinx)",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_the_car_during_the_winter_%28Unsplash%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/hiver-lent.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue d’une chaussée depuis l’arrière de l’habitacle",
+    "ru": "Вид дороги из задней части салона"
+  },
+  "h06-pneus-chains": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:N205_panneau_C26c.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/pneus-chains.jpg",
+    "width": 960,
+    "height": 760,
+    "fr": "Panneaux en bord de chaussée au crépuscule",
+    "ru": "Дорожные знаки в сумерках"
+  },
+  "h06-riesque-prive": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Just-d%27Avray_-_Panneau_route_priv%C3%A9e_viabilit%C3%A9_incertaine_danger_Longeval_%28sept_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/riesque-prive.jpg",
+    "width": 960,
+    "height": 718,
+    "fr": "Pancarte devant une route boisée",
+    "ru": "Табличка у дороги в лесу"
+  },
+  "h06-outil-coffre": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_placed_inside_vehicle_trunk.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-06h/outil-coffre.jpg",
+    "width": 567,
+    "height": 850,
+    "fr": "Objet visible dans un compartiment de véhicule",
+    "ru": "Предмет в отсеке автомобиля"
+  }
+}

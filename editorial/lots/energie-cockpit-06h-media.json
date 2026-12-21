@@ -1,0 +1,26 @@
+{
+  "env06-zoe": {
+    "author": "Michael Kramer",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_ZOE_Cockpit.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/energie-cockpit-06h/zoe.jpg",
+    "width": 725,
+    "height": 535,
+    "fr": "Vue du poste de conduite",
+    "ru": "Место водителя"
+  },
+  "env06-leaf": {
+    "author": "Jakob Härter",
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_2016_%2831616787953%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Immatriculation floutée.",
+    "src": "media/editorial/energie-cockpit-06h/leaf.jpg",
+    "width": 581,
+    "height": 383,
+    "fr": "Vue de l’avant d’une voiture",
+    "ru": "Передняя часть автомобиля"
+  }
+}

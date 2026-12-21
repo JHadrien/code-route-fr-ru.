@@ -1,0 +1,122 @@
+{
+  "up06-lunette": {
+    "author": "Jun Wang from Gainesville, U.S.A. (Photo taken at China Automotive Technology and Research Center (CATARC))",
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_A1_after_rear_crash_test.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/lunette.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule après essai de choc",
+    "ru": "Автомобиль после ударного испытания"
+  },
+  "up06-frontal": {
+    "author": "User:trnsz",
+    "source": "https://commons.wikimedia.org/wiki/File:Deployed_dual_airbags.jpeg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/frontal.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Habitacle après déclenchement de protections",
+    "ru": "Салон после срабатывания средств защиты"
+  },
+  "up06-bouton": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Annecy_-_74000_-_2022.06.04_-_Sibra_-_SIBRA_-_Irisbus_Citelis_12_n%C2%B034_%28bouton_d%E2%80%99ouverture_d%E2%80%99urgence_des_portes_depuis_l%E2%80%99int%C3%A9rieur%29_%C2%A9_Anthony_Levrot.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/bouton.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Commande signalée dans un autobus",
+    "ru": "Подписанная кнопка в автобусе"
+  },
+  "up06-montee": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Annecy_-_74000_-_2023.03.16_-_Sibra_-_SIBRA_-_Irisbus_Citelis_12_n%C2%B024_%28portes%29_%C2%A9_Anthony_Levrot.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/montee.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Deux battants d’un véhicule collectif",
+    "ru": "Две створки двери общественного транспорта"
+  },
+  "up06-genoux": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Knee_Air_Bag_-_2013_Hyundai_Santa_Fe_Launch_Event_%287872771136%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/genoux.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Démonstration dans la partie basse de l’habitacle",
+    "ru": "Демонстрация в нижней части салона"
+  },
+  "up06-toit": {
+    "author": "Comyu",
+    "source": "https://commons.wikimedia.org/wiki/File:KARSAN_e-JEST_%28Ceiling_emergency_exit%29_at_Bus_Tech_Forum_Metropolitan_2024.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/toit.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue intérieure d’un véhicule collectif",
+    "ru": "Вид из салона общественного транспорта"
+  },
+  "up06-busligne": {
+    "author": "Abdoucondorcet",
+    "source": "https://commons.wikimedia.org/wiki/File:Route_de_Saint-Simon_vue_de_la_passerelle_%28Toulouse%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/busligne.jpg",
+    "width": 750,
+    "height": 750,
+    "fr": "Avenue vue d’une passerelle",
+    "ru": "Проспект, вид с пешеходного моста"
+  },
+  "up06-sidecar": {
+    "author": "Sinikka Halme",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Harley-Davidson_with_a_sidecar.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/sidecar.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Ensemble motorisé à l’arrêt",
+    "ru": "Моторное транспортное средство на стоянке"
+  },
+  "up06-extincteur": {
+    "author": "Smiley.toerist",
+    "source": "https://commons.wikimedia.org/wiki/File:Bus_interior_Grenoble.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/extincteur.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Intérieur d’un bus à Grenoble",
+    "ru": "Салон автобуса в Гренобле"
+  },
+  "up06-ivry": {
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "source": "https://commons.wikimedia.org/wiki/File:Roadway_and_bus-lane_layout_at_Place_de_l%27%C3%89glise%2C_Ivry-sur-Seine.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-06h/ivry.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Approche d’un autobus sur une place",
+    "ru": "Автобус подъезжает к площади"
+  }
+}

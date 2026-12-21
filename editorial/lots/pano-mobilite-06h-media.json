@@ -1,0 +1,50 @@
+{
+  "p06-deux-roues-alignes": {
+    "author": "Panoramax / rouelibre1",
+    "source": "https://panoramax.openstreetmap.fr/?pic=cbdb2749-45b7-44de-8d43-0684859a6d5c",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-06h/deux-roues-alignes.jpg",
+    "width": 803,
+    "height": 349,
+    "fr": "Marquages près de deux-roues à l’arrêt",
+    "ru": "Разметка рядом с припаркованным двухколёсным транспортом"
+  },
+  "p06-feuilles-rive": {
+    "author": "Panoramax / gitouche",
+    "source": "https://panoramax.openstreetmap.fr/?pic=73e8b3b8-df44-430b-9aae-9dddcc7c542a",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-06h/feuilles-rive.jpg",
+    "width": 715,
+    "height": 452,
+    "fr": "Surface d’une rue à l’approche d’un virage",
+    "ru": "Покрытие улицы перед поворотом"
+  },
+  "p06-bacs-pietons": {
+    "author": "Panoramax / motocultrice",
+    "source": "https://panoramax.openstreetmap.fr/?pic=dc676e94-6645-4920-8260-3e5decd49e04",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-06h/bacs-pietons.jpg",
+    "width": 838,
+    "height": 378,
+    "fr": "Rue et trottoir à l’approche d’un carrefour",
+    "ru": "Улица и тротуар перед перекрёстком"
+  },
+  "p06-moteur-support": {
+    "author": "Scott Fremming, U.S. Air Force",
+    "source": "https://www.dvidshub.net/image/6810349/auto-skills-center-conducts-annual-safety-checks",
+    "licence": "Domaine public (DVIDS)",
+    "licenceUrl": "https://www.dvidshub.net/about/copyright",
+    "adaptation": "Recadrage ; éléments identifiants floutés. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+    "src": "media/editorial/pano-mobilite-06h/moteur-support.jpg",
+    "width": 480,
+    "height": 535,
+    "fr": "Travail en atelier sur un ensemble mécanique",
+    "ru": "Работа с механическим узлом в мастерской"
+  }
+}

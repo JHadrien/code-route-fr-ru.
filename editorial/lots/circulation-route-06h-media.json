@@ -1,0 +1,110 @@
+{
+  "cr06-reflet-facade": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaudebonne_-_Miroir_routier_(mai_2022).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-06h/119570539.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Équipement de bord de voie",
+    "ru": "Оборудование у дороги"
+  },
+  "cr06-potelets-mouries": {
+    "author": "BlueBreezeWiki",
+    "source": "https://commons.wikimedia.org/wiki/File:140606-Mouries-01.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-06h/33676292-anon.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Rue d’un village",
+    "ru": "Улица в населённом пункте"
+  },
+  "cr06-angle-de-facade": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9vy_-_Rue_de_Loussi%C3%A8re_(nov_2018).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-06h/74206824-anon.jpg",
+    "width": 869,
+    "height": 650,
+    "fr": "Carrefour dans un village",
+    "ru": "Перекрёсток в населённом пункте"
+  },
+  "cr06-barriere-bus": {
+    "author": "Smiley.toerist",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrystalis_Lyon_Nord_C2_Mont%C3%A9e.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-06h/17526320.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Chaussée en courbe et véhicules",
+    "ru": "Проезжая часть на повороте"
+  },
+  "cr06-frontiere-panneau": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_Juvigny_depuis_la_Suisse.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-06h/133380527-anon.jpg",
+    "width": 960,
+    "height": 425,
+    "fr": "Vue d’une intersection",
+    "ru": "Вид на перекрёсток"
+  },
+  "cr06-marquage-bus-jaune": {
+    "author": "TouN",
+    "source": "https://commons.wikimedia.org/wiki/File:Cours_Andr%C3%A9_Philip_coronapiste_Villeurbanne_4.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-06h/93996755-anon.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Avenue avec voies et marquages",
+    "ru": "Проспект с полосами и разметкой"
+  },
+  "cr06-exception-entree": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_de_la_Salle_(Vichy)_-_Sens_interdit_sauf_bus_et_v%C3%A9los_2024-04-06.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-06h/148420056.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Entrée d’une avenue",
+    "ru": "Въезд на проспект"
+  },
+  "cr06-grille-sol": {
+    "author": "Xfigpower",
+    "source": "https://commons.wikimedia.org/wiki/File:Passage_candien_(col_du_Pradel).jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-06h/10050413.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Chemin en montagne",
+    "ru": "Горная дорога"
+  },
+  "cr06-jour-deviation": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Havre_-_76600_-_2024.07.05_-_Panneau_indiquant_les_restrictions_de_circulations_lors_du_passage_de_la_flamme_olympique_%C2%A9_Anthony_Levrot.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-06h/150926752.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Affichage en bord de rue",
+    "ru": "Информационный щит у дороги"
+  }
+}

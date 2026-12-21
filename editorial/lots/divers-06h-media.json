@@ -1,0 +1,98 @@
+{
+  "d06-tripfuel": {
+    "author": "Gilles P. Image importée par Cjp24 .",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_R1200RT_Trip_computer.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-tripfuel.jpg",
+    "width": 960,
+    "height": 503,
+    "fr": "Écran entre deux compteurs",
+    "ru": "Дисплей между двумя приборами"
+  },
+  "d06-wash": {
+    "author": "Sulfur at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Touchless_Car_Wash.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-06h/d06-wash.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule vu de face",
+    "ru": "Автомобиль спереди"
+  },
+  "d06-privatebus": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_parking_E.Leclerc_Bellerive-sur-Allier_depuis_la_rue_Rhin-et-Danube_2024-01-01.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-privatebus.jpg",
+    "width": 710,
+    "height": 174,
+    "fr": "Accès à un parking vu de face",
+    "ru": "Вид на въезд на стоянку"
+  },
+  "d06-camon": {
+    "author": "LucasD",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancien_viaduc_ferroviaire_de_Camon_%285%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-camon.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Chemin et ouvrage dans un paysage rural",
+    "ru": "Дорожка и сооружение в сельской местности"
+  },
+  "d06-frejus": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Autoport_du_Fr%C3%A9jus_-_Bornes_chargement_%C3%A9lectrique_Ionity_%28mai_2022%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-frejus.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Rangée d’installations en extérieur",
+    "ru": "Ряд устройств на открытом воздухе"
+  },
+  "d06-vincennes": {
+    "author": "TCY",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_RER_de_Vincennes%2C_abri_v%C3%A9lo.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-vincennes.jpg",
+    "width": 960,
+    "height": 467,
+    "fr": "Deux rangées de vélos dans la rue",
+    "ru": "Два ряда велосипедов на улице"
+  },
+  "d06-berry": {
+    "author": "VVVCFFrance",
+    "source": "https://commons.wikimedia.org/wiki/File:Voie_verte_du_canal_de_Berry_%C3%A0_Villefranche-sur-Cher._Ancien_port.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-berry.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue dans l’axe d’un chemin de loisirs",
+    "ru": "Вид вперёд по прогулочной дорожке"
+  },
+  "d06-value": {
+    "author": "France64160",
+    "source": "https://commons.wikimedia.org/wiki/File:Aire_de_Valuejols.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-06h/d06-value.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Borne de services vue de trois quarts",
+    "ru": "Сервисная колонка, вид сбоку и спереди"
+  }
+}
