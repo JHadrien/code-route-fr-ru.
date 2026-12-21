@@ -1,0 +1,62 @@
+{
+  "d05-chain": {
+    "author": "Famartin",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-01-22_13_52_41_Tire_chains_for_snow_installed_on_a_Toyota_Prius_at_the_beginning_of_the_Blizzard_of_2016_in_Sterling%2C_Loudoun_County%2C_Virginia.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-05h/d05-chain.jpg",
+    "width": 931,
+    "height": 485,
+    "fr": "Roue d’un véhicule par temps de neige",
+    "ru": "Колесо машины в снежную погоду"
+  },
+  "d05-bikepark": {
+    "author": "Arriva436",
+    "source": "https://commons.wikimedia.org/wiki/File:Bike_rack_at_Bracknell_railway_station.JPG",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-05h/d05-bikepark.jpg",
+    "width": 682,
+    "height": 460,
+    "fr": "Équipement près d’une gare",
+    "ru": "Оборудование рядом с вокзалом"
+  },
+  "d05-snowaid": {
+    "author": "Oregon Department of Transportation",
+    "source": "https://commons.wikimedia.org/wiki/File:Chain_help_%2823919722252%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG. Immatriculation floutée.",
+    "src": "media/editorial/divers-05h/d05-snowaid.jpg",
+    "width": 900,
+    "height": 534,
+    "fr": "Véhicules dans un espace enneigé",
+    "ru": "Машины на заснеженном участке"
+  },
+  "d05-roofwidth": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_Parking_Domaine_Planons_Chemin_Seigli%C3%A8res_St_Cyr_Menthon_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-05h/d05-roofwidth.jpg",
+    "width": 345,
+    "height": 427,
+    "fr": "Panneaux en bord de chaussée",
+    "ru": "Знаки у края дороги"
+  },
+  "d05-weightlimit": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Civrieux-d%27Azergues_-_Panneau_B13_ancien_mod%C3%A8le_%28ao%C3%BBt_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-05h/d05-weightlimit.jpg",
+    "width": 354,
+    "height": 377,
+    "fr": "Panneau et panonceau sur un mât",
+    "ru": "Знак и табличка на стойке"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "sm05-5902": {
+    "author": "Ahanix1989",
+    "source": "https://commons.wikimedia.org/wiki/File:Dirty-air-filter.jpg",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Dirty-air-filter.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-05h/5902.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Pièce automobile déposée et tenue à la main",
+    "ru": "Снятая автомобильная деталь в руке"
+  },
+  "sm05-5903": {
+    "author": "Aidan Wojtas",
+    "source": "https://commons.wikimedia.org/wiki/File:Spark_plugs.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-05h/5903.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Petites pièces métalliques disposées sur du bois",
+    "ru": "Мелкие металлические детали на деревянной поверхности"
+  },
+  "sm05-5904": {
+    "author": "Dvortygirl",
+    "source": "https://commons.wikimedia.org/wiki/File:Engine_oil_filter.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-05h/5904.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Vue rapprochée d’un élément fixé à un moteur",
+    "ru": "Деталь на двигателе крупным планом"
+  },
+  "sm05-5905": {
+    "author": "Harry Wad",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_-_Norway_-_reversing_light_slr.jpg",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-05h/5905.jpg",
+    "width": 800,
+    "height": 246,
+    "fr": "Bandeau lumineux au bas de l’arrière d’une voiture",
+    "ru": "Световая полоса в нижней части задней стороны автомобиля"
+  },
+  "sm05-5906": {
+    "author": "Frettie",
+    "source": "https://commons.wikimedia.org/wiki/File:Brake_fluid_reservoir_in_%C5%A0koda_Fabia_I.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-05h/5906.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Bocal photographié sous le capot",
+    "ru": "Бачок под капотом"
+  },
+  "sm05-5907": {
+    "author": "project Kei",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_fuse_box.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/secours-mecanique-05h/5907.jpg",
+    "width": 450,
+    "height": 600,
+    "fr": "Vue rapprochée d’un boîtier électrique",
+    "ru": "Электрический блок крупным планом"
+  },
+  "sm05-5911": {
+    "author": "Sgt. Brooks Fletcher, 16th Mobile Public Affairs Detachment",
+    "source": "https://www.dvidshub.net/image/1699139/fort-bliss-automotive-skills-center",
+    "licence": "Domaine public (DVIDS)",
+    "licenceUrl": "https://www.dvidshub.net/about/copyright",
+    "adaptation": "JPEG redimensionné ; recadrage pour écarter les visages et les marquages. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+    "src": "media/editorial/secours-mecanique-05h/5911.jpg",
+    "width": 403,
+    "height": 309,
+    "fr": "Détail d’un équipement d’atelier",
+    "ru": "Деталь оборудования в мастерской"
+  },
+  "sm05-5915": {
+    "author": "Cpl. William Smith, 4th Infantry Division Public Affairs Office",
+    "source": "https://www.dvidshub.net/image/893797/fixin",
+    "licence": "Domaine public (DVIDS)",
+    "licenceUrl": "https://www.dvidshub.net/about/copyright",
+    "adaptation": "JPEG redimensionné ; recadrage pour écarter les visages et les marquages. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+    "src": "media/editorial/secours-mecanique-05h/5915.jpg",
+    "width": 507,
+    "height": 531,
+    "fr": "Détail d’une intervention près d’une roue déposée",
+    "ru": "Деталь ремонта возле снятого колеса"
+  }
+}

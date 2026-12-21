@@ -1,0 +1,122 @@
+{
+  "h05-controle-niveau": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Checking_the_fluid_level_in_a_car_engine_during_maintenance_work.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/controle-niveau.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Geste sous un capot",
+    "ru": "Действие под капотом"
+  },
+  "h05-capot-ouvert": {
+    "author": "Pauloleong2002",
+    "source": "https://commons.wikimedia.org/wiki/File:Checking_under_the_hood_%28by_the_roadside%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/capot-ouvert.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Détail d’une voiture jaune",
+    "ru": "Деталь жёлтой машины"
+  },
+  "h05-parechoc-zone": {
+    "author": "Z3lvs",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking-garage_rooftop_with_yellow_curb_stripes_and_downtown_towers.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/parechoc-zone.jpg",
+    "width": 637,
+    "height": 850,
+    "fr": "Vue d’un espace de stationnement en hauteur",
+    "ru": "Вид на парковочную площадку на крыше"
+  },
+  "h05-nav-interieur": {
+    "author": "Votpuske",
+    "source": "https://commons.wikimedia.org/wiki/File:Waymo_in-car_navigation_screen.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/nav-interieur.jpg",
+    "width": 960,
+    "height": 740,
+    "fr": "Affichage d’un trajet",
+    "ru": "Экран с маршрутом"
+  },
+  "h05-nav-fleche": {
+    "author": "SeppVei",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_navigator_in_action.JPG",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Car_navigator_in_action.JPG#Licensing",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/nav-fleche.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue du tableau de bord et de la route",
+    "ru": "Вид панели и дороги"
+  },
+  "h05-travaux-position": {
+    "author": "Keith Edkins",
+    "source": "https://commons.wikimedia.org/wiki/File:Men_at_Work_-_geograph.org.uk_-_999314.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/travaux-position.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Véhicule jaune et voie routière",
+    "ru": "Жёлтая дорожная машина и проезжая часть"
+  },
+  "h05-feux-temporaires": {
+    "author": "Exit2dos2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Portable_Solar_Traffic_Light.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/feux-temporaires.jpg",
+    "width": 497,
+    "height": 850,
+    "fr": "Feu photographié au bord d’une route",
+    "ru": "Светофор у дороги"
+  },
+  "h05-conduite-balises": {
+    "author": "Arlington County",
+    "source": "https://commons.wikimedia.org/wiki/File:Street_Cones_Organizing_Traffic_%287536144176%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/conduite-balises.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Carrefour vu depuis une voie",
+    "ru": "Перекрёсток со стороны полосы движения"
+  },
+  "h05-marques-place": {
+    "author": "Kavitha G. Kana",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_parking_slot.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/marques-place.jpg",
+    "width": 637,
+    "height": 850,
+    "fr": "Rue bordée de voitures stationnées",
+    "ru": "Улица с припаркованными машинами"
+  },
+  "h05-chicane": {
+    "author": "Richard Drdul",
+    "source": "https://commons.wikimedia.org/wiki/File:One-lane_chicane_2.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-05h/chicane.jpg",
+    "width": 960,
+    "height": 768,
+    "fr": "Rue dans un quartier résidentiel",
+    "ru": "Улица в жилом районе"
+  }
+}

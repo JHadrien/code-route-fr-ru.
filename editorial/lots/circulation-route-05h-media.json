@@ -1,0 +1,98 @@
+{
+  "cr05-a-flanc": {
+    "author": "Guilhem Vellut from Annecy, France",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancienne_Route_de_Plan_Montmin_@_Faverges-Seythenex_(49681689883).jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/105679586.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Route de montagne",
+    "ru": "Горная дорога"
+  },
+  "cr05-ombre-au-col": {
+    "author": "Jcb-caz-11",
+    "source": "https://commons.wikimedia.org/wiki/File:Col_de_l%27Epinac_(Espinas).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/121056166.jpg",
+    "width": 980,
+    "height": 551,
+    "fr": "Chaussée à l’approche d’un col",
+    "ru": "Дорога у горного перевала"
+  },
+  "cr05-ensemble-noisiel": {
+    "author": "DiscoA340",
+    "source": "https://commons.wikimedia.org/wiki/File:D199_in_Noisiel_2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/124393821.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue sur plusieurs chaussées",
+    "ru": "Вид на несколько проезжих частей"
+  },
+  "cr05-entree-virage-alpilles": {
+    "author": "Matti Blume",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpilles,_Saint-Remy-de-Provence_(DSC00094).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/148316575.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Route dans les Alpilles",
+    "ru": "Дорога в Альпийских холмах"
+  },
+  "cr05-zone-balisee": {
+    "author": "Iain Cameron",
+    "source": "https://commons.wikimedia.org/wiki/File:Camera_operator_at_Hairpin_on_Thursday_Morning_(46813038042).jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/143601324.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Vue sur un virage",
+    "ru": "Вид на поворот"
+  },
+  "cr05-ouvrage-colline": {
+    "author": "Fr.Latreille",
+    "source": "https://commons.wikimedia.org/wiki/File:A55_collines_6.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/74565088.jpg",
+    "width": 919,
+    "height": 650,
+    "fr": "Vue en hauteur sur une route",
+    "ru": "Вид на дорогу с высоты"
+  },
+  "cr05-stationnement-individuel": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:5_panneaux_B6a1_%2B_M6h_%C3%A0_Doussard.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/62793580.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Places devant un espace vert",
+    "ru": "Парковочные места у зелёной зоны"
+  },
+  "cr05-revêtement-parc": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Base_de_loisirs_SGF,_fin_de_zone_de_rencontre_et_chemin_en_impasse_2023-04-23.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-05h/133024519.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Itinéraires à l’entrée d’un parc",
+    "ru": "Дорожки у входа в парк"
+  }
+}

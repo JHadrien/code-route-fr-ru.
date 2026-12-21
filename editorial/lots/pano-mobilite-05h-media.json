@@ -1,0 +1,50 @@
+{
+  "p05-rails-gazon": {
+    "author": "Panoramax / nlehuby",
+    "source": "https://panoramax.openstreetmap.fr/?pic=d3e98ae9-d2b8-48e9-b4a1-f330f74133b6",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-05h/rails-gazon.jpg",
+    "width": 545,
+    "height": 233,
+    "fr": "Bande verte et route en parallèle",
+    "ru": "Зелёная полоса рядом с дорогой"
+  },
+  "p05-dalles-bornes": {
+    "author": "Panoramax / Arretche",
+    "source": "https://panoramax.openstreetmap.fr/?pic=8a3f5a09-8e07-482b-aa06-66f9b0b50a86",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/pano-mobilite-05h/dalles-bornes.jpg",
+    "width": 473,
+    "height": 174,
+    "fr": "Sol de place en ville",
+    "ru": "Покрытие городской площади"
+  },
+  "p05-chenal-urbain": {
+    "author": "Panoramax / qhess34",
+    "source": "https://panoramax.openstreetmap.fr/?pic=82f5acee-f3aa-4c15-80b6-08254b18d4bf",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-05h/chenal-urbain.jpg",
+    "width": 404,
+    "height": 246,
+    "fr": "Voies aménagées dans une rue plantée",
+    "ru": "Разметка на улице с деревьями"
+  },
+  "p05-chemin-pied": {
+    "author": "Panoramax / Koreller",
+    "source": "https://panoramax.openstreetmap.fr/?pic=6ef99bbf-112b-4291-8910-e16602112ce6",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/pano-mobilite-05h/chemin-pied.jpg",
+    "width": 744,
+    "height": 244,
+    "fr": "Passage aménagé dans un espace ombragé",
+    "ru": "Проход на затенённом участке"
+  }
+}
