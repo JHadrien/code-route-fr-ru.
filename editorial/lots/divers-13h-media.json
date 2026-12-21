@@ -1,0 +1,62 @@
+{
+  "d13-lamp": {
+    "author": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
+    "source": "https://commons.wikimedia.org/wiki/File:045_Replacing_car_headlight_bulb_-_HIR2_type_12V_halogen_lightbulb_for_Toyota_Auris.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-13h/d13-lamp.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Petite pièce automobile tenue à la main",
+    "ru": "Небольшая автомобильная деталь в руке"
+  },
+  "d13-repair": {
+    "author": "dave_7 from Lethbridge, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Interesting_wiper_repair_-_Toyota_4Runner_%286792093810%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-13h/d13-repair.jpg",
+    "width": 461,
+    "height": 286,
+    "fr": "Vue rapprochée du pare-brise",
+    "ru": "Ветровое стекло крупным планом"
+  },
+  "d13-masters": {
+    "author": "Joseph Blosser",
+    "source": "https://commons.wikimedia.org/wiki/File:Master_Cylinder_Reservoir_%28with_particle_accumulation%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-13h/d13-masters.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Vue de dessus d’un composant automobile",
+    "ru": "Автомобильная деталь, вид сверху"
+  },
+  "d13-motor": {
+    "author": "Mkamara9540",
+    "source": "https://commons.wikimedia.org/wiki/File:Windshield_wiper_motor.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-13h/d13-motor.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Mécanisme démonté, photographié de près",
+    "ru": "Снятый механизм крупным планом"
+  },
+  "d13-chain": {
+    "author": "Anna.Massini",
+    "source": "https://commons.wikimedia.org/wiki/File:Albero_a_camme_e_catena_di_distribuzione_in_testata_di_motore_automobile.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-13h/d13-chain.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue rapprochée de pièces d’un moteur",
+    "ru": "Детали двигателя крупным планом"
+  }
+}

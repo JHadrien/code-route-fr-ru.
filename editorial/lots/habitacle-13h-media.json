@@ -1,0 +1,26 @@
+{
+  "h13-manche-air": {
+    "author": "Alan Murray-Rust / Blenheim Lane and windsock",
+    "source": "https://commons.wikimedia.org/wiki/File:Blenheim_Lane_and_windsock_-_geograph.org.uk_-_1465922.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-13h/manche-air.jpg",
+    "width": 960,
+    "height": 718,
+    "fr": "Chemin près d’un portail",
+    "ru": "Дорога возле ворот"
+  },
+  "h13-pluie-reflet": {
+    "author": "Stephanie cheks",
+    "source": "https://commons.wikimedia.org/wiki/File:Raindrops_on_a_Mirror.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-13h/pluie-reflet.jpg",
+    "width": 392,
+    "height": 850,
+    "fr": "Vue depuis le côté d’un véhicule",
+    "ru": "Вид сбоку из автомобиля"
+  }
+}

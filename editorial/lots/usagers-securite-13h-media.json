@@ -1,0 +1,98 @@
+{
+  "up13-hauteur": {
+    "author": "KaiKemmann",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_LT_mit_Bewehrungsmatten_auf_Dachgep%C3%A4cktr%C3%A4ger_03.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/hauteur.jpg",
+    "width": 960,
+    "height": 693,
+    "fr": "Véhicule chargé vu de côté",
+    "ru": "Гружёный автомобиль сбоку"
+  },
+  "up13-extincteur": {
+    "author": "The original uploader was Dawidl at English Wikipedia .",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_in_car.jpg",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/extincteur.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Habillage et rangements à l’avant",
+    "ru": "Передняя часть салона"
+  },
+  "up13-repli": {
+    "author": "W. Bulach",
+    "source": "https://commons.wikimedia.org/wiki/File:00_3291_Zelt_auf_dem_Autodach.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/repli.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Véhicule à l’arrêt pendant une halte",
+    "ru": "Автомобиль во время остановки"
+  },
+  "up13-grille": {
+    "author": "Traveler100",
+    "source": "https://commons.wikimedia.org/wiki/File:Dogsincar01.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/grille.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Animaux photographiés depuis le hayon ouvert",
+    "ru": "Животные, вид через открытую заднюю дверь"
+  },
+  "up13-transporteur": {
+    "author": "Epolk",
+    "source": "https://commons.wikimedia.org/wiki/File:Loaded_car_carrier.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/transporteur.jpg",
+    "width": 661,
+    "height": 750,
+    "fr": "Arrière d’un véhicule de transport",
+    "ru": "Задняя часть транспортного средства"
+  },
+  "up13-rangementtoit": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Pop-up_Roof_Rack_-_2012_Nissan_Xterra_Pro-4X_%287549939024%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/rangementtoit.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Partie supérieure d’un véhicule",
+    "ru": "Верхняя часть автомобиля"
+  },
+  "up13-prise": {
+    "author": "User:Aebion",
+    "source": "https://commons.wikimedia.org/wiki/File:7pin_trailer_socket.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/prise.jpg",
+    "width": 960,
+    "height": 432,
+    "fr": "Sous-face d’un véhicule, détail",
+    "ru": "Деталь нижней части машины"
+  },
+  "up13-reperes": {
+    "author": "Niklitov",
+    "source": "https://commons.wikimedia.org/wiki/File:Inglesina_Marco_Polo_car_seat.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-13h/reperes.jpg",
+    "width": 750,
+    "height": 750,
+    "fr": "Siège enfant photographié de profil",
+    "ru": "Детское кресло сбоку"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "appel13-marquage": {
+    "src": "media/editorial/appel-secours-13h/ambulance.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Vue latérale d’un véhicule devant un talus.",
+    "ru": "Вид сбоку на автомобиль на фоне склона.",
+    "author": "Ermell",
+    "source": "https://commons.wikimedia.org/wiki/File:Rettungswagen_BRK_Sprinter-20180805-RM-173219.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG ; cabine floutée."
+  }
+}

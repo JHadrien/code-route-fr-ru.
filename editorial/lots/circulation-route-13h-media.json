@@ -1,0 +1,98 @@
+{
+  "cr13-coffre-scooter": {
+    "author": "Herodotptlomeu",
+    "source": "https://commons.wikimedia.org/wiki/File:Govecs_Go!_-_Cityscoot_b.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-13h/114740862.jpg",
+    "width": 927,
+    "height": 650,
+    "fr": "Deux-roues sur une place pavée",
+    "ru": "Двухколёсное транспортное средство на площадке"
+  },
+  "cr13-panneau-non-motorise": {
+    "author": "Chris93",
+    "source": "https://commons.wikimedia.org/wiki/File:EMGP_B%C3%A2t_124_parc_v%C3%A9lo.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-13h/159323600.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Entrée d’un enclos près d’un bâtiment",
+    "ru": "Вход в ограждённое место у здания"
+  },
+  "cr13-livres-et-velos": {
+    "author": "TCY",
+    "source": "https://commons.wikimedia.org/wiki/File:Boite_%C3%A0_livres_et_box_v%C3%A9los,_La_Garonne,_Le_Pradet_(Var).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-13h/173162427-anon.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Équipements sur une petite place",
+    "ru": "Оборудование на небольшой площади"
+  },
+  "cr13-train-catenaire": {
+    "author": "Remontees",
+    "source": "https://commons.wikimedia.org/wiki/File:Abri_de_quai_sur_le_quai_de_la_voie_B_de_la_gare_de_Vinay_vu_depuis_le_quai_de_la_voie_A.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-13h/197973624.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue sur les voies et un quai",
+    "ru": "Вид на пути и платформу"
+  },
+  "cr13-velos-auvent": {
+    "author": "Parisdreux",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Beynes_(78)_-_B%C3%A2timent_voyageurs_et_garage_%C3%A0_v%C3%A9los.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-13h/12103471.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Équipements devant un bâtiment ferroviaire",
+    "ru": "Оборудование перед зданием станции"
+  },
+  "cr13-cycle-en-ville": {
+    "author": "Ulamm (talk)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bd_Bourdon,_chauss%C3%A9e_%26_piste_cyc47.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-13h/44666882-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Circulation autour d’une traversée urbaine",
+    "ru": "Движение у городского перехода"
+  },
+  "cr13-contournement-chantier": {
+    "author": "Spielvogel",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_in_Paris_%2B_Creation_of_parking_areas_for_bicycles.jpg",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-13h/178580423-anon.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Chantier de marquage le long d’une rue",
+    "ru": "Работы по нанесению разметки вдоль улицы"
+  },
+  "cr13-vehicule-bande-blanche": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_Paris_-_Charenton-le-Pont_(FR94)_-_2020-10-15_-_2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-13h/95096319-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Marquage et véhicules dans une grande rue",
+    "ru": "Разметка и автомобили на широкой улице"
+  }
+}
