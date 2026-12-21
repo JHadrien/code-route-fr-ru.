@@ -1,0 +1,98 @@
+{
+  "cr1130-exception-enseignants": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Limonest_-_Panneau_acc%C3%A8s_interdit_sauf_livraisons_et_instituteurs_(sept_2018).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1130h/74221527.jpg",
+    "width": 486,
+    "height": 650,
+    "fr": "Panneau et cartouche sur une façade",
+    "ru": "Знак с табличкой на фасаде"
+  },
+  "cr1130-dimensions-voute": {
+    "author": "Jejecam",
+    "source": "https://commons.wikimedia.org/wiki/File:2013-08-10_Viaduc_de_Cize-Bolozon_(limite_route).JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1130h/27898849.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Chaussée dans une arche",
+    "ru": "Дорога под аркой"
+  },
+  "cr1130-etendue-rochers": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Col_de_la_Forclaz_Panneaux_A19_M2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1130h/51192019-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation près d’une paroi et de véhicules",
+    "ru": "Знак у скалы и автомобилей"
+  },
+  "cr1130-direction-depuis-arret": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Arr%C3%AAt_de_bus_Source_Intermittente_(avenue_de_la_R%C3%A9publique,_Bellerive-sur-Allier,_c%C3%B4t%C3%A9_nord)_2023-09-10.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1130h/137918783.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Signalisation et mobilier au bord d’une avenue",
+    "ru": "Знаки и оборудование у проспекта"
+  },
+  "cr1130-passage-autoroute": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:N201-A43_panneaux_C108_C207.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1130h/64194054-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Deux signaux sur la droite d’une route",
+    "ru": "Два знака справа у дороги"
+  },
+  "cr1130-pente-voie-verte": {
+    "author": "Clem Rutter, Rochester, Kent.",
+    "source": "https://commons.wikimedia.org/wiki/File:30420VoieVerte1542.JPG",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1130h/2448330.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Signalisation à un accès aménagé",
+    "ru": "Знаки у оборудованного въезда"
+  },
+  "cr1130-renvoi-cycle": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_Mesdames_(Vichy_et_Cusset)_-_Travers%C3%A9e_cycliste_et_passage_pi%C3%A9tons_dans_ralentisseur_2022-06-04.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original.",
+    "src": "media/editorial/circulation-route-1130h/122418243.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Marquages et panneaux près d’une traversée",
+    "ru": "Разметка и знаки у перехода"
+  },
+  "cr1130-bande-arbres": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_Belle_Gabrielle_Nogent_Marne_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "adaptation": "JPEG redimensionné, cadrage original ; floutage des éléments identifiants.",
+    "src": "media/editorial/circulation-route-1130h/90462624-anon.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Avenue en sous-bois",
+    "ru": "Проспект среди деревьев"
+  }
+}

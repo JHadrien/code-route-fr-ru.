@@ -1,0 +1,38 @@
+{
+  "h1130-tronc": {
+    "author": "Nick Smith / No through road",
+    "source": "https://commons.wikimedia.org/wiki/File:No_through_road_-_geograph.org.uk_-_334550.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1130h/tronc.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Chemin entre une clôture et des arbres",
+    "ru": "Дорога между оградой и деревьями"
+  },
+  "h1130-file-rail": {
+    "author": "John Lord / Queuing at the level crossing, Onibury",
+    "source": "https://commons.wikimedia.org/wiki/File:Queuing_at_the_level_crossing%2C_Onibury_-_geograph.org.uk_-_4299676.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1130h/file-rail.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Route vue derrière une voiture blanche",
+    "ru": "Вид дороги из-за белой машины"
+  },
+  "h1130-stationnement-courbe": {
+    "author": "Christine Johnstone / Parked at a bend in the road",
+    "source": "https://commons.wikimedia.org/wiki/File:Parked_at_a_bend_in_the_road_-_geograph.org.uk_-_2838505.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-1130h/stationnement-courbe.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Route bordée de prés",
+    "ru": "Дорога вдоль полей"
+  }
+}

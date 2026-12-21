@@ -1,0 +1,50 @@
+{
+  "d1130-scaleread": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Electronic_indicator_for_a_weigh_bridge.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1130h/d1130-scaleread.jpg",
+    "width": 845,
+    "height": 417,
+    "fr": "Afficheur de pesée",
+    "ru": "Дисплей весов"
+  },
+  "d1130-duplex": {
+    "author": "Akiry",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_informations_Duplex_A86_avec_Tarifs_%282%29.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1130h/d1130-duplex.jpg",
+    "width": 316,
+    "height": 255,
+    "fr": "Grand panneau d’information près d’une route",
+    "ru": "Большой информационный щит у дороги"
+  },
+  "d1130-kennedy": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_Kennedy_%28Vichy%29_-_Arr%C3%AAt_interdit_sauf_cars_de_tourisme_2026-02-21.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1130h/d1130-kennedy.jpg",
+    "width": 380,
+    "height": 374,
+    "fr": "Panneau et marquage le long de la chaussée",
+    "ru": "Знак и разметка вдоль проезжей части"
+  },
+  "d1130-voltaire": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_la_gare_routi%C3%A8re_de_Vichy_depuis_pont_et_rue_Voltaire_2026-12-12.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1130h/d1130-voltaire.jpg",
+    "width": 943,
+    "height": 401,
+    "fr": "Plusieurs signaux près de l’accès",
+    "ru": "Несколько знаков у въезда"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "up1130-suite": {
+    "author": "Gtelivwa",
+    "source": "https://commons.wikimedia.org/wiki/File:Bicycle_Trailer_for_Toddlers.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/suite.jpg",
+    "width": 380,
+    "height": 305,
+    "fr": "Cyclistes sur un passage aménagé",
+    "ru": "Велосипедисты на оборудованном проезде"
+  },
+  "up1130-volume": {
+    "author": "Oleg Yunakov",
+    "source": "https://commons.wikimedia.org/wiki/File:A_house_on_a_truck.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/volume.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Un poids lourd et son chargement",
+    "ru": "Грузовик с грузом"
+  },
+  "up1130-coussinets": {
+    "author": "E seebacher",
+    "source": "https://commons.wikimedia.org/wiki/File:Autositz.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/coussinets.jpg",
+    "width": 640,
+    "height": 480,
+    "fr": "Siège enfant vu de face",
+    "ru": "Детское кресло спереди"
+  },
+  "up1130-feuhaut": {
+    "author": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_Bumper_with_Proximity_Sensors_%285653950074%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/feuhaut.jpg",
+    "width": 499,
+    "height": 750,
+    "fr": "Détail arrière de carrosserie",
+    "ru": "Деталь задней части кузова"
+  },
+  "up1130-prolongement": {
+    "author": "KK70088",
+    "source": "https://commons.wikimedia.org/wiki/File:Hervouet_CP.156.HF_%2816813981769%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/prolongement.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue de trois quarts d’un autocar",
+    "ru": "Автобус, вид в три четверти"
+  },
+  "up1130-soute": {
+    "author": "Matti Blume",
+    "source": "https://commons.wikimedia.org/wiki/File:VDL_Futura_3_premiere%2C_Brussels_%2820251002-P1051703%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/soute.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Ouverture sur le flanc d’un véhicule",
+    "ru": "Проём в боковой части кузова"
+  },
+  "up1130-antibuee": {
+    "author": "Pierotreruote",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinlock_Visor_01.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/antibuee.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Casque vu de trois quarts",
+    "ru": "Шлем, вид в три четверти"
+  },
+  "up1130-reflet": {
+    "author": "Stephen Craven",
+    "source": "https://commons.wikimedia.org/wiki/File:Safety_mirror%2C_A102_subway_-_geograph.org.uk_-_1705906.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/reflet.jpg",
+    "width": 640,
+    "height": 480,
+    "fr": "Équipement fixé à un mur",
+    "ru": "Устройство на стене"
+  },
+  "up1130-silhouette": {
+    "author": "Андрей Романенко",
+    "source": "https://commons.wikimedia.org/wiki/File:Road_crossing_in_Krushevets.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-1130h/silhouette.jpg",
+    "width": 960,
+    "height": 723,
+    "fr": "Traversée dans une rue commerçante",
+    "ru": "Переход на торговой улице"
+  }
+}

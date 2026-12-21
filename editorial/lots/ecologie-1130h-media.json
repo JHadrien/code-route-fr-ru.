@@ -1,0 +1,50 @@
+{
+  "eco1130-moniteur": {
+    "src": "media/editorial/ecologie-1130h/moniteur.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Un écran au centre du tableau de bord.",
+    "ru": "Экран в центре приборной панели.",
+    "author": "Marcin Wichary",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_Energy_Monitor.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "eco1130-camry": {
+    "src": "media/editorial/ecologie-1130h/camry.jpg",
+    "width": 960,
+    "height": 421,
+    "fr": "Des cadrans et des écrans sur un tableau de bord.",
+    "ru": "Шкалы и дисплеи на приборной панели.",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "source": "https://commons.wikimedia.org/wiki/File:Camry_Hybrid_2012_07_VA_4070_power_indicator.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "eco1130-vichy": {
+    "src": "media/editorial/ecologie-1130h/vichy.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Les abords dallés d’un bâtiment vitré.",
+    "ru": "Площадка перед остеклённым зданием.",
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_v%C3%A9lo_devant_la_gare_de_Vichy_2015-05-11.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "eco1130-tyres": {
+    "src": "media/editorial/ecologie-1130h/tyres.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Des objets empilés devant des herbes hautes.",
+    "ru": "Предметы, сложенные перед высокой травой.",
+    "author": "Paul McIlroy / Used tyres (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Used_tyres_-_geograph.org.uk_-_917185.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}
