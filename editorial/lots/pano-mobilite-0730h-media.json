@@ -1,0 +1,38 @@
+{
+  "p0730-contrejour-stop": {
+    "author": "Panoramax / trouyer",
+    "source": "https://panoramax.openstreetmap.fr/?pic=c7e2aa37-84bb-49be-89f6-4525bb17c551",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-0730h/contrejour-stop.jpg",
+    "width": 815,
+    "height": 564,
+    "fr": "Intersection vue depuis le bord de la chaussée",
+    "ru": "Перекрёсток со стороны края проезжей части"
+  },
+  "p0730-sol-moto": {
+    "author": "Panoramax / Cyril5C",
+    "source": "https://panoramax.openstreetmap.fr/?pic=b50819a3-253c-4fbb-80ba-b4fb8f67c17a",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale. Éléments identifiants floutés.",
+    "src": "media/editorial/pano-mobilite-0730h/sol-moto.jpg",
+    "width": 544,
+    "height": 240,
+    "fr": "Angle de rue et bord du trottoir",
+    "ru": "Угол улицы и край тротуара"
+  },
+  "p0730-quai-parking": {
+    "author": "Panoramax / Robot8A",
+    "source": "https://panoramax.openstreetmap.fr/?pic=3357071a-9ebf-426f-a67c-10ec232c34d7",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ utile recadré à partir de la photo originale.",
+    "src": "media/editorial/pano-mobilite-0730h/quai-parking.jpg",
+    "width": 789,
+    "height": 615,
+    "fr": "Aménagement visible depuis une gare",
+    "ru": "Оборудование, видимое с вокзала"
+  }
+}

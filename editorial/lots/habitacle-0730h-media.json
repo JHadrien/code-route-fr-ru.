@@ -1,0 +1,38 @@
+{
+  "h0730-pont-froid": {
+    "author": "Petelewisr",
+    "source": "https://commons.wikimedia.org/wiki/File:Icyroadbridge.JPG",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0730h/pont-froid.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Route bordée d’un panneau",
+    "ru": "Дорога со знаком на обочине"
+  },
+  "h0730-congere": {
+    "author": "Rude Health",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_Drift_Blocks_Minor_Road_-_geograph.org.uk_-_3414257.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0730h/congere.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Débouché d’un chemin de montagne",
+    "ru": "Выезд с горной дороги"
+  },
+  "h0730-plate-forme": {
+    "author": "Jbasic",
+    "source": "https://commons.wikimedia.org/wiki/File:Kofferraum_flach.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0730h/plate-forme.jpg",
+    "width": 834,
+    "height": 850,
+    "fr": "Intérieur vu depuis l’arrière d’une voiture bleue",
+    "ru": "Вид в салон сзади синего автомобиля"
+  }
+}

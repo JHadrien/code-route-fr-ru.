@@ -1,0 +1,98 @@
+{
+  "up0730-sangle-haute": {
+    "author": "User:Diti",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_an_iDBUS_%282012%29.jpeg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/sangle-haute.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue centrale à bord d’un autocar",
+    "ru": "Центральная часть салона автобуса"
+  },
+  "up0730-zone-pmr": {
+    "author": "ZidaneHartono",
+    "source": "https://commons.wikimedia.org/wiki/File:BPSWA_Mercedes-Benz_O405NH_%28Volgren_CR225L%29_1GVY202-McConnell_Avanti_Priority_Seats.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/zone-pmr.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Zone latérale dans un autobus",
+    "ru": "Боковая часть салона автобуса"
+  },
+  "up0730-demande": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Irisbus_Vehixel_Cityos_n%C2%B0536_-_Cap%E2%80%99Bus_%28demande_d%E2%80%99arr%C3%AAt%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/demande.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Gros plan d’une commande dans un autobus",
+    "ru": "Крупный план элемента управления в автобусе"
+  },
+  "up0730-boucle": {
+    "author": "Ahmet Düz, Dreiländer- & Oberrheinfotograf",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-12-15_Bus_FREUND_006.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/boucle.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Détail entre deux sièges",
+    "ru": "Деталь между двумя сиденьями"
+  },
+  "up0730-appui": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Bus_RATP_Ligne_183_Avenue_Sud_-_Paray-Vieille-Poste_%28FR91%29_-_2022-07-07_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/appui.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Intérieur d’un bus urbain",
+    "ru": "Салон городского автобуса"
+  },
+  "up0730-marches": {
+    "author": "MB-one",
+    "source": "https://commons.wikimedia.org/wiki/File:Busworld_Europe_2023%2C_Brussels_%28P1140333-RR%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/marches.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Vue entre des fauteuils dans un autocar",
+    "ru": "Вид между креслами в автобусе"
+  },
+  "up0730-livreur": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_Capitaine_Tarron_-_Paris_XX_%28FR75%29_-_2021-03-06_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/livreur.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Rue pavée bordée de véhicules",
+    "ru": "Мощёная улица с машинами по краю"
+  },
+  "up0730-barriere": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A410_glissi%C3%A8re_en_b%C3%A9ton.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0730h/barriere.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Chaussée à proximité d’un chantier",
+    "ru": "Проезжая часть рядом с дорожными работами"
+  }
+}

@@ -1,0 +1,12 @@
+const q=(group,key,fr,ru,answers,correct,clue,clueRu)=>({group,photo:'h0730-'+key,fr,ru,answers,correct,clue,clueRu});
+export default [
+q(1,'pont-froid','Quel danger local dois-je anticiper malgré le ciel dégagé dans cette scène à l’étranger ?','Какую местную опасность нужно предвидеть, несмотря на ясное небо в этой зарубежной сцене?',[
+['Un pont qui peut être verglacé','Возможную наледь на мосту'],['Une chaussée qui peut être submergée','Возможное затопление дороги'],['Un passage exposé aux rafales latérales','Боковые порывы ветра на открытом участке'],['Un rétrécissement temporaire devant un chantier','Временное сужение перед дорожными работами']],0,
+'Le panneau à droite dit « BRIDGE MAY BE ICY » : une plaque de verglas peut être présente sur le pont même si la chaussée ici paraît sèche.','Справа написано « BRIDGE MAY BE ICY »: на мосту возможна наледь, даже если здесь дорога кажется сухой.'),
+q(1,'congere','Au-delà de l’avertissement de la pancarte, quel obstacle visible me fait renoncer à poursuivre ici ?','Помимо предупреждения на табличке, какое видимое препятствие заставляет меня отказаться от продолжения пути?',[
+['Un muret effondré en pierres sombres','Обвалившаяся стена из тёмных камней'],['Une barrière en travers du chemin','Шлагбаум поперёк дороги'],['Un amas de neige qui barre le passage','Снежный завал, перекрывший проезд'],['Une rangée de poteaux au milieu du passage','Ряд столбиков посреди проезда']],2,
+'La grande masse blanche occupe tout le débouché du chemin ; la flaque au premier plan n’est pas le seul obstacle.','Большая белая масса закрывает весь выезд с дороги; лужа на переднем плане — не единственное препятствие.'),
+q(6,'plate-forme','Avant de remettre des passagers à l’arrière, que me montre le coffre sur la configuration actuelle de leurs places ?','Что показывает вид из багажника о текущем положении задних мест перед посадкой пассажиров?',[
+['Une seule place centrale est rabattue','Сложено только центральное место'],['Seul un dossier latéral est rabattu','Сложена только одна боковая спинка'],['Tous les dossiers arrière sont déjà relevés','Все задние спинки уже подняты'],['Les places arrière sont rabattues pour former un plancher plat','Задние места сложены и образуют ровный пол']],3,
+'La surface plate s’étend sur toute la largeur jusqu’aux sièges avant. Remettre les sièges en position et vérifier leur verrouillage avant d’y installer des passagers.','Ровный пол по всей ширине тянется до передних сидений. Перед посадкой пассажиров разложите сиденья и проверьте фиксацию.')
+];

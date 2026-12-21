@@ -1,0 +1,74 @@
+{
+  "d0730-shock": {
+    "author": "Bukk",
+    "source": "https://commons.wikimedia.org/wiki/File:Federbein.JPG",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Federbein.JPG#Licensing",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0730h/d0730-shock.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue d’un ensemble mécanique",
+    "ru": "Механический узел крупным планом"
+  },
+  "d0730-steer": {
+    "author": "Phil Parker from Leamington Spa, UK",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_suspension_and_steering_%288716611295%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0730h/d0730-steer.jpg",
+    "width": 876,
+    "height": 657,
+    "fr": "Vue des éléments à proximité d’une roue",
+    "ru": "Детали рядом с колесом"
+  },
+  "d0730-damaged": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_suspension_system_with_wheel_and_tire_showing_damage.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0730h/d0730-damaged.jpg",
+    "width": 500,
+    "height": 750,
+    "fr": "Carrosserie et parties mécaniques",
+    "ru": "Кузов и механические детали"
+  },
+  "d0730-grease": {
+    "author": "Surv1v4l1st",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheel_Bearing_Grease.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0730h/d0730-grease.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Contenant ouvert et inscription",
+    "ru": "Открытая ёмкость с надписью"
+  },
+  "d0730-pneum": {
+    "author": "Bongoman",
+    "source": "https://commons.wikimedia.org/wiki/File:Pneumatic_spring.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0730h/d0730-pneum.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Vue rapprochée d’un élément de suspension",
+    "ru": "Деталь подвески крупным планом"
+  },
+  "d0730-hood": {
+    "author": "Bindydad123",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Yaris_1.5_G_53.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0730h/d0730-hood.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Compartiment ouvert sur une automobile",
+    "ru": "Открытый отсек автомобиля"
+  }
+}
