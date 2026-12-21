@@ -1,0 +1,74 @@
+{
+  "h0230-neige-souffle": {
+    "author": "Tessa Bury",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_on_a_vehicle_in_a_parking_lot.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0230h/neige-souffle.jpg",
+    "width": 960,
+    "height": 768,
+    "fr": "Détail d’une carrosserie rouge",
+    "ru": "Фрагмент красного кузова"
+  },
+  "h0230-devant-pluie": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainy_day_drive_with_blurred_view_and_orange_car_ahead.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0230h/devant-pluie.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Scène vue depuis un habitacle",
+    "ru": "Вид из салона"
+  },
+  "h0230-auto-avertit": {
+    "author": "Project kei",
+    "source": "https://commons.wikimedia.org/wiki/File:Driving_warning_image.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0230h/auto-avertit.jpg",
+    "width": 960,
+    "height": 540,
+    "fr": "Écran de démonstration",
+    "ru": "Демонстрационный экран"
+  },
+  "h0230-autoroute-abords": {
+    "author": "Véronique PAGNIER",
+    "source": "https://commons.wikimedia.org/wiki/File:A7_%C3%A0_Mornas.JPG",
+    "licence": "Domaine public (déclaration de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:A7_%C3%A0_Mornas.JPG#Licensing",
+    "adaptation": "Redimensionnement JPEG et recadrage vers le panneau et la circulation.",
+    "src": "media/editorial/habitacle-0230h/autoroute-abords.jpg",
+    "width": 535,
+    "height": 192,
+    "fr": "Circulation et signalisation au loin",
+    "ru": "Транспорт и знаки вдали"
+  },
+  "h0230-frein-enseigne": {
+    "author": "Oregon Department of Transportation",
+    "source": "https://commons.wikimedia.org/wiki/File:Truck_receives_warning_%283698869372%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0230h/frein-enseigne.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Arrière d’un camion et bord de route",
+    "ru": "Задняя часть грузовика и край дороги"
+  },
+  "h0230-simulation": {
+    "author": "Oregon Department of Transportation",
+    "source": "https://commons.wikimedia.org/wiki/File:Distracted_driving_demonstration_%2833839133072%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-0230h/simulation.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Démonstration dans un stand en extérieur",
+    "ru": "Демонстрация на уличном стенде"
+  }
+}

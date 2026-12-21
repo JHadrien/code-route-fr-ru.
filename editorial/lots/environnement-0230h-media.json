@@ -1,0 +1,62 @@
+{
+  "env0230-cendre": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Borne_de_charge_v%C3%A9hicules_%C3%A9lectriques_parking_gare_du_Cendre-Orcet_2021-08-15.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0230h/env0230-cendre.jpg",
+    "width": 802,
+    "height": 548,
+    "fr": "Places et équipement en bordure",
+    "ru": "Места и оборудование у края"
+  },
+  "env0230-abri": {
+    "author": "OscarGusse",
+    "source": "https://commons.wikimedia.org/wiki/File:Abri-v%C3%A9lo-bois-thermowood-Grenoble-2025-ByCommute.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0230h/env0230-abri.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Équipement extérieur sous des arbres",
+    "ru": "Уличное оборудование под деревьями"
+  },
+  "env0230-strasbourg": {
+    "author": "Kevin.B",
+    "source": "https://commons.wikimedia.org/wiki/File:P%2BR_Parc_des_Romains_tram_F%2C_Strasbourg_-_Koenigshoffen_%281%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0230h/env0230-strasbourg.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Voirie devant un équipement",
+    "ru": "Дорога перед площадкой"
+  },
+  "env0230-ford": {
+    "author": "ogilvyprworldwide ; préparation de la source par Mariordo",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fusion_Hybrid_digital_panels.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Vue photographique unique de l'écran extraite du bas du montage de la source, recadrée en JPEG.",
+    "src": "media/editorial/environnement-0230h/env0230-ford.jpg",
+    "width": 808,
+    "height": 321,
+    "fr": "Écran central du véhicule",
+    "ru": "Центральный экран автомобиля"
+  },
+  "env0230-vichy": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Vichy_-_V%C3%A9lo_libre-service_Viv%C3%A9lo_%28ao%C3%BBt_2019%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0230h/env0230-vichy.jpg",
+    "width": 667,
+    "height": 474,
+    "fr": "Vélo devant une grille",
+    "ru": "Велосипед перед оградой"
+  }
+}

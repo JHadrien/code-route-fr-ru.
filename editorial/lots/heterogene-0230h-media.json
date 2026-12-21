@@ -1,0 +1,38 @@
+{
+  "p0230-bord-droit": {
+    "author": "Panoramax / overflorian",
+    "source": "https://panoramax.openstreetmap.fr/?pic=89f2458d-47a6-4d07-9c84-34908abd69d9",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Champ avant recadré à partir de la photo panoramique.",
+    "src": "media/editorial/heterogene-0230h/bord-droit.jpg",
+    "width": 360,
+    "height": 196,
+    "fr": "Rue et aménagement à droite",
+    "ru": "Улица и обустройство справа"
+  },
+  "p0230-rails-jour": {
+    "author": "Panoramax / rouelibre1",
+    "source": "https://panoramax.openstreetmap.fr/?pic=3f7d3323-67be-47cd-8ed1-aabf2699fd57",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG. Visage flouté.",
+    "src": "media/editorial/heterogene-0230h/rails-jour.jpg",
+    "width": 980,
+    "height": 441,
+    "fr": "Carrefour vu au niveau de la chaussée",
+    "ru": "Вид перекрёстка с уровня дороги"
+  },
+  "p0230-vehicule-bandes": {
+    "author": "Panoramax / bpeel",
+    "source": "https://panoramax.openstreetmap.fr/?pic=ac39a272-0c8b-4ab0-bb4a-6c74e951e665",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/heterogene-0230h/vehicule-bandes.jpg",
+    "width": 980,
+    "height": 551,
+    "fr": "Rue à la hauteur d’un commerce",
+    "ru": "Улица у торговой точки"
+  }
+}

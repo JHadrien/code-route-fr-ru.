@@ -1,0 +1,50 @@
+{
+  "d0230-altern2": {
+    "author": "Pierre Rudloff",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Saint_Ouen.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0230h/d0230-altern2.jpg",
+    "width": 317,
+    "height": 344,
+    "fr": "Plusieurs panneaux à l’entrée d’une rue",
+    "ru": "Несколько щитов и знаков у въезда на улицу"
+  },
+  "d0230-arraspayment": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_d%27Arras_-_Caisse_parking_%28sept_2022%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0230h/d0230-arraspayment.jpg",
+    "width": 421,
+    "height": 521,
+    "fr": "Abri vitré près d’une clôture",
+    "ru": "Застеклённый навес рядом с оградой"
+  },
+  "d0230-livraison": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_de_Banville_%28Vichy%29_-_Stationnement_interdit_sauf_livraisons_ou_arr%C3%AAt_minute_2026-02-21.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0230h/d0230-livraison.jpg",
+    "width": 171,
+    "height": 166,
+    "fr": "Panneau et panonceau devant une façade",
+    "ru": "Знак и табличка перед зданием"
+  },
+  "d0230-millautoll3": {
+    "author": "Panoramax / AurélienQ",
+    "source": "https://panoramax.openstreetmap.fr/?pic=ac3e15f8-0c0c-4061-9847-eeadacd13173",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0230h/d0230-millautoll3.jpg",
+    "width": 925,
+    "height": 790,
+    "fr": "Vue depuis l’intérieur d’une voiture, entre deux îlots",
+    "ru": "Вид из машины между двумя островками"
+  }
+}

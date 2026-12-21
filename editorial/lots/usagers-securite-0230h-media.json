@@ -1,0 +1,110 @@
+{
+  "up0230-feu": {
+    "author": "BN&Cie",
+    "source": "https://commons.wikimedia.org/wiki/File:Feu_Tram_Nantes.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/feu.jpg",
+    "width": 422,
+    "height": 750,
+    "fr": "Signalisation sur un poteau à Nantes",
+    "ru": "Сигналы на опоре в Нанте"
+  },
+  "up0230-peyrilles": {
+    "author": "Quentin Pagès",
+    "source": "https://commons.wikimedia.org/wiki/File:Aubades2007Peyrilles.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/peyrilles.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Ensemble sur l’herbe près d’un chemin",
+    "ru": "Транспортная сцепка на траве у дороги"
+  },
+  "up0230-nantes": {
+    "author": "IngolfBLN",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_IngolfBLN_-_Nantes_-_Tramway_-_Centre-Ville_%2818%29.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/nantes.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Rue et signalisation au centre de Nantes",
+    "ru": "Улица и сигнализация в центре Нанта"
+  },
+  "up0230-gyrophare": {
+    "author": "Christine.emter",
+    "source": "https://commons.wikimedia.org/wiki/File:Chateau_floressas.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/gyrophare.jpg",
+    "width": 639,
+    "height": 426,
+    "fr": "Engin agricole près d’un champ",
+    "ru": "Сельскохозяйственная машина у поля"
+  },
+  "up0230-corresp": {
+    "author": "Kvardek du",
+    "source": "https://commons.wikimedia.org/wiki/File:Correspondances_Pey_Berland_ao%C3%BBt_2016.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/corresp.jpg",
+    "width": 960,
+    "height": 646,
+    "fr": "Place bordelaise vue du dessus",
+    "ru": "Площадь в Бордо, вид сверху"
+  },
+  "up0230-quai": {
+    "author": "archeos",
+    "source": "https://commons.wikimedia.org/wiki/File:MobilierstationtramBordeaux.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/quai.jpg",
+    "width": 709,
+    "height": 516,
+    "fr": "Arrêt urbain vu depuis le côté opposé",
+    "ru": "Городская остановка с противоположной стороны"
+  },
+  "up0230-cabine": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Magnum_520%2C_Route_66_%283%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/cabine.jpg",
+    "width": 742,
+    "height": 750,
+    "fr": "Deux véhicules vus de face",
+    "ru": "Два автомобиля, вид спереди"
+  },
+  "up0230-stationvelo": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_%C3%A0_v%C3%A9los_avec_panneau_C1a_et_panonceau_M4d1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/stationvelo.jpg",
+    "width": 749,
+    "height": 750,
+    "fr": "Stationnement et mobilier dans une rue",
+    "ru": "Парковка и оборудование на улице"
+  },
+  "up0230-visibilite": {
+    "author": "European Cyclists' Federation",
+    "source": "https://commons.wikimedia.org/wiki/File:Cycling_in_Nantes_%2815405696946%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/usagers-securite-0230h/visibilite.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Deux personnes près d’un équipement urbain",
+    "ru": "Два человека рядом с городской инфраструктурой"
+  }
+}
