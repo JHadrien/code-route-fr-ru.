@@ -1,0 +1,38 @@
+{
+  "h00d22-console-panda": {
+    "author": "Björn Laczay",
+    "source": "https://commons.wikimedia.org/wiki/File:Panda-Armaturenbrett.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-00h22/console-panda.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Combiné d’instruments derrière un volant",
+    "ru": "Щиток приборов за рулём"
+  },
+  "h00d22-bx": {
+    "author": "M.Minderhoud",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashboard_BX.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-00h22/bx.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Tableau de bord avec plusieurs commandes",
+    "ru": "Приборная панель с несколькими регуляторами"
+  },
+  "h00d22-mini": {
+    "author": "Numéro 1963",
+    "source": "https://commons.wikimedia.org/wiki/File:Compteur_mini.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG, cadrage original.",
+    "src": "media/editorial/habitacle-00h22/mini.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Gros plan d’un cadran rond",
+    "ru": "Круглый прибор крупным планом"
+  }
+}

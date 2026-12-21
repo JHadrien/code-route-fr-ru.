@@ -1,0 +1,62 @@
+{
+  "d00h22-injection": {
+    "author": "Panoha",
+    "source": "https://commons.wikimedia.org/wiki/File:Bosch_common_rail_injector.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 960,
+    "height": 720,
+    "src": "media/editorial/divers-00h22/d00h22-injection.jpg",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "fr": "Pièce mécanique allongée",
+    "ru": "Продолговатая механическая деталь"
+  },
+  "d00h22-oiltool": {
+    "author": "Dvortygirl",
+    "source": "https://commons.wikimedia.org/wiki/File:Oil_filter_wrench.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 944,
+    "height": 900,
+    "src": "media/editorial/divers-00h22/d00h22-oiltool.jpg",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "fr": "Outil d’atelier sur un fond clair",
+    "ru": "Инструмент на светлом фоне"
+  },
+  "d00h22-fuelrail": {
+    "author": "Flickr user storem",
+    "source": "https://commons.wikimedia.org/wiki/File:Multi-point_Gasoline_fuel_injection_rail.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 500,
+    "height": 752,
+    "src": "media/editorial/divers-00h22/d00h22-fuelrail.jpg",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "fr": "Ensemble de pièces déposé",
+    "ru": "Снятый механический узел"
+  },
+  "d00h22-wrench": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_wrench_on_a_car_part.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "width": 500,
+    "height": 749,
+    "src": "media/editorial/divers-00h22/d00h22-wrench.jpg",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "fr": "Intervention dans un atelier",
+    "ru": "Работа в мастерской"
+  },
+  "d00h22-cable": {
+    "author": "Scott Ehardt (SCEhardt)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bowden_cable_throttle.jpg",
+    "licence": "Domaine public (dédicace de l’auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Bowden_cable_throttle.jpg#Licensing",
+    "width": 960,
+    "height": 437,
+    "src": "media/editorial/divers-00h22/d00h22-cable.jpg",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "fr": "Détail d’un mécanisme automobile",
+    "ru": "Механизм автомобиля крупным планом"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "sm00h22-2": {
+    "source": "https://commons.wikimedia.org/wiki/File:Emergency_road_barrier.jpg",
+    "author": "Wasiul Bahar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-00h22/2.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Bordure de rue endommagée",
+    "ru": "Повреждённый край улицы"
+  },
+  "sm00h22-3": {
+    "source": "https://commons.wikimedia.org/wiki/File:Emergency_Call_Box_with_Warning_Beacon.jpg",
+    "author": "Aliva Sahoo",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-00h22/3.jpg",
+    "width": 246,
+    "height": 600,
+    "fr": "Façade d’un dispositif d’urgence",
+    "ru": "Передняя панель устройства экстренной связи"
+  },
+  "sm00h22-6": {
+    "source": "https://commons.wikimedia.org/wiki/File:Roadside_Assistance_in_New_York.jpg",
+    "author": "Kenneth C. Zirkel",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné. Visages floutés. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-00h22/6.jpg",
+    "width": 800,
+    "height": 536,
+    "fr": "Intervention sur le bord d’une route mouillée",
+    "ru": "Работа на обочине мокрой дороги"
+  },
+  "sm00h22-8": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_brigade_in_Goa_to_the_rescue_of_a_collapsed_tree.jpg",
+    "author": "Fredericknoronha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné. Visages floutés. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-00h22/8.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Intervention à côté d’un mur",
+    "ru": "Работа возле стены"
+  }
+}

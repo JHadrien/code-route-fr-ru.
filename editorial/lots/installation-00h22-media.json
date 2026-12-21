@@ -1,0 +1,62 @@
+{
+  "inst00h22-rampe": {
+    "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_ATRAI_Sloper_with_rear_seat_(ABA-S321G)_rear.JPG",
+    "author": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "src": "media/editorial/installation-00h22/rampe.jpg",
+    "width": 880,
+    "height": 640,
+    "fr": "Véhicule aménagé à l’arrêt",
+    "ru": "Переоборудованный автомобиль на стоянке",
+    "adaptation": "JPEG redimensionné, cadrage original. Visage en arrière-plan et plaques éventuelles floutés."
+  },
+  "inst00h22-poignee": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gtr-door-opener.jpg",
+    "author": "Hiratake",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "src": "media/editorial/installation-00h22/poignee.jpg",
+    "width": 880,
+    "height": 660,
+    "fr": "Vue rapprochée d’une portière rouge",
+    "ru": "Красная дверь автомобиля крупным планом",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  },
+  "inst00h22-anneaux": {
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_A2_Boot_false_floor_removed.jpg",
+    "author": "CheminduCret",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "src": "media/editorial/installation-00h22/anneaux.jpg",
+    "width": 880,
+    "height": 586,
+    "fr": "Coffre ouvert d’une voiture grise",
+    "ru": "Открытый багажник серого автомобиля",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  },
+  "inst00h22-tablette": {
+    "source": "https://commons.wikimedia.org/wiki/File:Wartburg_353_Tourist_S_1976_boot.jpg",
+    "author": "Hugo Madeira",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "src": "media/editorial/installation-00h22/tablette.jpg",
+    "width": 880,
+    "height": 660,
+    "fr": "Arrière d’un break blanc",
+    "ru": "Задняя часть белого универсала",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  },
+  "inst00h22-panneaux": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_(RT)_with_4x8_foot_plywood_inside.jpg",
+    "author": "CZmarlin (Christopher Ziemnowicz)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "src": "media/editorial/installation-00h22/panneaux.jpg",
+    "width": 880,
+    "height": 660,
+    "fr": "Intérieur d’un véhicule chargé",
+    "ru": "Салон автомобиля с грузом",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  }
+}

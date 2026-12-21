@@ -1,0 +1,20 @@
+function q(group,photo,fr,ru,answers,correct,clue,clueRu) {
+  return {group,photo:'d00h22-'+photo,fr,ru,answers,correct,clue,clueRu};
+}
+export default [
+q(7,'injection','Pour relever l’identification de cet injecteur déposé, où se trouve le petit code carré gravé ?','Где на снятой форсунке выгравирован небольшой квадратный код для её идентификации?',[
+ ['Sur la section sombre près de l’extrémité droite','На тёмном участке у правого конца'],['Sur la pointe fine à gauche','На тонком наконечнике слева'],['Sur la bague noire au milieu','На чёрном кольце посередине'],['Sous la pièce, sur le support blanc','Под деталью на белой поверхности']
+],0,'Le code est gravé sur le méplat sombre, près des inscriptions à droite. La partie fine à gauche ne porte pas ce repère.','Код выгравирован на тёмной плоской грани рядом с надписями справа. На тонком конце слева такого обозначения нет.'),
+q(7,'oiltool','Lors de cette intervention sur le filtre à huile, où la clé est-elle engagée ?', 'Куда установлен ключ при работе с масляным фильтром на снимке?',[
+ ['Sur la tête du boulon visible à droite du filtre','На головку болта справа от фильтра'],['Dans l’axe, au centre de l’outil qui coiffe le fond du filtre','По оси, в центре насадки, охватывающей торец фильтра'],['Sur le tuyau noir sous la main','На чёрный шланг под рукой'],['Sur le bord du carter gris','На край серого картера']
+],1,'La clé s’engage au centre de la coiffe noire appliquée au bout du filtre. La tête du boulon argenté à droite reste libre.','Ключ вставлен в центр чёрной насадки на торце фильтра. Серебристый болт справа не задействован.'),
+q(7,'fuelrail','Comment les injecteurs à connecteur rouge sont-ils répartis autour de la longue rampe visible ?', 'Как форсунки с красными разъёмами расположены относительно длинной топливной рампы?',[
+ ['Tous du même côté, à gauche','Все с одной стороны, слева'],['Tous du même côté, à droite','Все с одной стороны, справа'],['Sur deux rangées, de part et d’autre de la rampe','В два ряда по обе стороны рампы'],['À une seule extrémité de la rampe','На одном конце рампы']
+],2,'Le tube longitudinal occupe le centre. On voit des connecteurs rouges et des injecteurs des deux côtés, près des orifices circulaires.','Продольная трубка проходит по центру. Красные разъёмы и форсунки видны с обеих сторон рядом с круглыми отверстиями.'),
+q(7,'wrench','Quel détail visible permet de distinguer la clé posée sur cette pièce d’une clé à œil ?', 'По какому видимому признаку ключ, лежащий на детали, отличается от накидного ключа?',[
+ ['Chaque extrémité forme un anneau entièrement fermé','На обоих концах полностью замкнутые кольца'],['Il porte une douille profonde emboîtée sur une poignée','На рукоятку надета глубокая торцевая головка'],['Il est muni d’une roue de réglage mobile','На нём виден подвижный регулировочный винт'],['Ses deux extrémités ont une mâchoire ouverte','На обоих концах открытый зев']
+],3,'Les deux bouts sont en forme de fourche : une clé à œil aurait un anneau fermé autour de l’écrou. La clé est posée sur la pièce ; elle ne serre rien dans la scène.','На обоих концах виден открытый зев. У накидного ключа кольцо охватывает гайку целиком. На снимке ключ только лежит на детали.'),
+q(7,'cable','Dans cette commande mécanique, par quoi les gaines fixées à droite sont-elles reliées au levier situé à gauche ?', 'Что соединяет закреплённые справа оболочки с рычагом слева в этом механическом приводе?',[
+ ['Deux tuyaux creux sans partie intérieure visible','Две полые трубки без видимой внутренней части'],['Deux câbles métalliques tressés qui sortent de leurs gaines','Два плетёных металлических троса, выходящих из оболочек'],['Un seul bloc rigide de plastique','Один жёсткий пластиковый блок'],['Un engrenage placé à la surface du bouchon clair','Шестерня на поверхности светлой крышки']
+],1,'Les deux brins tressés passent à découvert entre leurs gaines à droite et le levier à gauche. C’est la continuité de ces câbles qui révèle la liaison mécanique.','Два плетёных троса открыто проходят от оболочек справа к рычагу слева. Именно по ним видна механическая связь.'),
+];

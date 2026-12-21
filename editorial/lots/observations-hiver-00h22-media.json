@@ -1,0 +1,50 @@
+{
+  "hiv0022-snowdrift": {
+    "src": "media/editorial/observations-hiver-00h22/snowdrift.jpg",
+    "width": 834,
+    "height": 650,
+    "fr": "Une route bordée de poteaux.",
+    "ru": "Дорога со столбами.",
+    "author": "Ian Furst",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_blowing.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "hiv0022-edge": {
+    "src": "media/editorial/observations-hiver-00h22/edge.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une route au milieu des arbres.",
+    "ru": "Дорога среди деревьев.",
+    "author": "Dave Fergusson / A wintery scene (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_wintery_scene_-_geograph.org.uk_-_1640215.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "hiv0022-snowedge": {
+    "src": "media/editorial/observations-hiver-00h22/snowedge.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Une route enneigée avec des arbres.",
+    "ru": "Заснеженная дорога и деревья.",
+    "author": "Evelyn Simak / Difficult driving conditions (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Difficult_driving_conditions_-_geograph.org.uk_-_1056320.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG. Plaque anonymisée."
+  },
+  "hiv0022-lane": {
+    "src": "media/editorial/observations-hiver-00h22/lane.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Une route enneigée dans un paysage boisé.",
+    "ru": "Заснеженная дорога среди леса.",
+    "author": "Craig McCaa / BLM Alaska",
+    "source": "https://commons.wikimedia.org/wiki/File:Off_the_road_%2849494855611%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}
