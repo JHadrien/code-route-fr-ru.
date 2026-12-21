@@ -1,0 +1,110 @@
+{
+  "env0130-fin": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_fin_de_voie_covoiturage_sur_la_M6_en_direction_de_Lyon_%28sept_2022%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-fin.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Portique et écran au-dessus de la chaussée",
+    "ru": "Портал с экраном над дорогой"
+  },
+  "env0130-lentilly": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Lentilly_-_Panneau_aire_de_covoiturage.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-lentilly.jpg",
+    "width": 540,
+    "height": 550,
+    "fr": "Affiche verte au bord de la végétation",
+    "ru": "Зелёный щит на фоне кустов"
+  },
+  "env0130-adblue": {
+    "author": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Esso_AdBlue_pump_in_France_%281%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-adblue.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une cuve et un distributeur sous un auvent",
+    "ru": "Резервуар и колонка под навесом"
+  },
+  "env0130-a48": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A48_Panneau_allum%C3%A9_%3D_voie_r%C3%A9serv%C3%A9e.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-a48.jpg",
+    "width": 467,
+    "height": 520,
+    "fr": "Panneau d’information au bord de la chaussée",
+    "ru": "Информационный щит на обочине"
+  },
+  "env0130-atelier": {
+    "author": "Pierre André Leclercq",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcq-en-Bar%C5%93ul_Station_de_gonflage_et_r%C3%A9paration_pour_v%C3%A9los.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-atelier.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Colonne à outils le long d’un mur",
+    "ru": "Стойка с инструментами возле стены"
+  },
+  "env0130-recharge": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneaux_B6a1_M6i_pour_place_de_parking_pour_recharge_v%C3%A9hicules_%C3%A9lectriques%2C_aire_de_N%C3%AEmes_Marguerittes.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-recharge.jpg",
+    "width": 487,
+    "height": 650,
+    "fr": "Disque et petit panonceau sur un poteau",
+    "ru": "Круглый знак с табличкой на стойке"
+  },
+  "env0130-consigne": {
+    "author": "Anthony Levrot",
+    "source": "https://commons.wikimedia.org/wiki/File:Consigne_%C3%A0_v%C3%A9los_%28int%C3%A9rieur%29_-_Saint-Baldoph%2C_2017.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-consigne.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Intérieur d’un espace couvert",
+    "ru": "Внутри крытого помещения"
+  },
+  "env0130-redon": {
+    "author": "Bruno Corpet (Quoique)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare-Redon-abri-v%C3%A9lo.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-redon.jpg",
+    "width": 960,
+    "height": 639,
+    "fr": "Chemin d’accès avec grilles et auvents",
+    "ru": "Проход с оградами и навесами"
+  },
+  "env0130-piles": {
+    "author": "Benoît Prieur",
+    "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9cup%C3%A9ration_piles_usag%C3%A9es_au_lavoir_de_Boissia.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/environnement-0130h/env0130-piles.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Collecteur à réservoir transparent",
+    "ru": "Контейнер с прозрачной ёмкостью"
+  }
+}

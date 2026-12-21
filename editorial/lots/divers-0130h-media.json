@@ -1,0 +1,98 @@
+{
+  "d0130-taxi": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Cusset_-_Stationnement_interdit_sauf_taxis.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-taxi.jpg",
+    "width": 667,
+    "height": 523,
+    "fr": "Panneau et marquage le long de la chaussée",
+    "ru": "Знак и разметка у края проезжей части"
+  },
+  "d0130-stopdrop": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Gare_de_Roanne_-_Panneau_interdiction_stationner_sauf_d%C3%A9pose_%C3%A0_la_vol%C3%A9e_%28juil_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-stopdrop.jpg",
+    "width": 235,
+    "height": 308,
+    "fr": "Panneaux en bord de chaussée",
+    "ru": "Знаки у дороги"
+  },
+  "d0130-schoolcar": {
+    "author": "Conduitecenter",
+    "source": "https://commons.wikimedia.org/wiki/File:Voiture-auto-ecole.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-schoolcar.jpg",
+    "width": 547,
+    "height": 275,
+    "fr": "Voiture vue du côté de la rue",
+    "ru": "Машина со стороны улицы"
+  },
+  "d0130-radartruck": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_Radar_Poids_Lourds_Rue_Albert_Dru_-_Sucy-en-Brie_%28FR94%29_-_2022-05-02_-_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-radartruck.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Signalisation sur le côté de la rue",
+    "ru": "Знаки у обочины"
+  },
+  "d0130-prohibited": {
+    "author": "Marc Mongenet",
+    "source": "https://commons.wikimedia.org/wiki/File:A410_%C3%89vires_panneaux_D21b_B6b1_ID1a_SC1a_SC14_SC15_M6f_M6a.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-prohibited.jpg",
+    "width": 394,
+    "height": 367,
+    "fr": "Panneaux près d’une aire",
+    "ru": "Знаки рядом с площадкой"
+  },
+  "d0130-dropbay": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9pose_minute_Gare_Bourg_Bresse_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-dropbay.jpg",
+    "width": 451,
+    "height": 365,
+    "fr": "Panneau et emplacements devant un bâtiment",
+    "ru": "Знак и парковочные места перед зданием"
+  },
+  "d0130-endpark": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Beaufort-sur-Gervanne_-_Esplanade_du_28_Juin_1944%2C_panneau_stationnement_%28juin_2021%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-endpark.jpg",
+    "width": 717,
+    "height": 577,
+    "fr": "Panneau fixé sur un mât",
+    "ru": "Знак на стойке"
+  },
+  "d0130-vignette": {
+    "author": "Celestin92",
+    "source": "https://commons.wikimedia.org/wiki/File:Vignette_contr%C3%B4le_technique_2018.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Photographie recadrée et redimensionnée en JPEG.",
+    "src": "media/editorial/divers-0130h/d0130-vignette.jpg",
+    "width": 448,
+    "height": 271,
+    "fr": "Étiquette photographiée",
+    "ru": "Наклейка на фотографии"
+  }
+}
