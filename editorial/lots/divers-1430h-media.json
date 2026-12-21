@@ -1,0 +1,26 @@
+{
+  "d1430-stand": {
+    "author": "Shixart1985",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_jack_stand_supports_the_side_of_a_cream-colored_vehicle_above_a_paved_surface.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1430h/d1430-stand.jpg",
+    "width": 500,
+    "height": 749,
+    "fr": "Vue rapprochée du côté de la voiture",
+    "ru": "Боковая часть автомобиля крупным планом"
+  },
+  "d1430-caterham": {
+    "author": "Brian Snelson from Hockley, Essex, England",
+    "source": "https://commons.wikimedia.org/wiki/File:Caterham_Roadsport_building_-_058_-_Coolant_expansion_tank%2C_oil_breather_catch_tank_and_radiator_-_Flickr_-_exfordy.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Photographie redimensionnée en JPEG.",
+    "src": "media/editorial/divers-1430h/d1430-caterham.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Vue d’un aménagement sous le capot",
+    "ru": "Оборудование под капотом"
+  }
+}

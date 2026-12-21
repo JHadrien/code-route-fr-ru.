@@ -1,0 +1,98 @@
+{
+  "sm1430-7201": {
+    "author": "Mahmudul Hasan",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_Assembly_Point.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné ; recadrage pour lire la signalisation. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-1430h/7201.jpg",
+    "width": 623,
+    "height": 452,
+    "fr": "Pancarte devant un mur",
+    "ru": "Табличка перед стеной"
+  },
+  "sm1430-7203": {
+    "author": "CraigKelley62",
+    "source": "https://commons.wikimedia.org/wiki/File:Evacuation_sign.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-1430h/7203.jpg",
+    "width": 450,
+    "height": 600,
+    "fr": "Plusieurs panneaux sur une route",
+    "ru": "Несколько знаков на дороге"
+  },
+  "sm1430-7204": {
+    "author": "Ashashyou",
+    "source": "https://commons.wikimedia.org/wiki/File:Emergency_eyewash_station.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-1430h/7204.jpg",
+    "width": 450,
+    "height": 600,
+    "fr": "Station murale avec deux flacons",
+    "ru": "Настенная станция с двумя флаконами"
+  },
+  "sm1430-7205": {
+    "author": "KRoock74",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_with_ID_sign%2C_call_point_and_fire_action_sign.JPG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Version reproduite sous CC BY-SA 3.0.",
+    "src": "media/editorial/secours-mecanique-1430h/7205.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Dispositifs de sécurité dans un couloir",
+    "ru": "Средства безопасности в коридоре"
+  },
+  "sm1430-7206": {
+    "author": "Umberto NURS",
+    "source": "https://commons.wikimedia.org/wiki/File:Kit_pronto_soccorso_moto_%28aperto%29.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Version reproduite sous CC BY-SA 4.0.",
+    "src": "media/editorial/secours-mecanique-1430h/7206.jpg",
+    "width": 800,
+    "height": 567,
+    "fr": "Intérieur d’une trousse",
+    "ru": "Содержимое аптечки"
+  },
+  "sm1430-7207": {
+    "author": "Edward Betts",
+    "source": "https://commons.wikimedia.org/wiki/File:Boom_barrier_for_emergency_access_1.jpg",
+    "licence": "Domaine public (auteur)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Boom_barrier_for_emergency_access_1.jpg#Licensing",
+    "adaptation": "JPEG redimensionné ; recadrage pour lire la signalisation. Visages, marquages ou immatriculations floutés selon l’image.",
+    "src": "media/editorial/secours-mecanique-1430h/7207.jpg",
+    "width": 544,
+    "height": 299,
+    "fr": "Barrière entre deux îlots",
+    "ru": "Шлагбаум между двумя островками"
+  },
+  "sm1430-7208": {
+    "author": "Alaska DOT&PF",
+    "source": "https://commons.wikimedia.org/wiki/File:Search_and_rescue_path_across_landslide_debris.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage. Visages, marquages ou immatriculations floutés selon l’image.",
+    "src": "media/editorial/secours-mecanique-1430h/7208.jpg",
+    "width": 800,
+    "height": 600,
+    "fr": "Intervenants dans un terrain remué",
+    "ru": "Спасатели на участке с нарушенным грунтом"
+  },
+  "sm1430-7210": {
+    "author": "Barry Bahler",
+    "source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37595_-_Ambulance_on_a_flooded_road_in_Florida.jpg",
+    "licence": "Domaine public (FEMA)",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:FEMA_-_37595_-_Ambulance_on_a_flooded_road_in_Florida.jpg#Licensing",
+    "adaptation": "JPEG redimensionné, sans recadrage. Visages, marquages ou immatriculations floutés selon l’image.",
+    "src": "media/editorial/secours-mecanique-1430h/7210.jpg",
+    "width": 800,
+    "height": 508,
+    "fr": "Véhicule de secours sur une route mouillée",
+    "ru": "Машина спасателей на мокрой дороге"
+  }
+}

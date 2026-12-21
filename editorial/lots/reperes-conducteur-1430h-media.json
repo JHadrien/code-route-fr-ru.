@@ -1,0 +1,26 @@
+{
+  "repc1430-miss": {
+    "src": "media/editorial/reperes-conducteur-1430h/miss.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Un carrefour avec des véhicules et des maisons.",
+    "ru": "Перекрёсток с машинами и домами.",
+    "author": "Paul Anderson / A Near Miss? (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Near_Miss%5E_-_geograph.org.uk_-_567727.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG. Plaques floutées."
+  },
+  "repc1430-bend": {
+    "src": "media/editorial/reperes-conducteur-1430h/bend.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une route bordée de végétation.",
+    "ru": "Дорога, окружённая растительностью.",
+    "author": "Rob Purvis / Approaching a blind bend in the road (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Approaching_a_blind_bend_in_the_road_-_geograph.org.uk_-_4618099.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

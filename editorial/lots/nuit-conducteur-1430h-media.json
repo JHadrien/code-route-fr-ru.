@@ -1,0 +1,26 @@
+{
+  "nuit1430-silhouette": {
+    "src": "media/editorial/nuit-conducteur-1430h/silhouette.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Une scène nocturne le long d’une voie.",
+    "ru": "Ночная сцена рядом с дорогой.",
+    "author": "A S M Jobaer",
+    "source": "https://commons.wikimedia.org/wiki/File:Silhouette_of_a_person_by_the_roadside_at_night_against_vehicle_headlights.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "nuit1430-talus": {
+    "src": "media/editorial/nuit-conducteur-1430h/talus.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Une voie rurale en perspective.",
+    "ru": "Вид вдоль сельской дороги.",
+    "author": "Televb0",
+    "source": "https://commons.wikimedia.org/wiki/File:Une_route_bord%C3%A9e_de_talus_et_d%27arbres.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

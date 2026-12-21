@@ -1,0 +1,11 @@
+function q(group,photo,fr,ru,answers,correct,clue,clueRu) {
+  return {group,photo:'d1430-'+photo,fr,ru,answers,correct,clue,clueRu};
+}
+export default [
+q(7,'stand','Sur le dispositif visible au bas de cette voiture ancienne, quel détail indique une commande à la main plutôt qu’une commande électrique ?', 'Какая деталь устройства у порога старого автомобиля указывает на ручной, а не электрический привод?',[
+ ['Une prise branchée à un câble au sol','Разъём, подключённый к кабелю на земле'],['Une pompe équipée d’un tuyau transparent','Насос с прозрачным шлангом'],['Une tige coudée se terminant par une poignée','Изогнутый стержень с рукояткой на конце'],['Un bouton lumineux près de la roue','Светящаяся кнопка рядом с колесом']
+],2,'La tige coudée qui dépasse porte une petite poignée : on reconnaît une commande manuelle. La photo ne permet pas de confirmer la stabilité de la voiture et ne montre pas de support de sécurité distinct.','Выступающий изогнутый стержень заканчивается небольшой рукояткой — это ручной привод. По фото нельзя подтвердить устойчивость машины; отдельной страховочной опоры не видно.'),
+q(7,'caterham','Deux récipients clairs sont visibles sur ce montage. Où est placé le vase d’expansion du circuit de refroidissement, par rapport au radiateur à ailettes ?', 'В этом отсеке видны две светлые ёмкости. Где относительно ребристого радиатора расположен расширительный бачок системы охлаждения?',[
+ ['Dans le bas du bloc avant, sous les ailettes','В нижней части переднего узла, под рёбрами'],['Au-dessus du radiateur, près du centre : c’est le récipient arrondi','Над радиатором ближе к центру: это округлая ёмкость'],['À droite du radiateur : c’est le récipient rectangulaire','Справа от радиатора: это прямоугольная ёмкость'],['À l’intérieur de la roue avant, derrière le ressort','Внутри переднего колеса за пружиной']
+],1,'Le vase d’expansion de ce montage est le récipient arrondi avec le bouchon sombre, au-dessus du radiateur argenté. Le récipient rectangulaire à droite est distinct : ne pas reconnaître un circuit à la seule couleur du plastique.','Расширительный бачок здесь округлый, с тёмной крышкой, и находится над серебристым радиатором. Справа отдельная прямоугольная ёмкость: по одному цвету пластика назначение не определяют.'),
+];

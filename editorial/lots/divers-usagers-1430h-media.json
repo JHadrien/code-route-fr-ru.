@@ -1,0 +1,86 @@
+{
+  "du1430-disque": {
+    "author": "Sebleouf",
+    "source": "https://commons.wikimedia.org/wiki/File:Champagne-au-Mont-d%27Or_-_Panneau_stationnement_%C3%A0_disque_20_min_%28ao%C3%BBt_2018%29.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/disque.jpg",
+    "width": 500,
+    "height": 609,
+    "fr": "Signalisation sur un mur en pierre",
+    "ru": "Дорожные знаки на фоне каменной стены"
+  },
+  "du1430-parcrelais": {
+    "author": "Père Igor",
+    "source": "https://commons.wikimedia.org/wiki/File:Razac-sur-l%27Isle_gare_panneau_parking-relais.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/parcrelais.jpg",
+    "width": 500,
+    "height": 666,
+    "fr": "Totem près d’un accès",
+    "ru": "Указатель возле въезда"
+  },
+  "du1430-minute": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Parking_arr%C3%AAt_et_stationnement_interdits_%28boulevard_du_8-Mai-1945%2C_Cusset%29_2022-03-31.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/minute.jpg",
+    "width": 960,
+    "height": 642,
+    "fr": "Stationnement près d’un boulevard",
+    "ru": "Стоянка возле бульвара"
+  },
+  "du1430-payant": {
+    "author": "Tabl-trai",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_nouveau_parking_Carnot_%28Vichy%29_2024-08-03.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/payant.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Accès à un parking entre deux piliers",
+    "ru": "Въезд на стоянку между двумя столбами"
+  },
+  "du1430-deuxplus": {
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Panneau_Covoiturage_Parking_Route_Luponnas_Vonnas_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/deuxplus.jpg",
+    "width": 500,
+    "height": 667,
+    "fr": "Signalisation près d’une route",
+    "ru": "Дорожный указатель"
+  },
+  "du1430-recharge": {
+    "author": "GilPe",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxembourg%2C_stationnement_r%C3%A9serv%C3%A9_Chargy_%28101%29.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/recharge.jpg",
+    "width": 960,
+    "height": 720,
+    "fr": "Emplacements dans une rue commerçante",
+    "ru": "Парковочные места на торговой улице"
+  },
+  "du1430-clavier": {
+    "author": "Coyau",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_Saint-Martin_%28Paris%29%2C_horodateur_01.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "JPEG redimensionné, sans recadrage.",
+    "src": "media/editorial/divers-usagers-1430h/clavier.jpg",
+    "width": 500,
+    "height": 750,
+    "fr": "Appareil sur un trottoir parisien",
+    "ru": "Устройство на парижском тротуаре"
+  }
+}
