@@ -1,0 +1,26 @@
+{
+  "repc04h22-terre": {
+    "src": "media/editorial/reperes-conducteur-04h22/terre.jpg",
+    "width": 960,
+    "height": 640,
+    "fr": "Un passage étroit entre deux haies.",
+    "ru": "Узкий проезд между двумя живыми изгородями.",
+    "author": "Tony Atkin / A Very Narrow Road (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Very_Narrow_Road_-_geograph.org.uk_-_215950.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  },
+  "repc04h22-rouges": {
+    "src": "media/editorial/reperes-conducteur-04h22/rouges.jpg",
+    "width": 960,
+    "height": 638,
+    "fr": "Un chemin boisé avec un muret.",
+    "ru": "Проезд среди деревьев и каменная стенка.",
+    "author": "Derek Harper / Two red cars (Geograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_red_cars_-_geograph.org.uk_-_6471824.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "adaptation": "Redimensionnement JPEG."
+  }
+}

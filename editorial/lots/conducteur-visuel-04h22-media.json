@@ -1,0 +1,50 @@
+{
+  "cv0422-fissures": {
+    "author": "Qwave",
+    "source": "https://commons.wikimedia.org/wiki/File:Hagel_vom_28._Juli_2013_in_T%C3%BCbingen_Blick_durch_gerissene_Windschutzscheibe.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "src": "media/editorial/conducteur-visuel-04h22/fissures.jpg",
+    "width": 1000,
+    "height": 750,
+    "fr": "Circulation vue depuis un habitacle",
+    "ru": "Дорожная обстановка из салона",
+    "adaptation": "JPEG redimensionné, sans recadrage."
+  },
+  "cv0422-ombrepanneau": {
+    "author": "Iurie Nistor",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_light_on_a_road_sign.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "src": "media/editorial/conducteur-visuel-04h22/ombrepanneau.jpg",
+    "width": 1000,
+    "height": 667,
+    "fr": "Deux éléments fixés à une barrière",
+    "ru": "Два элемента на ограждении",
+    "adaptation": "JPEG redimensionné, sans recadrage."
+  },
+  "cv0422-reflet": {
+    "author": "Deathgleaner",
+    "source": "https://commons.wikimedia.org/wiki/File:Reflection_of_sun_in_car.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "src": "media/editorial/conducteur-visuel-04h22/reflet.jpg",
+    "width": 1000,
+    "height": 750,
+    "fr": "Voiture vue de face par soleil",
+    "ru": "Автомобиль спереди при солнечном свете",
+    "adaptation": "JPEG redimensionné, sans recadrage."
+  },
+  "cv0422-creux": {
+    "author": "Oliver Dixon",
+    "source": "https://commons.wikimedia.org/wiki/File:Hidden_dip%5E_-_geograph.org.uk_-_2467066.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "src": "media/editorial/conducteur-visuel-04h22/creux.jpg",
+    "width": 640,
+    "height": 480,
+    "fr": "Route à travers un paysage vallonné",
+    "ru": "Дорога в холмистой местности",
+    "adaptation": "JPEG redimensionné, sans recadrage."
+  }
+}

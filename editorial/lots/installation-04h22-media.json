@@ -1,0 +1,50 @@
+{
+  "inst04h22-bras-coffre": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cadillac_XTS_2017_Boot_(Trunk).jpg",
+    "author": "Alistair Fernandez",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "src": "media/editorial/installation-04h22/bras-coffre.jpg",
+    "width": 880,
+    "height": 657,
+    "fr": "Ouverture d’un coffre de berline",
+    "ru": "Открытый багажник седана",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  },
+  "inst04h22-jour-portiere": {
+    "source": "https://commons.wikimedia.org/wiki/File:Driver_prepares_to_enter_a_red_convertible_parked_near_an_open_space_in_a_casual_setting.jpg",
+    "author": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "src": "media/editorial/installation-04h22/jour-portiere.jpg",
+    "width": 880,
+    "height": 588,
+    "fr": "Un accès latéral à un cabriolet",
+    "ru": "Доступ в кабриолет сбоку",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  },
+  "inst04h22-ceinture-laterale": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_Seat_Folded_-_2013_Ford_Flex_SEL_AWD_(8094075482).jpg",
+    "author": "Michael Sheehan",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "src": "media/editorial/installation-04h22/ceinture-laterale.jpg",
+    "width": 880,
+    "height": 585,
+    "fr": "Vue de l’intérieur depuis l’ouverture arrière",
+    "ru": "Вид в салон через задний проём",
+    "adaptation": "JPEG redimensionné, cadrage original."
+  },
+  "inst04h22-reliefs-coffre": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Equinox_2017_CUV_Boot_(Trunk).jpg",
+    "author": "Alistair Fernandez",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "src": "media/editorial/installation-04h22/reliefs-coffre.jpg",
+    "width": 880,
+    "height": 657,
+    "fr": "Espace de chargement vu depuis l’arrière",
+    "ru": "Багажное отделение, вид сзади",
+    "adaptation": "JPEG redimensionné, cadrage original. Luminosité relevée."
+  }
+}

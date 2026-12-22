@@ -4,7 +4,7 @@ import { repartirPhotos } from './repartition-photos.mjs';
 // from order. Mastery and errors continue to use whatever ID was recorded.
 export function adapterPhotos({questions,media}, filmIds=[]){
  const byId={},illustrations={},groups=Array.from({length:10},()=>[]);
- const convert=key=>'photo:'+key;
+ const convert=key=>'photo:'+(/^[a-zA-Z0-9_-]+$/.test(key)?key:'utf8-'+Buffer.from(key,'utf8').toString('hex'));
  for(const question of questions){
   const key=question.photo,id=convert(key),p=media[key];
   if(!p)throw Error('Illustration absente : '+key);

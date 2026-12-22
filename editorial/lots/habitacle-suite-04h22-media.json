@@ -1,0 +1,50 @@
+{
+  "instsuite04h22-heat": {
+    "author": "Michael (MSVG)",
+    "source": "https://commons.wikimedia.org/wiki/File:Heat_Wave_%284771656759%29.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG",
+    "src": "media/editorial/habitacle-suite-04h22/heat.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Gros plan d’une commande",
+    "ru": "Крупный план органа управления"
+  },
+  "instsuite04h22-hand": {
+    "author": "Shixart1985 (Nenad Stojković)",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_on_a_panel_inside_car.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "Redimensionnement JPEG",
+    "src": "media/editorial/habitacle-suite-04h22/hand.jpg",
+    "width": 960,
+    "height": 641,
+    "fr": "Une main près de commandes",
+    "ru": "Рука рядом с органами управления"
+  },
+  "instsuite04h22-mirror": {
+    "author": "Jacek Rużyczka",
+    "source": "https://commons.wikimedia.org/wiki/File:Automatic_Rear-View_Mirror_Dimming_1987_Oldsmobile_Toronado.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Redimensionnement JPEG",
+    "src": "media/editorial/habitacle-suite-04h22/mirror.jpg",
+    "width": 960,
+    "height": 445,
+    "fr": "Partie basse d’un rétroviseur",
+    "ru": "Нижняя часть зеркала заднего вида"
+  },
+  "instsuite04h22-start": {
+    "author": "Goh Rhy Yan (gryshoots)",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_car_dash_with_buttons_%28Unsplash%29.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptation": "Redimensionnement JPEG",
+    "src": "media/editorial/habitacle-suite-04h22/start.jpg",
+    "width": 867,
+    "height": 650,
+    "fr": "Commandes sur une console",
+    "ru": "Кнопки на центральной консоли"
+  }
+}

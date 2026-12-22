@@ -1,0 +1,26 @@
+{
+  "bc04h22-2": {
+    "source": "https://commons.wikimedia.org/wiki/File:Driving_into_the_Sun_-_Flickr_-_Nick_Page_Photos.jpg",
+    "author": "Nick Page",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné.",
+    "src": "media/editorial/banque-conducteur-04h22/2.jpg",
+    "width": 800,
+    "height": 533,
+    "fr": "Route au coucher du soleil",
+    "ru": "Дорога на закате"
+  },
+  "bc04h22-3": {
+    "source": "https://commons.wikimedia.org/wiki/File:Blind_spots_%2851324735726%29.jpg",
+    "author": "Oregon Department of Transportation",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "adaptation": "JPEG redimensionné. Visages et plaque floutés.",
+    "src": "media/editorial/banque-conducteur-04h22/3.jpg",
+    "width": 800,
+    "height": 475,
+    "fr": "Exercice avec véhicule arrêté et participants",
+    "ru": "Учения с остановившейся машиной и участниками"
+  }
+}
